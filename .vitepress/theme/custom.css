@@ -619,15 +619,9 @@
 .sda-quickbar-group {
   display: flex;
   align-items: center;
-  gap: 0.35rem;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-  padding-bottom: 2px;
-}
-
-.sda-quickbar-group::-webkit-scrollbar {
-  display: none;
+  flex-wrap: wrap;
+  row-gap: 0.35rem;
+  column-gap: 0.35rem;
 }
 
 .sda-quickbar-divider {
@@ -963,6 +957,17 @@
   color: var(--vp-c-text-2);
 }
 
+.resource-card[href$="/recursos/"]::before,
+.resource-card[href*="/recursos/#"]::before {
+  content: 'CENTRE RECURSOS';
+  background: rgba(30, 58, 138, 0.14);
+  color: #1e3a8a;
+}
+.dark .resource-card[href$="/recursos/"]::before,
+.dark .resource-card[href*="/recursos/#"]::before {
+  color: #93c5fd;
+}
+
 .resource-card[href*="Chromebooks"]::before {
   content: 'WEB APP';
   background: rgba(37, 99, 235, 0.15);
@@ -972,24 +977,53 @@
   color: #60a5fa;
 }
 
-.resource-card[href*="Rubrica"]::before {
+.resource-card[href*="Infografia"]::before {
+  content: 'PDI + A4';
+  background: rgba(15, 118, 110, 0.15);
+  color: #0f766e;
+}
+.dark .resource-card[href*="Infografia"]::before {
+  color: #5eead4;
+}
+
+.resource-card[href*="Rubrica_Avaluacio_SdA_Atletisme"]::before {
   content: 'SIMULADOR + A4';
   background: rgba(139, 92, 246, 0.15);
   color: #7c3aed;
 }
-.dark .resource-card[href*="Rubrica"]::before {
+.dark .resource-card[href*="Rubrica_Avaluacio_SdA_Atletisme"]::before {
+  color: #c4b5fd;
+}
+
+.resource-card[href*="Rubrica_Avaluacio_SdA_Korfbal"]::before {
+  content: 'RÚBRICA + A4';
+  background: rgba(139, 92, 246, 0.15);
+  color: #7c3aed;
+}
+.dark .resource-card[href*="Rubrica_Avaluacio_SdA_Korfbal"]::before {
   color: #c4b5fd;
 }
 
 .resource-card[href*="Guia_Docent"]::before,
-.resource-card[href*="Guia_Detallada"]::before {
+.resource-card[href*="Guia_Detallada"]::before,
+.resource-card[href*="Guia_Avaluacio"]::before {
   content: 'GOOGLE DOCS';
   background: rgba(14, 165, 233, 0.15);
   color: #0284c7;
 }
 .dark .resource-card[href*="Guia_Docent"]::before,
-.dark .resource-card[href*="Guia_Detallada"]::before {
+.dark .resource-card[href*="Guia_Detallada"]::before,
+.dark .resource-card[href*="Guia_Avaluacio"]::before {
   color: #7dd3fc;
+}
+
+.resource-card[href*="Acta_Torneig"]::before {
+  content: 'TORNEIG · A4 + WEB';
+  background: rgba(217, 119, 6, 0.16);
+  color: #b45309;
+}
+.dark .resource-card[href*="Acta_Torneig"]::before {
+  color: #fcd34d;
 }
 
 .resource-card[href*=".xlsx"]::before {
@@ -1084,6 +1118,53 @@
   font-size: 0.78rem;
   line-height: 1.4;
   color: var(--vp-c-text-2);
+}
+
+/* ==========================================================================
+   5B. TARJETES AGRUPADORES DEL HUB IDOCEO (/recursos/#idoceo)
+   ========================================================================== */
+.idoceo-hub-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1rem 0 1.65rem;
+}
+
+.idoceo-hub-card {
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  padding: 1rem 1.15rem 0.2rem;
+}
+
+.idoceo-hub-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.idoceo-hub-card-head h3 {
+  margin: 0 !important;
+  font-size: 1.08rem;
+}
+
+.idoceo-hub-link {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--vp-c-brand-1) !important;
+  text-decoration: none !important;
+}
+
+.idoceo-hub-link:hover {
+  text-decoration: underline !important;
+}
+
+.idoceo-hub-card .resource-grid {
+  margin-top: 0.75rem;
+  margin-bottom: 1rem;
 }
 
 /* Teacher Cue Container */

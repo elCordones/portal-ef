@@ -247,6 +247,20 @@ const resetFilters = () => {
 ## 🛠️ Accés Directe a les Eines Interactives, Imprimibles i Quaderns iDoceo
 
 <div class="resource-grid">
+  <a class="resource-card" :href="$withBase('/recursos/')">
+    <span class="resource-icon">🧭</span>
+    <div>
+      <strong>Centre de Recursos Complet (Amb Filtres)</strong>
+      <small>Filtra tots els 27 recursos per SdA i tipus: Web Apps, làmines DIN-A4, iDoceo i Google Docs</small>
+    </div>
+  </a>
+  <a class="resource-card" :href="$withBase('/recursos/#idoceo')">
+    <span class="resource-icon">📊</span>
+    <div>
+      <strong>Paquets iDoceo (.xlsx i .csv)</strong>
+      <small>Accés directe als quaderns mestres, columnes, criteris i rúbriques de Korfbal i Atletisme</small>
+    </div>
+  </a>
   <a class="resource-card" :href="$withBase('/recursos/atletisme/Diana_Autoavaluacio_Chromebooks.html')" target="_blank" rel="noopener">
     <span class="resource-icon">💻</span>
     <div>
@@ -273,20 +287,6 @@ const resetFilters = () => {
     <div>
       <strong>Simulador de Qualificacions (Decret 175/2022)</strong>
       <small>Calculadora interactiva dels 7 criteris (AE, AN, AS, NA)</small>
-    </div>
-  </a>
-  <a class="resource-card" :href="$withBase('/recursos/korfbal/Guia_Docent_SdA_Korfbal_CS.html')" target="_blank" rel="noopener">
-    <span class="resource-icon">📋</span>
-    <div>
-      <strong>Guia Korfbal per a Google Docs</strong>
-      <small>Amb botó de còpia nativa al porta-retalls conservant estils</small>
-    </div>
-  </a>
-  <a class="resource-card" :href="$withBase('/recursos/atletisme/Guia_Docent_SdA_Atletisme_CS.html')" target="_blank" rel="noopener">
-    <span class="resource-icon">📖</span>
-    <div>
-      <strong>Guia Atletisme per a Google Docs</strong>
-      <small>Les 10 sessions maquetades amb taules d'estils inline</small>
     </div>
   </a>
 </div>

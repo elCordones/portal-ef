@@ -10,7 +10,7 @@
 ## 🎯 1. Capçalera i Metadades Curriculars
 * **Eix temàtic:** *Aplicació global en Lliga Coeducativa 4x4 a 2 zones amb rotació olímpica de 35 minuts, escalfament autònom liderat per l'equip i heteroavaluació sumativa docent a iDoceo.*
 * **Espai físic:** 2 camps complets de Korfbal escolar (14 x 15 m cadascun, dividits en Zona Nord i Zona Sud) + Taula Tècnica Central.
-* **Inventari de material:** 2 pals oficials de Korfbal + 2 cèrcols alts (4 cistelles en total per habilitar les 2 zones a cada camp), 5 pilotes de Korfbal, 25 petos de 5 colors, tauleta docent amb **iDoceo**, cronòmetres i 5 Àlbums de Cartes.
+* **Inventari de material:** 2 pals oficials de Korfbal + 2 cèrcols alts (4 cistelles en total per habilitar les 2 zones a cada camp), 5 pilotes de Korfbal, 25 petos de 5 colors, tauleta docent amb **iDoceo**, cronòmetres, 5 Àlbums de Cartes i l'<a :href="$withBase('/recursos/korfbal/Acta_Torneig_Taula_Control_Korfbal.html')" target="_blank" rel="noopener">Acta de Lliga i Taula de Control (DIN-A4)</a>.
 * **Mesures DUA de la sessió:**
   * **Autonomia i Mentoria (5è i 6è):** Els capitans de 6è condueixen l'escalfament autònom del seu equip en cotutoria amb l'alumnat de 5è (Crit. 1.1).
   * **TEA i TDAH:** Seqüència d'enfrontaments publicada a la pissarra des del minut 0 i rols estructurats a la Taula Tècnica Central.

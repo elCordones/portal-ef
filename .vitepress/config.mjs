@@ -57,31 +57,11 @@ export default defineConfig({
       {
         text: '🛠️ Web Apps i Recursos',
         items: [
-          {
-            text: '💻 Web Apps Interactives (Chromebooks i Docent)',
-            items: [
-              { text: '🎯 Web App: Diana d\'Autoavaluació (Chromebooks)', link: '/recursos/atletisme/Diana_Autoavaluacio_Chromebooks.html', target: '_blank' },
-              { text: '🧮 Simulador de Qualificacions (Decret 175/2022)', link: '/recursos/atletisme/Rubrica_Avaluacio_SdA_Atletisme.html', target: '_blank' },
-              { text: '📔 Àlbum i Laboratori Tàctic de Korfbal', link: '/recursos/korfbal/Album_Cartes_Tactiques_Korfbal.html', target: '_blank' }
-            ]
-          },
-          {
-            text: '🖨️ Imprimibles DIN-A4 i Gamificació',
-            items: [
-              { text: '🃏 Baralla de 8 Cartes Tàctiques (TCG Korfbal)', link: '/recursos/korfbal/Cartes_Tactiques_Korfbal_Imprimibles.html', target: '_blank' },
-              { text: '🛂 Passaport Atlètic Cooperatiu d\'Equip', link: '/recursos/atletisme/Passaport_Athletic_Alumnat.html', target: '_blank' },
-              { text: '🇫🇷 Fitxa Bilingüe Coavaluació Relleus (CAT/FR)', link: '/recursos/atletisme/Coavaluacio_Relleus_Alumnat.html', target: '_blank' }
-            ]
-          },
-          {
-            text: '📋 Guies Google Docs i Quaderns iDoceo',
-            items: [
-              { text: '📖 Guia Docent Korfbal (Copiar a Google Docs)', link: '/recursos/korfbal/Guia_Docent_SdA_Korfbal_CS.html', target: '_blank' },
-              { text: '📖 Guia Docent Atletisme (Copiar a Google Docs)', link: '/recursos/atletisme/Guia_Docent_SdA_Atletisme_CS.html', target: '_blank' },
-              { text: '📊 Rúbrica i Paquet iDoceo — Korfbal', link: '/korfbal/avaluacio' },
-              { text: '📊 Rúbrica i Paquet iDoceo — Atletisme', link: '/atletisme/avaluacio' }
-            ]
-          }
+          { text: '🧭 Centre de Recursos Complet (Amb Filtres)', link: '/recursos/' },
+          { text: '💻 Web Apps Interactives i Simuladors', link: '/recursos/#web-apps' },
+          { text: '🖨️ Imprimibles DIN-A4 i Gamificació', link: '/recursos/#imprimibles' },
+          { text: '📊 Paquets iDoceo (.xlsx / .csv)', link: '/recursos/#idoceo' },
+          { text: '📋 Guies Google Docs i Apps Script', link: '/recursos/#guies' }
         ]
       },
       { text: '🚀 Guia del Portal', link: '/ARQUITECTURA_I_GUIA_PORTAL_WEB' }
@@ -142,6 +122,28 @@ export default defineConfig({
             { text: 'S8 (45\'): Pilota medicinal i Para-Atletisme', link: '/atletisme/sessions/sessio-08' },
             { text: 'S9 (60\'): El Gran Míting Cooperatiu', link: '/atletisme/sessions/sessio-09' },
             { text: 'S10 (45\'): Diana Chromebooks i cloenda', link: '/atletisme/sessions/sessio-10' }
+          ]
+        }
+      ],
+
+      '/recursos/': [
+        {
+          text: '🛠️ Centre de Web Apps i Recursos',
+          collapsed: false,
+          items: [
+            { text: '🧭 Tots els Recursos (Amb Filtres)', link: '/recursos/' },
+            { text: '💻 Web Apps i Simuladors', link: '/recursos/#web-apps' },
+            { text: '🖨️ Imprimibles DIN-A4 i Gamificació', link: '/recursos/#imprimibles' },
+            { text: '📊 Paquets iDoceo (.xlsx / .csv)', link: '/recursos/#idoceo' },
+            { text: '📋 Guies Google Docs i Scripts', link: '/recursos/#guies' }
+          ]
+        },
+        {
+          text: '📚 Anar a les Situacions d\'Aprenentatge',
+          collapsed: false,
+          items: [
+            { text: '🏀 SdA 1 · Korfbal Coeducatiu', link: '/korfbal/' },
+            { text: '🏃 SdA 2 · Atletisme Cooperatiu', link: '/atletisme/' }
           ]
         }
       ]

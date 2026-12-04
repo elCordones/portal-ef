@@ -31,10 +31,10 @@ export default {
 
       const coreLinks = [
         { label: '🎯 Resum', path: `${prefix}/` },
-        { label: '📋 Prog.', path: `${prefix}/programacio` },
-        { label: '🧩 DUA', path: `${prefix}/dua-metodologia` },
-        { label: isKorfbal ? '🃏 TCG' : '🛂 Passaport', path: `${prefix}/materials` },
-        { label: '📊 Avaluació', path: `${prefix}/avaluacio` }
+        { label: '📋 Prog.', path: `${prefix}/programacio.html` },
+        { label: '🧩 DUA', path: `${prefix}/dua-metodologia.html` },
+        { label: isKorfbal ? '🃏 TCG' : '🛂 Passaport', path: `${prefix}/materials.html` },
+        { label: '📊 Avaluació', path: `${prefix}/avaluacio.html` }
       ];
 
       const sessionLinks = Array.from({ length: totalSessions }, (_, i) => {
@@ -42,7 +42,7 @@ export default {
         return {
           label: `S${i + 1}`,
           title: `Anar a la Sessió ${i + 1}`,
-          path: `${prefix}/sessions/sessio-${num}`
+          path: `${prefix}/sessions/sessio-${num}.html`
         };
       });
 

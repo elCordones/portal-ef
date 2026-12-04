@@ -64,6 +64,13 @@ Fes clic en qualsevol recurs per obrir-lo en una pestanya nova i imprimir-lo dir
       <small>Format de 2 còpies per full A4 per avaluar el Poste i el Doorloopbal</small>
     </div>
   </a>
+  <a class="resource-card" :href="$withBase('/recursos/korfbal/Acta_Torneig_Taula_Control_Korfbal.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">📋</span>
+    <div>
+      <strong>Acta del Torneig, Rondes i Taula de Control (S7–S8)</strong>
+      <small>Pack de 3 fulls DIN-A4 (Taula Central + Camp 1 + Camp 2) amb enfrontaments R1–R5</small>
+    </div>
+  </a>
   <a class="resource-card" :href="$withBase('/recursos/korfbal/Infografia_Presentacio_Korfbal_Alumnat.html')" target="_blank" rel="noopener">
     <span class="resource-icon">🎨</span>
     <div>

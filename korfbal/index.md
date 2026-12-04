@@ -82,6 +82,13 @@ Creat el 1902 pel mestre neerlandès **Nico Broekhuysen**, el Korfbal és l'úni
       <small>Carpeta col·lectiva per adherir les 8 cartes i autoavaluar-se</small>
     </div>
   </a>
+  <a class="resource-card" :href="$withBase('/recursos/korfbal/Acta_Torneig_Taula_Control_Korfbal.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">📋</span>
+    <div>
+      <strong>Acta del Torneig i Taula de Control (S7–S8)</strong>
+      <small>3 fulls DIN-A4 amb quadre d'enfrontaments R1–R5, Cartes TCG i actes per camp</small>
+    </div>
+  </a>
   <a class="resource-card" :href="$withBase('/recursos/korfbal/iDoceo/Avaluacio_iDoceo_SdA_Korfbal.xlsx')" download>
     <span class="resource-icon">📊</span>
     <div>

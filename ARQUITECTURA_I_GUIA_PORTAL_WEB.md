@@ -36,6 +36,9 @@ Portal EF/
 │   ├── korfbal/                      (Guia Docs, 8 Cartes TCG, Àlbum, Rols, Coavaluació i iDoceo XLSX/CSV)
 │   └── atletisme/                    (Web App Diana Chromebooks, Passaport, Relleus FR, Simulador i iDoceo)
 │
+├── recursos/
+│   └── index.md                      (Centre de Recursos /recursos/ amb doble filtre en viu per SdA i tipus)
+│
 ├── korfbal/                          (🏀 SdA 1: Korfbal Coeducatiu: Tothom Suma! — 8 Sessions)
 │   ├── index.md                      (Visió global, pilars coeducatius i recursos directes)
 │   ├── programacio.md                (4 CE, 7 Criteris ponderats Decret 175/2022 i mapa setmanal)
@@ -114,10 +117,10 @@ Cada vegada que afegeixis una nova SdA o modifiquis una sessió i executis `.\de
 El portal està dissenyat amb una arquitectura escalable capaç d'allotjar **10, 15 o 20 Situacions d'Aprenentatge** sense saturar la barra superior de navegació:
 
 1. **Crear la carpeta de la nova SdA** (ex: `acrosport/`) amb l'estructura modular: `index.md`, `programacio.md`, `dua-metodologia.md`, `materials.md`, `avaluacio.md` i `sessions/sessio-01.md`...
-2. **Desar els imprimibles, Web Apps i quaderns d'iDoceo** a `public/recursos/acrosport/`.
-3. **Registrar l'SdA als desplegables categoritzats de `.vitepress/config.mjs`**:
-   * Dins de `themeConfig.nav`, afegir l'entrada sota el grup del seu cicle educatiu dins del desplegable **`📚 Situacions d'Aprenentatge`** (i les seves eines destacades dins de **`🛠️ Web Apps i Recursos`**).
-   * Dins de `themeConfig.sidebar`, afegir l'arbre lateral per a `/acrosport/`.
+2. **Desar els imprimibles, Web Apps i quaderns d'iDoceo** a `public/recursos/acrosport/` i registrar-los a `recursos/index.md` dins el filtre corresponent.
+3. **Registrar l'SdA als desplegables i sidebar de `.vitepress/config.mjs`**:
+   * Dins de `themeConfig.nav`, afegir l'entrada sota el grup del seu cicle educatiu dins del desplegable **`📚 Situacions d'Aprenentatge`** (mantenint **`🛠️ Web Apps i Recursos`** com a accés directe a les seccions del Hub `/recursos/`).
+   * Dins de `themeConfig.sidebar`, afegir l'arbre lateral per a `/acrosport/` i l'accés directe dins la secció de `'/recursos/'`.
 4. **Activar la barra píndola superior (`.sda-quickbar`) a `.vitepress/theme/index.js`**:
    * Afegir la detecció de la nova ruta a `currentSda` i `renderQuickBar` perquè totes les pàgines de la nova SdA mostrin automàticament les píndoles d'accés ràpid (`S1`, `S2`...).
 5. **Afegir la targeta al Bento Grid filtrable de `index.md`**:

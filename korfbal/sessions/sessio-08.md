@@ -10,7 +10,7 @@
 ## 🎯 1. Capçalera i Metadades Curriculars
 * **Eix temàtic:** *Tasca Autèntica de Cloenda: "El Gran Torneig Coeducatiu: Tothom Suma!" amb activació estratègica de les Cartes Tàctiques (#01 a #07), puntuació ètica de Joc Net, desbloqueig de la Carta Llegendària #08 i Diana d'Autoavaluació.*
 * **Espai físic:** Gimnàs o pista poliesportiva amb 2 camps simultanis de 4x4 + Taula Central d'Activació de Cartes i Gran Marcador Coeducatiu.
-* **Inventari de material:** 2 pals de Korfbal + 2 cèrcols alts, 4 pilotes, 25 petos, altaveu Bluetooth per a l'escalfament musical, els 5 <a :href="$withBase('/recursos/korfbal/Album_Cartes_Tactiques_Korfbal.html')" target="_blank" rel="noopener">Àlbums d'Equip</a> amb les cartes #01–#07, les Cartes Daurades #08, llapis de colors per a la Diana d'Autoavaluació i el Gran Marcador de Joc Net.
+* **Inventari de material:** 2 pals de Korfbal + 2 cèrcols alts, 4 pilotes, 25 petos, altaveu Bluetooth per a l'escalfament musical, els 5 <a :href="$withBase('/recursos/korfbal/Album_Cartes_Tactiques_Korfbal.html')" target="_blank" rel="noopener">Àlbums d'Equip</a> amb les cartes #01–#07, les Cartes Daurades #08, llapis de colors per a la Diana d'Autoavaluació i el Pack d'<a :href="$withBase('/recursos/korfbal/Acta_Torneig_Taula_Control_Korfbal.html')" target="_blank" rel="noopener">Actes del Torneig i Taula de Control (3 fulls DIN-A4)</a>.
 * **Mesures DUA de la sessió:**
   * **Puntuació Inclusiva "Tothom Suma":** Les accions de cooperació mixta (+2p), arbitratge just (+2p) i joc net (+3p) tenen més pes que la cistella individual (+1p), garantint que tots els perfils d'alumnat aportin punts decisius.
   * **TEA i TDAH:** Diana d'Autoavaluació visual de 4 radis concèntrics (escala 1 a 4) integrada al mateix Àlbum d'Equip.
@@ -90,6 +90,16 @@
 | **Torn 3 (18' – 22')** | Equip 4 vs Equip 5 | Equip 1 vs Equip 3 | **Equip 2:** Validació de Cartes TCG, Arbitratge i Marcador Ètic |
 | **Torn 4 (22' – 26')** | Equip 2 vs Equip 4 | Equip 5 vs Equip 3 | **Equip 1:** Validació de Cartes TCG, Arbitratge i Marcador Ètic |
 | **Torn 5 (26' – 30')** | Equip 1 vs Equip 4 | Equip 2 vs Equip 5 | **Equip 3:** Validació de Cartes TCG, Arbitratge i Marcador Ètic |
+
+<div class="resource-grid">
+  <a class="resource-card" :href="$withBase('/recursos/korfbal/Acta_Torneig_Taula_Control_Korfbal.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">📋</span>
+    <div>
+      <strong>Pack d'Actes del Torneig i Taula de Control (3 fulls DIN-A4)</strong>
+      <small>Full 1: Quadre de rondes R1–R5, xuleta TCG i Gran Marcador · Fulls 2 i 3: Actes de Camp 1 i Camp 2</small>
+    </div>
+  </a>
+</div>
 
 ---
 

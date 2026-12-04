@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acta del Torneig Final i Taula de Control — Korfbal Coeducatiu</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a8a'/%3E%3Ccircle cx='32' cy='25' r='13' fill='none' stroke='%23fbbf24' stroke-width='4'/%3E%3Cpath d='M22 25 H42 M32 12 V38' stroke='%23ffffff' stroke-width='2.5'/%3E%3Crect x='16' y='44' width='32' height='10' rx='4' fill='%2316a34a'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1e3a8a;
+      --navy-soft: #eff6ff;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --green-border: #86efac;
+      --blue: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --blue-border: #93c5fd;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --amber-border: #fcd34d;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --bg: #eef2f6;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 7mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.3;
+    }
+
+    h1, h2, h3, .font-head {
+      font-family: 'Outfit', 'Segoe UI', system-ui, sans-serif;
+      letter-spacing: -0.015em;
+    }
+
+    /* Toolbar només pantalla */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    }
+
+    .toolbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+
+    .btn-green {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: var(--green-border);
+    }
+
+    .btn-blue {
+      background: var(--blue-soft);
+      color: var(--blue);
+      border-color: var(--blue-border);
+    }
+
+    .btn-danger {
+      margin-left: auto;
+      color: #b91c1c;
+      border-color: #fecaca;
+      background: #fef2f2;
+    }
+
+    .team-customizer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .team-customizer strong {
+      color: var(--text);
+    }
+
+    .team-input-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+    }
+
+    .team-input-wrap span {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.74rem;
+    }
+
+    .team-input-wrap input {
+      border: none;
+      background: transparent;
+      width: 98px;
+      font-size: 0.76rem;
+      font-family: inherit;
+      color: var(--text);
+      outline: none;
+    }
+
+    /* Fulls DIN-A4 */
+    .sheets-wrapper {
+      max-width: 210mm;
+      margin: 16px auto 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .sheet {
+      background: #ffffff;
+      width: 100%;
+      min-height: 279mm;
+      padding: 8mm 9mm;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    /* Capçaleres de full */
+    .sheet-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2.5px solid var(--navy);
+    }
+
+    .sheet-2 .sheet-head {
+      border-bottom-color: var(--green);
+    }
+
+    .sheet-3 .sheet-head {
+      border-bottom-color: var(--blue);
+    }
+
+    .sheet-kicker {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    .sheet-2 .sheet-kicker { color: var(--green); }
+    .sheet-3 .sheet-kicker { color: var(--blue); }
+
+    .sheet-head h1 {
+      margin: 1px 0 2px;
+      font-size: 1.18rem;
+      line-height: 1.15;
+      color: var(--text);
+    }
+
+    .sheet-sub {
+      margin: 0;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .meta-boxes {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      align-items: flex-end;
+      font-size: 0.72rem;
+      white-space: nowrap;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .inline-fill {
+      border: none;
+      border-bottom: 1.5px solid #94a3b8;
+      background: transparent;
+      font-family: inherit;
+      font-size: 0.73rem;
+      color: var(--text);
+      padding: 1px 3px;
+      width: 92px;
+      outline: none;
+    }
+
+    .inline-fill.short { width: 72px; }
+
+    .check-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-weight: 600;
+    }
+
+    /* Seccions Pàgina 1 */
+    .section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 2px 0 3px;
+    }
+
+    .section-title small {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    table.grid-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.74rem;
+    }
+
+    table.grid-table th,
+    table.grid-table td {
+      border: 1px solid #cbd5e1;
+      padding: 4px 6px;
+      vertical-align: middle;
+    }
+
+    table.grid-table th {
+      background: #f1f5f9;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 0.72rem;
+      text-align: center;
+      color: #1e293b;
+    }
+
+    .col-c1 { background: var(--green-soft); color: #14532d; font-weight: 600; text-align: center; }
+    .col-c2 { background: var(--blue-soft); color: #1e3a8a; font-weight: 600; text-align: center; }
+    .col-arb { background: var(--amber-soft); color: #78350f; font-weight: 700; text-align: center; }
+    .col-ronda { font-family: 'Outfit', sans-serif; font-weight: 800; text-align: center; white-space: nowrap; }
+
+    .two-col-ref {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 8px;
+    }
+
+    .ref-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 6px 8px;
+      background: #f8fafc;
+    }
+
+    .ref-card h2 {
+      margin: 0 0 4px;
+      font-size: 0.8rem;
+      color: var(--navy);
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+    }
+
+    .points-badges {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px 6px;
+      font-size: 0.71rem;
+      margin-bottom: 5px;
+    }
+
+    .pt-pill {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 5px;
+      padding: 2px 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .pt-pill strong {
+      color: var(--navy);
+      font-family: 'Outfit', sans-serif;
+      white-space: nowrap;
+    }
+
+    .pt-pill.full {
+      grid-column: span 2;
+      background: #fefce8;
+      border-color: #fde68a;
+    }
+
+    .tcg-mini {
+      font-size: 0.67rem;
+      line-height: 1.32;
+      color: #334155;
+      background: #ffffff;
+      border: 1px dashed #cbd5e1;
+      border-radius: 6px;
+      padding: 4px 6px;
+    }
+
+    .tcg-mini strong {
+      color: var(--amber);
+    }
+
+    .roles-list {
+      margin: 0 0 5px;
+      padding: 0;
+      list-style: none;
+      font-size: 0.7rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+    }
+
+    .roles-list li {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 5px;
+      padding: 2.5px 6px;
+    }
+
+    .signals-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px;
+      font-size: 0.66rem;
+    }
+
+    .signal-item {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid var(--amber);
+      border-radius: 4px;
+      padding: 2.5px 5px;
+    }
+
+    /* Marcador Acumulat */
+    .score-input {
+      width: 100%;
+      border: none;
+      background: transparent;
+      text-align: center;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text);
+      outline: none;
+      padding: 2px 0;
+    }
+
+    .score-input::-webkit-inner-spin-button,
+    .score-input::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    .cell-arb-rest {
+      background: #fffbeb;
+      color: #92400e;
+      font-size: 0.67rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .cell-total {
+      background: #eff6ff;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 0.88rem;
+      color: var(--navy);
+      text-align: center;
+    }
+
+    .note-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 5px 8px;
+      font-size: 0.7rem;
+      color: var(--muted);
+    }
+
+    /* Pàgines 2 i 3: Targetes de ronda per camp */
+    .field-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+
+    .sheet-2 .field-banner {
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      color: #14532d;
+    }
+
+    .sheet-3 .field-banner {
+      background: var(--blue-soft);
+      border: 1px solid var(--blue-border);
+      color: #1e3a8a;
+    }
+
+    .rounds-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .round-card {
+      border: 1.5px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .sheet-2 .round-card { border-color: #86efac; }
+    .sheet-3 .round-card { border-color: #93c5fd; }
+
+    .round-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 4px 8px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .sheet-2 .round-head {
+      background: #dcfce7;
+      color: #14532d;
+      border-bottom: 1px solid #86efac;
+    }
+
+    .sheet-3 .round-head {
+      background: #dbeafe;
+      color: #1e3a8a;
+      border-bottom: 1px solid #93c5fd;
+    }
+
+    .round-badge {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 0.8rem;
+    }
+
+    .round-arb {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(15, 23, 42, 0.15);
+      border-radius: 999px;
+      padding: 1px 8px;
+      font-size: 0.7rem;
+      color: #78350f;
+    }
+
+    .zone-checks {
+      font-size: 0.69rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    table.match-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.72rem;
+    }
+
+    table.match-table th,
+    table.match-table td {
+      border: 1px solid #e2e8f0;
+      padding: 4px 5px;
+      text-align: center;
+    }
+
+    table.match-table th {
+      background: #f8fafc;
+      font-size: 0.67rem;
+      font-weight: 700;
+      color: #334155;
+    }
+
+    table.match-table td.team-cell {
+      text-align: left;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 0.77rem;
+      width: 24%;
+      padding-left: 8px;
+    }
+
+    table.match-table td.tally-cell {
+      height: 24px;
+    }
+
+    table.match-table td.total-cell {
+      width: 10%;
+      background: #f8fafc;
+      font-weight: 800;
+    }
+
+    .match-input {
+      width: 100%;
+      border: none;
+      background: transparent;
+      text-align: center;
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text);
+      outline: none;
+    }
+
+    .round-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 3.5px 8px;
+      background: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+      font-size: 0.69rem;
+      color: var(--muted);
+    }
+
+    .round-obs {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .round-obs input {
+      flex: 1;
+      border: none;
+      border-bottom: 1px dashed #94a3b8;
+      background: transparent;
+      font-family: inherit;
+      font-size: 0.7rem;
+      color: var(--text);
+      outline: none;
+    }
+
+    /* Footer obligatori apps-escolars */
+    .app-footer {
+      margin-top: auto;
+      padding: 0.5rem 1rem;
+      background-color: #f8f9fa;
+      border-top: 1px solid #e9ecef;
+      text-align: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.8rem;
+      color: #5d7066;
+    }
+
+    .app-footer .footer-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem 0.55rem;
+    }
+
+    .app-footer .footer-author {
+      font-weight: 600;
+      color: #343a40;
+    }
+
+    .app-footer .footer-sep {
+      color: #adb5bd;
+    }
+
+    .app-footer .footer-license a {
+      color: #0d6efd;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .app-footer .footer-license a:hover {
+      text-decoration: underline;
+    }
+
+    .app-footer .footer-badge {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .app-footer .footer-badge img {
+      height: 20px;
+      width: auto;
+      display: block;
+    }
+
+    @media (max-width: 780px) {
+      .two-col-ref {
+        grid-template-columns: 1fr;
+      }
+      .sheet {
+        min-height: auto;
+        padding: 12px;
+      }
+      .btn-danger {
+        margin-left: 0;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .toolbar,
+      .app-footer {
+        display: none !important;
+      }
+      .sheets-wrapper {
+        margin: 0;
+        max-width: 100%;
+        gap: 0;
+      }
+      .sheet {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+        min-height: 0;
+        height: auto;
+        page-break-after: always;
+        break-after: page;
+      }
+      .sheet:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      body.print-only-1 .sheet-2,
+      body.print-only-1 .sheet-3 {
+        display: none !important;
+      }
+      body.print-only-2 .sheet-1,
+      body.print-only-2 .sheet-3 {
+        display: none !important;
+      }
+      body.print-only-3 .sheet-1,
+      body.print-only-3 .sheet-2 {
+        display: none !important;
+      }
+      body.print-only-1 .sheet-1,
+      body.print-only-2 .sheet-2,
+      body.print-only-3 .sheet-3 {
+        page-break-after: auto;
+        break-after: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="toolbar-actions">
+      <button type="button" class="btn btn-primary" onclick="printSheet('all')">🖨️ Imprimir Pack Complet (3 pàg. A4)</button>
+      <button type="button" class="btn" onclick="printSheet('1')">🧭 Només Taula Central (Pàg. 1)</button>
+      <button type="button" class="btn btn-green" onclick="printSheet('2')">🟢 Només Camp 1 (Pàg. 2)</button>
+      <button type="button" class="btn btn-blue" onclick="printSheet('3')">🔵 Només Camp 2 (Pàg. 3)</button>
+      <button type="button" class="btn btn-danger" onclick="resetAll()">🗑️ Netejar dades</button>
+    </div>
+    <div class="team-customizer">
+      <strong>Noms dels equips (opcional):</strong>
+      <label class="team-input-wrap"><span>Eq.1</span><input type="text" data-team-input="1" placeholder="Equip 1" oninput="updateTeamNames()"></label>
+      <label class="team-input-wrap"><span>Eq.2</span><input type="text" data-team-input="2" placeholder="Equip 2" oninput="updateTeamNames()"></label>
+      <label class="team-input-wrap"><span>Eq.3</span><input type="text" data-team-input="3" placeholder="Equip 3" oninput="updateTeamNames()"></label>
+      <label class="team-input-wrap"><span>Eq.4</span><input type="text" data-team-input="4" placeholder="Equip 4" oninput="updateTeamNames()"></label>
+      <label class="team-input-wrap"><span>Eq.5</span><input type="text" data-team-input="5" placeholder="Equip 5" oninput="updateTeamNames()"></label>
+    </div>
+  </div>
+</div>
+
+<main class="sheets-wrapper">
+
+  <!-- PÀGINA 1: TAULA DE CONTROL CENTRAL -->
+  <section class="sheet sheet-1" aria-label="Taula de Control Central">
+    <header class="sheet-head">
+      <div>
+        <div class="sheet-kicker">🏀 SdA Korfbal Coeducatiu · Full 1 de 3 · Taula de Control Central</div>
+        <h1>Gran Torneig «Tothom Suma!» — Quadre i Marcador</h1>
+        <p class="sheet-sub">Full mestre per a l'equip de Taula Central i Cos Arbitral: enfrontaments per ronda, regles TCG i marcador acumulat.</p>
+      </div>
+      <div class="meta-boxes">
+        <div class="meta-row">
+          <span>Curs/Grup: <input type="text" class="inline-fill short" data-persist="meta_grup" placeholder="5è-6è ___"></span>
+          <span>Data: <input type="text" class="inline-fill short" data-persist="meta_data" placeholder="__/__/2026"></span>
+        </div>
+        <div class="meta-row">
+          <span>Modalitat:</span>
+          <label class="check-inline"><input type="checkbox" data-persist-chk="mod_s8"> Torneig S8 (4')</label>
+          <label class="check-inline"><input type="checkbox" data-persist-chk="mod_s7"> Lliga S7 (7')</label>
+        </div>
+      </div>
+    </header>
+
+    <div>
+      <div class="section-title">
+        <span>🔄 Quadre Oficial d'Enfrontaments i Rotacions (5 Rondes)</span>
+        <small>Marqueu ✓ quan acabi cada ronda i recolliu les actes dels camps 1 i 2</small>
+      </div>
+      <table class="grid-table">
+        <thead>
+          <tr>
+            <th style="width: 14%;">Ronda</th>
+            <th style="width: 28%; background: #dcfce7; color: #14532d;">🟢 Camp 1 (4×4)</th>
+            <th style="width: 28%; background: #dbeafe; color: #1e3a8a;">🔵 Camp 2 (4×4)</th>
+            <th style="width: 23%; background: #fef3c7; color: #78350f;">⚖️ Àrbitres i Taula</th>
+            <th style="width: 7%;">Fet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-ronda">Ronda 1</td>
+            <td class="col-c1"><span data-team="1">Equip 1</span> vs <span data-team="2">Equip 2</span></td>
+            <td class="col-c2"><span data-team="3">Equip 3</span> vs <span data-team="4">Equip 4</span></td>
+            <td class="col-arb"><span data-team="5">Equip 5</span></td>
+            <td style="text-align:center;"><input type="checkbox" data-persist-chk="r1_done"></td>
+          </tr>
+          <tr>
+            <td class="col-ronda">Ronda 2</td>
+            <td class="col-c1"><span data-team="5">Equip 5</span> vs <span data-team="1">Equip 1</span></td>
+            <td class="col-c2"><span data-team="2">Equip 2</span> vs <span data-team="3">Equip 3</span></td>
+            <td class="col-arb"><span data-team="4">Equip 4</span></td>
+            <td style="text-align:center;"><input type="checkbox" data-persist-chk="r2_done"></td>
+          </tr>
+          <tr>
+            <td class="col-ronda">Ronda 3</td>
+            <td class="col-c1"><span data-team="4">Equip 4</span> vs <span data-team="5">Equip 5</span></td>
+            <td class="col-c2"><span data-team="1">Equip 1</span> vs <span data-team="3">Equip 3</span></td>
+            <td class="col-arb"><span data-team="2">Equip 2</span></td>
+            <td style="text-align:center;"><input type="checkbox" data-persist-chk="r3_done"></td>
+          </tr>
+          <tr>
+            <td class="col-ronda">Ronda 4</td>
+            <td class="col-c1"><span data-team="2">Equip 2</span> vs <span data-team="4">Equip 4</span></td>
+            <td class="col-c2"><span data-team="5">Equip 5</span> vs <span data-team="3">Equip 3</span></td>
+            <td class="col-arb"><span data-team="1">Equip 1</span></td>
+            <td style="text-align:center;"><input type="checkbox" data-persist-chk="r4_done"></td>
+          </tr>
+          <tr>
+            <td class="col-ronda">Ronda 5</td>
+            <td class="col-c1"><span data-team="1">Equip 1</span> vs <span data-team="4">Equip 4</span></td>
+            <td class="col-c2"><span data-team="2">Equip 2</span> vs <span data-team="5">Equip 5</span></td>
+            <td class="col-arb"><span data-team="3">Equip 3</span></td>
+            <td style="text-align:center;"><input type="checkbox" data-persist-chk="r5_done"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="two-col-ref">
+      <div class="ref-card">
+        <h2>🌟 Puntuació «Tothom Suma!» i Cartes TCG</h2>
+        <div class="points-badges">
+          <div class="pt-pill"><span>🏀 Cistella Mixta</span><strong>+2 p</strong></div>
+          <div class="pt-pill"><span>🎯 Cistella 360°</span><strong>+1 p</strong></div>
+          <div class="pt-pill"><span>🤝 Bonus Joc Net</span><strong>+3 p</strong></div>
+          <div class="pt-pill"><span>⚖️ Arbitratge Bo</span><strong>+2 p</strong></div>
+          <div class="pt-pill full"><span>🃏 Carta TCG activada (1 per partit abans d'iniciar)</span><strong>+1 a +3 p</strong></div>
+        </div>
+        <div class="tcg-mini">
+          <strong>Xuleta ràpida de poders (Custodi mostra la carta a la Taula):</strong><br>
+          <strong>#01 Torre:</strong> +2p si la 1a cistella arriba sense bot.<br>
+          <strong>#02 Tall Llampec:</strong> +1p extra per cistella després de tall.<br>
+          <strong>#03 Korf 360°:</strong> +2p per cistella des de darrere del pal.<br>
+          <strong>#04 Muralla:</strong> +1p Joc Net per «Defensat» legal provocat.<br>
+          <strong>#05 Poste Mestre:</strong> 1 tir lliure extra si assisteix el poste.<br>
+          <strong>#06 Camaleó:</strong> Permet 1 canvi immediat de zones atac/defensa.<br>
+          <strong>#07 Zero Faltes:</strong> +3p si l'equip acaba amb 0 faltes personals.
+        </div>
+      </div>
+
+      <div class="ref-card">
+        <h2>⚖️ Repartiment dels 5 Alumnes i 4 Senyals</h2>
+        <ul class="roles-list">
+          <li><strong>1. 🟢 Àrbitre/a Camp 1:</strong> Xiula passes/bot, línia central i faltes.</li>
+          <li><strong>2. 🛡️ Jutge Defensat Camp 1:</strong> Valida tirs i anota a l'Acta Camp 1.</li>
+          <li><strong>3. 🔵 Àrbitre/a Camp 2:</strong> Xiula passes/bot, línia central i faltes.</li>
+          <li><strong>4. 🛡️ Jutge Defensat Camp 2:</strong> Valida tirs i anota a l'Acta Camp 2.</li>
+          <li><strong>5. 📋 Cap de Taula Central:</strong> Cronòmetre, Cartes TCG i Marcador.</li>
+        </ul>
+        <div class="signals-grid">
+          <div class="signal-item"><strong>1. Passes / Bot:</strong><br>Rotar avantbraços: <em>«PASSES!»</em></div>
+          <div class="signal-item"><strong>2. Línia Central:</strong><br>Assenyalar línia: <em>«LÍNIA DE ZONA!»</em></div>
+          <div class="signal-item"><strong>3. Tir Defensat:</strong><br>Braç amunt + paleta: <em>«DEFENSAT!»</em></div>
+          <div class="signal-item"><strong>4. Cada 2 Cistelles:</strong><br>Cercles amb dits: <em>«CANVI DE ZONA!»</em></div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-title">
+        <span>🏆 Gran Marcador Acumulat del Torneig (Traspassar totals de Camp 1 i Camp 2)</span>
+        <small>L'equip que arbitra suma +2p d'Arbitratge Exemplar</small>
+      </div>
+      <table class="grid-table" id="global-board">
+        <thead>
+          <tr>
+            <th style="width: 26%; text-align:left;">Equip (Nom / Color Peto)</th>
+            <th style="width: 9%;">R1</th>
+            <th style="width: 9%;">R2</th>
+            <th style="width: 9%;">R3</th>
+            <th style="width: 9%;">R4</th>
+            <th style="width: 9%;">R5</th>
+            <th style="width: 16%; background:#fef3c7; color:#78350f;">⚖️ Arbitratge (+2p)</th>
+            <th style="width: 13%; background:#dbeafe; color:#1e3a8a;">TOTAL</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-board-team="1">
+            <td style="font-family:'Outfit',sans-serif; font-weight:700;"><span data-team="1">Equip 1</span></td>
+            <td><input class="score-input" type="number" min="0" data-score="1-r1"></td>
+            <td><input class="score-input" type="number" min="0" data-score="1-r2"></td>
+            <td><input class="score-input" type="number" min="0" data-score="1-r3"></td>
+            <td class="cell-arb-rest">⚖️ Arbitra</td>
+            <td><input class="score-input" type="number" min="0" data-score="1-r5"></td>
+            <td><input class="score-input" type="number" min="0" max="2" data-score="1-arb"></td>
+            <td class="cell-total" data-total="1"></td>
+          </tr>
+          <tr data-board-team="2">
+            <td style="font-family:'Outfit',sans-serif; font-weight:700;"><span data-team="2">Equip 2</span></td>
+            <td><input class="score-input" type="number" min="0" data-score="2-r1"></td>
+            <td><input class="score-input" type="number" min="0" data-score="2-r2"></td>
+            <td class="cell-arb-rest">⚖️ Arbitra</td>
+            <td><input class="score-input" type="number" min="0" data-score="2-r4"></td>
+            <td><input class="score-input" type="number" min="0" data-score="2-r5"></td>
+            <td><input class="score-input" type="number" min="0" max="2" data-score="2-arb"></td>
+            <td class="cell-total" data-total="2"></td>
+          </tr>
+          <tr data-board-team="3">
+            <td style="font-family:'Outfit',sans-serif; font-weight:700;"><span data-team="3">Equip 3</span></td>
+            <td><input class="score-input" type="number" min="0" data-score="3-r1"></td>
+            <td><input class="score-input" type="number" min="0" data-score="3-r2"></td>
+            <td><input class="score-input" type="number" min="0" data-score="3-r3"></td>
+            <td><input class="score-input" type="number" min="0" data-score="3-r4"></td>
+            <td class="cell-arb-rest">⚖️ Arbitra</td>
+            <td><input class="score-input" type="number" min="0" max="2" data-score="3-arb"></td>
+            <td class="cell-total" data-total="3"></td>
+          </tr>
+          <tr data-board-team="4">
+            <td style="font-family:'Outfit',sans-serif; font-weight:700;"><span data-team="4">Equip 4</span></td>
+            <td><input class="score-input" type="number" min="0" data-score="4-r1"></td>
+            <td class="cell-arb-rest">⚖️ Arbitra</td>
+            <td><input class="score-input" type="number" min="0" data-score="4-r3"></td>
+            <td><input class="score-input" type="number" min="0" data-score="4-r4"></td>
+            <td><input class="score-input" type="number" min="0" data-score="4-r5"></td>
+            <td><input class="score-input" type="number" min="0" max="2" data-score="4-arb"></td>
+            <td class="cell-total" data-total="4"></td>
+          </tr>
+          <tr data-board-team="5">
+            <td style="font-family:'Outfit',sans-serif; font-weight:700;"><span data-team="5">Equip 5</span></td>
+            <td class="cell-arb-rest">⚖️ Arbitra</td>
+            <td><input class="score-input" type="number" min="0" data-score="5-r2"></td>
+            <td><input class="score-input" type="number" min="0" data-score="5-r3"></td>
+            <td><input class="score-input" type="number" min="0" data-score="5-r4"></td>
+            <td><input class="score-input" type="number" min="0" data-score="5-r5"></td>
+            <td><input class="score-input" type="number" min="0" max="2" data-score="5-arb"></td>
+            <td class="cell-total" data-total="5"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-strip">
+      <span><strong>🏅 Menció Especial «Club Coeducatiu» del Torneig:</strong> <input type="text" class="inline-fill" style="width:190px;" data-persist="meta_mencio" placeholder="Equip / Motiu de Joc Net"></span>
+      <span><strong>Vistiplau Docent:</strong> _______________</span>
+    </div>
+  </section>
+
+  <!-- PÀGINA 2: ACTA CAMP 1 -->
+  <section class="sheet sheet-2" aria-label="Acta de Pista Camp 1">
+    <header class="sheet-head">
+      <div>
+        <div class="sheet-kicker">🟢 Full 2 de 3 · Acta Oficial de Pista</div>
+        <h1>Acta d'Arbitratge — CAMP 1 (Rondes 1 a 5)</h1>
+        <p class="sheet-sub">Full per a la parella d'Àrbitre i Jutge de Defensat del Camp 1. Anoteu ratlletes (||||) o punts i passeu el Total a la Taula Central.</p>
+      </div>
+      <div class="meta-boxes">
+        <div class="meta-row"><span>Curs/Grup: <input type="text" class="inline-fill short" data-persist="c1_grup" placeholder="5è-6è ___"></span></div>
+        <div class="meta-row"><span>Recordatori: <strong>2 cistelles = canvi de zona!</strong></span></div>
+      </div>
+    </header>
+
+    <div class="field-banner">
+      <span>🏀 <strong>Mixta = +2p</strong> (han tocat pilota nois i noies)</span>
+      <span>🎯 <strong>360° = +1p</strong></span>
+      <span>🤝 <strong>Joc Net = +3p</strong></span>
+      <span>🃏 <strong>Carta TCG = +1 a +3p</strong></span>
+    </div>
+
+    <div class="rounds-stack" id="camp1-rounds"></div>
+  </section>
+
+  <!-- PÀGINA 3: ACTA CAMP 2 -->
+  <section class="sheet sheet-3" aria-label="Acta de Pista Camp 2">
+    <header class="sheet-head">
+      <div>
+        <div class="sheet-kicker">🔵 Full 3 de 3 · Acta Oficial de Pista</div>
+        <h1>Acta d'Arbitratge — CAMP 2 (Rondes 1 a 5)</h1>
+        <p class="sheet-sub">Full per a la parella d'Àrbitre i Jutge de Defensat del Camp 2. Anoteu ratlletes (||||) o punts i passeu el Total a la Taula Central.</p>
+      </div>
+      <div class="meta-boxes">
+        <div class="meta-row"><span>Curs/Grup: <input type="text" class="inline-fill short" data-persist="c2_grup" placeholder="5è-6è ___"></span></div>
+        <div class="meta-row"><span>Recordatori: <strong>2 cistelles = canvi de zona!</strong></span></div>
+      </div>
+    </header>
+
+    <div class="field-banner">
+      <span>🏀 <strong>Mixta = +2p</strong> (han tocat pilota nois i noies)</span>
+      <span>🎯 <strong>360° = +1p</strong></span>
+      <span>🤝 <strong>Joc Net = +3p</strong></span>
+      <span>🃏 <strong>Carta TCG = +1 a +3p</strong></span>
+    </div>
+
+    <div class="rounds-stack" id="camp2-rounds"></div>
+  </section>
+
+</main>
+
+<footer class="app-footer">
+  <div class="footer-content">
+    <span class="footer-author">© David Cordones · 2026</span>
+    <span class="footer-sep" aria-hidden="true">·</span>
+    <span class="footer-license">
+      Codi: <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">AGPL v3</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      Contingut: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" title="Creative Commons Reconeixement-CompartirIgual 4.0">CC BY-SA 4.0</a>
+    </span>
+    <a class="footer-badge" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" aria-label="Llicència Creative Commons BY-SA 4.0">
+      <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg" alt="CC BY-SA 4.0" width="57" height="20" />
+    </a>
+  </div>
+</footer>
+
+<script>
+  const STORAGE_KEY = 'korfbal_torneig_acta_v1';
+
+  const ROUNDS_DATA = {
+    camp1: [
+      { round: 1, a: 1, b: 2, arb: 5 },
+      { round: 2, a: 5, b: 1, arb: 4 },
+      { round: 3, a: 4, b: 5, arb: 2 },
+      { round: 4, a: 2, b: 4, arb: 1 },
+      { round: 5, a: 1, b: 4, arb: 3 }
+    ],
+    camp2: [
+      { round: 1, a: 3, b: 4, arb: 5 },
+      { round: 2, a: 2, b: 3, arb: 4 },
+      { round: 3, a: 1, b: 3, arb: 2 },
+      { round: 4, a: 5, b: 3, arb: 1 },
+      { round: 5, a: 2, b: 5, arb: 3 }
+    ]
+  };
+
+  function buildRoundCard(campId, item) {
+    const keyBase = `${campId}_r${item.round}`;
+    return `
+      <article class="round-card">
+        <div class="round-head">
+          <span class="round-badge">RONDA ${item.round} · <span data-team="${item.a}">Equip ${item.a}</span> vs <span data-team="${item.b}">Equip ${item.b}</span></span>
+          <span class="round-arb">⚖️ Arbitra: <strong data-team="${item.arb}">Equip ${item.arb}</strong></span>
+          <span class="zone-checks">
+            🔄 Canvi zona:
+            <label class="check-inline"><input type="checkbox" data-persist-chk="${keyBase}_z2"> 2g</label>
+            <label class="check-inline"><input type="checkbox" data-persist-chk="${keyBase}_z4"> 4g</label>
+            <label class="check-inline"><input type="checkbox" data-persist-chk="${keyBase}_z6"> 6g</label>
+            <label class="check-inline"><input type="checkbox" data-persist-chk="${keyBase}_z8"> 8g</label>
+          </span>
+        </div>
+        <table class="match-table">
+          <thead>
+            <tr>
+              <th>Equip</th>
+              <th style="width:14%;">🃏 Carta (# / +p)</th>
+              <th style="width:13%;">🎯 360° (+1p)</th>
+              <th style="width:15%;">🏀 Mixta (+2p)</th>
+              <th style="width:14%;">🤝 Joc Net (+3p)</th>
+              <th style="width:10%;">0 Faltes</th>
+              <th style="width:10%;">TOTAL</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${[item.a, item.b].map((teamNum, idx) => {
+              const rowKey = `${keyBase}_t${idx}`;
+              return `
+                <tr>
+                  <td class="team-cell"><span data-team="${teamNum}">Equip ${teamNum}</span></td>
+                  <td class="tally-cell"><input class="match-input" type="text" data-persist="${rowKey}_carta"></td>
+                  <td class="tally-cell"><input class="match-input" type="text" data-persist="${rowKey}_360"></td>
+                  <td class="tally-cell"><input class="match-input" type="text" data-persist="${rowKey}_mixta"></td>
+                  <td class="tally-cell"><input class="match-input" type="text" data-persist="${rowKey}_jn"></td>
+                  <td class="tally-cell"><input type="checkbox" data-persist-chk="${rowKey}_0f"></td>
+                  <td class="total-cell"><input class="match-input" type="text" data-persist="${rowKey}_tot"></td>
+                </tr>
+              `;
+            }).join('')}
+          </tbody>
+        </table>
+        <div class="round-foot">
+          <div class="round-obs">
+            <span>⭐ Joc Net / Observació:</span>
+            <input type="text" data-persist="${keyBase}_obs">
+          </div>
+          <label class="check-inline"><input type="checkbox" data-persist-chk="${keyBase}_ok"> OK Capitans</label>
+        </div>
+      </article>
+    `;
+  }
+
+  document.getElementById('camp1-rounds').innerHTML = ROUNDS_DATA.camp1.map((r) => buildRoundCard('c1', r)).join('');
+  document.getElementById('camp2-rounds').innerHTML = ROUNDS_DATA.camp2.map((r) => buildRoundCard('c2', r)).join('');
+
+  function updateTeamNames() {
+    for (let i = 1; i <= 5; i++) {
+      const input = document.querySelector(`[data-team-input="${i}"]`);
+      const val = (input && input.value.trim()) ? input.value.trim() : `Equip ${i}`;
+      document.querySelectorAll(`[data-team="${i}"]`).forEach((el) => {
+        el.textContent = val;
+      });
+    }
+    saveState();
+  }
+
+  function recalcTotals() {
+    for (let t = 1; t <= 5; t++) {
+      const inputs = document.querySelectorAll(`[data-score^="${t}-"]`);
+      let sum = 0;
+      let hasAny = false;
+      inputs.forEach((inp) => {
+        if (inp.value !== '') {
+          const n = parseFloat(inp.value);
+          if (!Number.isNaN(n)) {
+            sum += n;
+            hasAny = true;
+          }
+        }
+      });
+      const totalEl = document.querySelector(`[data-total="${t}"]`);
+      if (totalEl) {
+        totalEl.textContent = hasAny ? String(sum) : '';
+      }
+    }
+  }
+
+  function saveState() {
+    try {
+      const data = { teams: {}, fields: {}, checks: {}, scores: {} };
+      for (let i = 1; i <= 5; i++) {
+        const inp = document.querySelector(`[data-team-input="${i}"]`);
+        if (inp && inp.value) data.teams[i] = inp.value;
+      }
+      document.querySelectorAll('[data-persist]').forEach((el) => {
+        if (el.value) data.fields[el.dataset.persist] = el.value;
+      });
+      document.querySelectorAll('[data-persist-chk]').forEach((el) => {
+        if (el.checked) data.checks[el.dataset.persistChk] = true;
+      });
+      document.querySelectorAll('[data-score]').forEach((el) => {
+        if (el.value !== '') data.scores[el.dataset.score] = el.value;
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    } catch (_) {}
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const data = JSON.parse(raw);
+      if (data.teams) {
+        for (let i = 1; i <= 5; i++) {
+          const inp = document.querySelector(`[data-team-input="${i}"]`);
+          if (inp && data.teams[i]) inp.value = data.teams[i];
+        }
+        updateTeamNames();
+      }
+      if (data.fields) {
+        document.querySelectorAll('[data-persist]').forEach((el) => {
+          if (data.fields[el.dataset.persist] !== undefined) el.value = data.fields[el.dataset.persist];
+        });
+      }
+      if (data.checks) {
+        document.querySelectorAll('[data-persist-chk]').forEach((el) => {
+          el.checked = Boolean(data.checks[el.dataset.persistChk]);
+        });
+      }
+      if (data.scores) {
+        document.querySelectorAll('[data-score]').forEach((el) => {
+          if (data.scores[el.dataset.score] !== undefined) el.value = data.scores[el.dataset.score];
+        });
+      }
+      recalcTotals();
+    } catch (_) {}
+  }
+
+  function printSheet(mode) {
+    document.body.classList.remove('print-only-1', 'print-only-2', 'print-only-3');
+    if (mode === '1' || mode === '2' || mode === '3') {
+      document.body.classList.add(`print-only-${mode}`);
+    }
+    window.print();
+  }
+
+  window.addEventListener('afterprint', () => {
+    document.body.classList.remove('print-only-1', 'print-only-2', 'print-only-3');
+  });
+
+  function resetAll() {
+    document.querySelectorAll('input[type="text"], input[type="number"]').forEach((el) => {
+      el.value = '';
+    });
+    document.querySelectorAll('input[type="checkbox"]').forEach((el) => {
+      el.checked = false;
+    });
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch (_) {}
+    updateTeamNames();
+    recalcTotals();
+  }
+
+  document.addEventListener('input', (e) => {
+    if (e.target.matches('[data-score]')) {
+      recalcTotals();
+      saveState();
+    } else if (e.target.matches('[data-persist]')) {
+      saveState();
+    }
+  });
+
+  document.addEventListener('change', (e) => {
+    if (e.target.matches('[data-persist-chk]')) {
+      saveState();
+    }
+  });
+
+  loadState();
+</script>
+</body>
+</html>
