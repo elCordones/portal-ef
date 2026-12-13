@@ -5,3 +5,7 @@ node_modules/
 Thumbs.db
 *.log
 !public/recursos/**
+
+# Documentació interna i notes privades (sincronitzades per canal privat rclone/Drive)
+_privada/
+privada/

@@ -11,7 +11,7 @@ export default defineConfig({
   lang: 'ca',
   base,
   cleanUrls: false,
-  srcExclude: ['README.md', 'DOCUMENTACIO_PROJECTE.md', 'Bucle Gauntlet.md', 'SdA Atletisme/**', 'SdA Korfbal/**'],
+  srcExclude: ['README.md', 'DOCUMENTACIO_PROJECTE.md', 'Bucle Gauntlet.md', 'SdA Atletisme/**', 'SdA Korfbal/**', 'docs/**', '_privada/**'],
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
     ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: `${base}favicon-32x32.png` }],
@@ -25,7 +25,13 @@ export default defineConfig({
     ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
     ['meta', { name: 'apple-mobile-web-app-title', content: 'Portal EF' }],
     ['meta', { name: 'application-name', content: 'Portal EF' }],
-    ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }]
+    ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:title', content: "Portal EF · SdA Hub | Educació Física (Decret 175/2022)" }],
+    ['meta', { property: 'og:description', content: "Portal docent Mobile-First de Situacions d'Aprenentatge d'Educació Física amb sessions a peu de pista, web apps per a Chromebooks, imprimibles A4 i paquets iDoceo." }],
+    ['meta', { property: 'og:url', content: 'https://elcordones.github.io/portal-ef/' }],
+    ['meta', { property: 'og:image', content: 'https://elcordones.github.io/portal-ef/docs/screenshots/home-light.png' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }]
   ],
 
   themeConfig: {
