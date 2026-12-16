@@ -13,6 +13,7 @@ export default {
       if (p.includes('/korfbal/')) return 'korfbal';
       if (p.includes('/atletisme/')) return 'atletisme';
       if (p.includes('/acrosport/')) return 'acrosport';
+      if (p.includes('/salut/')) return 'salut';
       return 'hub';
     });
 
@@ -25,7 +26,8 @@ export default {
     const SDA_CONFIG = {
       korfbal: { prefix: '/korfbal', total: 8, tag: '🏀 KORFBAL', matLabel: '🃏 TCG' },
       atletisme: { prefix: '/atletisme', total: 10, tag: '🏃 ATLETISME', matLabel: '🛂 Passaport' },
-      acrosport: { prefix: '/acrosport', total: 8, tag: '🤸 ACROSPORT', matLabel: '🖼️ Figures' }
+      acrosport: { prefix: '/acrosport', total: 8, tag: '🤸 ACROSPORT', matLabel: '🖼️ Figures' },
+      salut: { prefix: '/salut', total: 6, tag: '❤️ SALUT I QFB', matLabel: '❤️ Diari Borg' }
     };
 
     const renderQuickBar = () => {

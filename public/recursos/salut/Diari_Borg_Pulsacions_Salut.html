@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diari de Borg, Pulsacions i Diana — Salut i Energia</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230891b2'/%3E%3Cpath d='M32 48 C18 38 14 28 20 21 C25 16 32 21 32 25 C32 21 39 16 44 21 C50 28 46 38 32 48 Z' fill='%23fbbf24'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --primary: #0891b2; --soft: #ecfeff; --border: #cbd5e1; --text: #0f172a; --muted: #475569; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: #f1f5f9; color: var(--text); min-height: 100vh; display: flex; flex-direction: column; }
+    .container { max-width: 920px; margin: 18px auto; background: #fff; border-radius: 16px; padding: 22px; box-shadow: 0 10px 28px rgba(15,23,42,0.08); width: calc(100% - 24px); }
+    h1, h2 { font-family: 'Outfit', sans-serif; margin: 0; }
+    .header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 2px solid var(--soft); padding-bottom: 12px; margin-bottom: 16px; }
+    .kicker { font-size: 0.76rem; font-weight: 800; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em; }
+    .pulse-box { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+    .pulse-card { background: #f8fafc; border: 1px solid var(--border); border-radius: 12px; padding: 12px; text-align: center; }
+    .pulse-card label { display: block; font-size: 0.78rem; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+    .pulse-card input { width: 76px; text-align: center; font-family: 'Outfit', sans-serif; font-size: 1.1rem; font-weight: 800; padding: 5px; border: 1px solid var(--border); border-radius: 8px; }
+    .ppm-res { margin-top: 6px; font-family: 'Outfit', sans-serif; font-weight: 800; color: var(--primary); font-size: 0.95rem; }
+    .borg-bar { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin: 10px 0 16px; }
+    .borg-btn { padding: 8px 4px; border-radius: 8px; border: 1px solid var(--border); font-family: 'Outfit', sans-serif; font-weight: 800; cursor: pointer; background: #fff; }
+    .borg-btn.g { border-color: #86efac; background: #f0fdf4; color: #166534; }
+    .borg-btn.y { border-color: #fde68a; background: #fffbeb; color: #92400e; }
+    .borg-btn.r { border-color: #fecaca; background: #fef2f2; color: #991b1b; }
+    .borg-btn.active { outline: 3px solid var(--primary); transform: scale(1.06); }
+    .grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 18px; align-items: center; }
+    .axis-card { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; background: #f8fafc; }
+    .axis-card strong { display: block; font-family: 'Outfit', sans-serif; color: var(--primary); font-size: 0.9rem; margin-bottom: 3px; }
+    .axis-card p { margin: 0 0 6px; font-size: 0.78rem; color: var(--muted); }
+    .scale-btns { display: flex; gap: 6px; }
+    .scale-btn { flex: 1; padding: 5px; border: 1px solid var(--border); border-radius: 7px; background: #fff; font-weight: 700; cursor: pointer; font-family: 'Outfit', sans-serif; }
+    .scale-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .radar-wrap { display: flex; flex-direction: column; align-items: center; background: var(--soft); border-radius: 14px; padding: 14px; border: 1px solid #a5f3fc; }
+    .score-pill { margin-top: 8px; background: #fff; border: 1px solid #a5f3fc; border-radius: 999px; padding: 5px 14px; font-family: 'Outfit', sans-serif; font-weight: 800; color: var(--primary); }
+    .btn-print { margin-top: 14px; background: var(--primary); color: #fff; border: none; border-radius: 8px; padding: 9px 16px; font-family: 'Outfit', sans-serif; font-weight: 700; cursor: pointer; }
+    .app-footer { margin-top: auto; padding: 0.85rem 1rem; background: #f8f9fa; border-top: 1px solid #e9ecef; text-align: center; font-size: 0.8rem; color: #5d7066; }
+    .app-footer a { color: #0d6efd; text-decoration: none; }
+    @media (max-width: 720px) { .pulse-box, .grid { grid-template-columns: 1fr; } }
+    @media print { .btn-print, .app-footer { display: none !important; } body { background: #fff; } .container { box-shadow: none; margin: 0; max-width: 100%; } }
+  </style>
+</head>
+<body>
+<main class="container">
+  <div class="header">
+    <div>
+      <div class="kicker">❤️ Control Fisiològic i Autoavaluació · SdA Salut i Energia</div>
+      <h1>Diari de Borg, Pulsacions (15" × 4) i Diana Final</h1>
+    </div>
+    <input type="text" placeholder="Nom i Equip (5è/6è)" style="padding:7px 10px; border:1px solid #cbd5e1; border-radius:8px; width:210px;">
+  </div>
+
+  <div class="pulse-box">
+    <div class="pulse-card">
+      <label>1. Pols Inicial en Repòs (batecs en 15")</label>
+      <input type="number" min="10" max="60" value="20" oninput="calcPpm(this, 'ppm1')">
+      <div class="ppm-res" id="ppm1">80 ppm</div>
+    </div>
+    <div class="pulse-card">
+      <label>2. Pols Post-Gimcana (batecs en 15")</label>
+      <input type="number" min="15" max="65" value="38" oninput="calcPpm(this, 'ppm2')">
+      <div class="ppm-res" id="ppm2">152 ppm</div>
+    </div>
+    <div class="pulse-card">
+      <label>3. Pols Recuperació +2' (batecs en 15")</label>
+      <input type="number" min="10" max="60" value="26" oninput="calcPpm(this, 'ppm3')">
+      <div class="ppm-res" id="ppm3">104 ppm</div>
+    </div>
+  </div>
+
+  <div>
+    <strong style="font-family:'Outfit',sans-serif; font-size:0.9rem;">Escala de Borg predominant a la sessió (Objectiu saludable: 5–7):</strong>
+    <div class="borg-bar" id="borgBar"></div>
+  </div>
+
+  <div class="grid">
+    <div>
+      <div class="axis-card" data-axis="0">
+        <strong>1. Escalfament, Hidratació i Higiene (CE1)</strong>
+        <p>He escalfat amb autonomia, m'he hidratat i rentat al final?</p>
+        <div class="scale-btns">
+          <button type="button" class="scale-btn" data-val="1">1</button>
+          <button type="button" class="scale-btn" data-val="2">2</button>
+          <button type="button" class="scale-btn" data-val="3">3</button>
+          <button type="button" class="scale-btn active" data-val="4">4</button>
+        </div>
+      </div>
+      <div class="axis-card" data-axis="1">
+        <strong>2. Pols i Zona Borg 5–7 (CE1)</strong>
+        <p>He comptat bé el pols en 15" i he regulat el meu esforç?</p>
+        <div class="scale-btns">
+          <button type="button" class="scale-btn" data-val="1">1</button>
+          <button type="button" class="scale-btn" data-val="2">2</button>
+          <button type="button" class="scale-btn active" data-val="3">3</button>
+          <button type="button" class="scale-btn" data-val="4">4</button>
+        </div>
+      </div>
+      <div class="axis-card" data-axis="2">
+        <strong>3. Capacitats Físiques i Força Segura (CE2)</strong>
+        <p>He dosificat la resistència/velocitat i mantingut el core ferm?</p>
+        <div class="scale-btns">
+          <button type="button" class="scale-btn" data-val="1">1</button>
+          <button type="button" class="scale-btn" data-val="2">2</button>
+          <button type="button" class="scale-btn" data-val="3">3</button>
+          <button type="button" class="scale-btn active" data-val="4">4</button>
+        </div>
+      </div>
+      <div class="axis-card" data-axis="3">
+        <strong>4. Cooperació i Jocs Tradicionals (CE3/CE4)</strong>
+        <p>He animat els companys i jugat net sense força brusca?</p>
+        <div class="scale-btns">
+          <button type="button" class="scale-btn" data-val="1">1</button>
+          <button type="button" class="scale-btn" data-val="2">2</button>
+          <button type="button" class="scale-btn" data-val="3">3</button>
+          <button type="button" class="scale-btn active" data-val="4">4</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="radar-wrap">
+      <svg viewBox="0 0 280 280" width="250" height="250" aria-label="Diana de 4 radis">
+        <circle cx="140" cy="140" r="25" fill="none" stroke="#a5f3fc" stroke-width="1"/>
+        <circle cx="140" cy="140" r="50" fill="none" stroke="#a5f3fc" stroke-width="1"/>
+        <circle cx="140" cy="140" r="75" fill="none" stroke="#a5f3fc" stroke-width="1"/>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#0891b2" stroke-width="1.5"/>
+        <line x1="140" y1="35" x2="140" y2="245" stroke="#67e8f9" stroke-width="1"/>
+        <line x1="35" y1="140" x2="245" y2="140" stroke="#67e8f9" stroke-width="1"/>
+        <polygon id="poly" points="140,40 215,140 140,240 40,140" fill="rgba(8,145,178,0.28)" stroke="#0891b2" stroke-width="2.5"/>
+        <text x="140" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#155e75">CE1 Hàbits</text>
+        <text x="252" y="144" text-anchor="end" font-size="11" font-weight="700" fill="#155e75">CE1 Borg/Pols</text>
+        <text x="140" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#155e75">CE2 Capacitats</text>
+        <text x="28" y="144" text-anchor="start" font-size="11" font-weight="700" fill="#155e75">CE3/4 Joc Net</text>
+      </svg>
+      <div class="score-pill" id="avgPill">Mitjana: 3.75 / 4.0</div>
+    </div>
+  </div>
+
+  <button type="button" class="btn-print" onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+</main>
+
+<footer class="app-footer">
+  © David Cordones · 2026 · Codi: <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener">AGPL v3</a> · Contingut: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+</footer>
+
+<script>
+  function calcPpm(inp, targetId) {
+    const v = parseInt(inp.value, 10);
+    document.getElementById(targetId).textContent = Number.isNaN(v) ? '— ppm' : `${v * 4} ppm`;
+  }
+  const borgBar = document.getElementById('borgBar');
+  for (let i = 1; i <= 10; i++) {
+    const cls = i <= 4 ? 'g' : (i <= 7 ? 'y' : 'r');
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = `borg-btn ${cls}` + (i === 6 ? ' active' : '');
+    b.textContent = i;
+    b.onclick = () => {
+      borgBar.querySelectorAll('.borg-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+    };
+    borgBar.appendChild(b);
+  }
+  const vals = [4, 3, 4, 4];
+  function render() {
+    const c = 140, step = 25;
+    document.getElementById('poly').setAttribute('points', `${c},${c-vals[0]*step} ${c+vals[1]*step},${c} ${c},${c+vals[2]*step} ${c-vals[3]*step},${c}`);
+    document.getElementById('avgPill').textContent = `Mitjana: ${(vals.reduce((a,b)=>a+b,0)/4).toFixed(2)} / 4.0`;
+  }
+  document.querySelectorAll('.axis-card').forEach(card => {
+    const idx = Number(card.dataset.axis);
+    card.querySelectorAll('.scale-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        card.querySelectorAll('.scale-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        vals[idx] = Number(btn.dataset.val);
+        render();
+      });
+    });
+  });
+  render();
+</script>
+</body>
+</html>

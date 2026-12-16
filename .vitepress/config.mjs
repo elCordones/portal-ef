@@ -50,7 +50,8 @@ export default defineConfig({
             items: [
               { text: '🏀 SdA 1 · Korfbal Coeducatiu (8 Sessions)', link: '/korfbal/' },
               { text: '🏃 SdA 2 · Atletisme Cooperatiu (10 Sessions)', link: '/atletisme/' },
-              { text: '🤸 SdA 3 · Acrosport Cooperatiu (8 Sessions)', link: '/acrosport/' }
+              { text: '🤸 SdA 3 · Acrosport Cooperatiu (8 Sessions)', link: '/acrosport/' },
+              { text: '❤️ SdA 4 · Salut i Energia Lúdica (6 Sessions)', link: '/salut/' }
             ]
           },
           {
@@ -151,7 +152,34 @@ export default defineConfig({
           items: [
             { text: '🏀 SdA 1 · Korfbal Coeducatiu', link: '/korfbal/' },
             { text: '🏃 SdA 2 · Atletisme Cooperatiu', link: '/atletisme/' },
-            { text: '🤸 SdA 3 · Acrosport Cooperatiu', link: '/acrosport/' }
+            { text: '🤸 SdA 3 · Acrosport Cooperatiu', link: '/acrosport/' },
+            { text: '❤️ SdA 4 · Salut i Energia Lúdica', link: '/salut/' }
+          ]
+        }
+      ],
+
+      '/salut/': [
+        {
+          text: '❤️ SdA 4: Reptes de Salut i Energia',
+          collapsed: false,
+          items: [
+            { text: 'Visió General i Context', link: '/salut/' },
+            { text: 'Programació i Criteris (175/2022)', link: '/salut/programacio' },
+            { text: 'Mesures DUA i Zero Eliminació', link: '/salut/dua-metodologia' },
+            { text: 'Targetes d\'Estació i Diari Borg', link: '/salut/materials' },
+            { text: 'Avaluació, Rúbrica i iDoceo', link: '/salut/avaluacio' }
+          ]
+        },
+        {
+          text: '⏱️ Sessions a Peu de Pista (S1–S6)',
+          collapsed: false,
+          items: [
+            { text: 'S1 (60\'): Borg, Pols i Mocador', link: '/salut/sessions/sessio-01' },
+            { text: 'S2 (45\'): Cues, Corda i Cèrcol', link: '/salut/sessions/sessio-02' },
+            { text: 'S3 (60\'): Gerres i Arbre de Punxes', link: '/salut/sessions/sessio-03' },
+            { text: 'S4 (45\'): Policies, Cara/Creu i Core', link: '/salut/sessions/sessio-04' },
+            { text: 'S5 (60\'): Castell i 5 Estacions', link: '/salut/sessions/sessio-05' },
+            { text: 'S6 (45\'): Gimcana i Diari Borg', link: '/salut/sessions/sessio-06' }
           ]
         }
       ],

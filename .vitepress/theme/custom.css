@@ -60,6 +60,20 @@
   --vp-c-brand-soft: rgba(139, 92, 246, 0.18);
 }
 
+.theme-salut {
+  --vp-c-brand-1: #0891b2;
+  --vp-c-brand-2: #06b6d4;
+  --vp-c-brand-3: #d97706;
+  --vp-c-brand-soft: rgba(8, 145, 178, 0.12);
+}
+
+.dark .theme-salut {
+  --vp-c-brand-1: #22d3ee;
+  --vp-c-brand-2: #06b6d4;
+  --vp-c-brand-3: #fbbf24;
+  --vp-c-brand-soft: rgba(34, 211, 238, 0.18);
+}
+
 /* Geometric Typography for Headings & Hero */
 .VPHero .name,
 .VPHero .text,
@@ -323,6 +337,16 @@
   box-shadow: 0 20px 38px -15px rgba(124, 58, 237, 0.18);
 }
 
+.bento-salut {
+  background: linear-gradient(160deg, rgba(8, 145, 178, 0.06) 0%, var(--vp-c-bg-soft) 55%, rgba(217, 119, 6, 0.05) 100%);
+  border-top: 4px solid #0891b2;
+}
+
+.bento-salut:hover {
+  border-color: #0891b2;
+  box-shadow: 0 20px 38px -15px rgba(8, 145, 178, 0.18);
+}
+
 .bento-header {
   display: flex;
   align-items: center;
@@ -499,6 +523,13 @@
   transform: translateY(-2px);
 }
 
+.bento-salut .bento-session-pills a:hover {
+  background: #0891b2;
+  color: #ffffff !important;
+  border-color: #0891b2;
+  transform: translateY(-2px);
+}
+
 .bento-actions {
   display: flex;
   flex-wrap: wrap;
@@ -546,6 +577,16 @@
 
 .bento-acrosport .bento-btn-primary:hover {
   background: #7c3aed;
+  transform: translateX(2px);
+}
+
+.bento-salut .bento-btn-primary {
+  background: #0891b2;
+  color: #ffffff !important;
+}
+
+.bento-salut .bento-btn-primary:hover {
+  background: #06b6d4;
   transform: translateX(2px);
 }
 
@@ -659,6 +700,10 @@
 
 .sda-quickbar-acrosport {
   border-left: 4px solid #7c3aed;
+}
+
+.sda-quickbar-salut {
+  border-left: 4px solid #0891b2;
 }
 
 .sda-quickbar-group {

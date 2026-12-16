@@ -65,7 +65,7 @@ const matchesSda = (cycle, family) => {
 const visibleSdaCount = computed(() => {
   let count = 0;
   if (matchesSda('cs', 'equip')) count++;
-  if (matchesSda('cs', 'atletics')) count++;
+  if (matchesSda('cs', 'atletics')) count += 2;
   if (matchesSda('cs', 'expressio')) count++;
   return count;
 });
@@ -265,13 +265,58 @@ const resetFilters = () => {
     </div>
   </article>
 
+  <!-- BENTO CARD 4: SALUT I ENERGIA (QFB) -->
+  <article v-show="matchesSda('cs', 'atletics')" class="bento-card bento-salut">
+    <div class="bento-glow"></div>
+    <div class="bento-header">
+      <span class="bento-status-pill">❤️ SdA 04 · Cicle Superior (5è i 6è)</span>
+      <span class="bento-live-badge"><span class="pulse-dot"></span> 100% Operativa</span>
+    </div>
+    <h3 class="bento-title">
+      <a :href="$withBase('/salut/')">Reptes de Salut i Energia (QFB)</a>
+    </h3>
+    <p class="bento-desc">
+      Resistència, velocitat, força segura i mobilitat mitjançant jocs tradicionals adaptats sense eliminacions, control de pulsacions (15" × 4), Escala de Borg (5–7) i Gimcana Cooperativa Final.
+    </p>
+    <div class="bento-metrics">
+      <div class="bento-metric">
+        <strong>6 Sessions</strong>
+        <span>3 setmanes · 60'/45'</span>
+      </div>
+      <div class="bento-metric">
+        <strong>0 Eliminats</strong>
+        <span>5 estacions actives</span>
+      </div>
+      <div class="bento-metric">
+        <strong>Diari Borg</strong>
+        <span>Web App + A4</span>
+      </div>
+    </div>
+    <div class="bento-sessions-box">
+      <span class="bento-sessions-label">⏱️ Accés directe a pista (S1–S6):</span>
+      <div class="bento-session-pills">
+        <a :href="$withBase('/salut/sessions/sessio-01.html')" title="S1: Borg, Pols i Mocador">S1</a>
+        <a :href="$withBase('/salut/sessions/sessio-02.html')" title="S2: Cues, Corda i Cèrcol">S2</a>
+        <a :href="$withBase('/salut/sessions/sessio-03.html')" title="S3: Gerres i Arbre de Punxes">S3</a>
+        <a :href="$withBase('/salut/sessions/sessio-04.html')" title="S4: Policies, Cara/Creu i Core">S4</a>
+        <a :href="$withBase('/salut/sessions/sessio-05.html')" title="S5: Castell i 5 Estacions">S5</a>
+        <a :href="$withBase('/salut/sessions/sessio-06.html')" title="S6: Gimcana i Diari Borg">S6</a>
+      </div>
+    </div>
+    <div class="bento-actions">
+      <a class="bento-btn bento-btn-primary" :href="$withBase('/salut/')">Obrir SdA Salut <span>→</span></a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/salut/materials.html')">❤️ Diari Borg</a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/salut/avaluacio.html')">📊 Rúbrica</a>
+    </div>
+  </article>
+
   <!-- ESTAT BUIT QUAN EL FILTRE ENCARA NO TÉ SDA PUBLICADA -->
   <div v-if="visibleSdaCount === 0" class="bento-card bento-empty-state">
     <div class="empty-state-icon">🚧</div>
     <h4>Properament noves Situacions d'Aprenentatge en aquesta categoria</h4>
     <p>Actualment les SdA publicades corresponen a <strong>Cicle Superior (5è i 6è)</strong> en els àmbits de <strong>Coeducatius d'Equip (Korfbal)</strong> i <strong>Atlètics i Salut (Atletisme)</strong>. Noves unitats en preparació!</p>
     <button type="button" class="bento-btn bento-btn-ghost" @click="resetFilters">
-      ↺ Mostrar totes les SdA disponibles (3)
+      ↺ Mostrar totes les SdA disponibles (4)
     </button>
   </div>
 

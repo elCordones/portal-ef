@@ -10,7 +10,8 @@ const sdaFilters = [
   { id: 'all', label: 'Totes les SdA' },
   { id: 'korfbal', label: '🏀 Korfbal Coeducatiu' },
   { id: 'atletisme', label: '🏃 Atletisme Cooperatiu' },
-  { id: 'acrosport', label: '🤸 Acrosport Cooperatiu' }
+  { id: 'acrosport', label: '🤸 Acrosport Cooperatiu' },
+  { id: 'salut', label: '❤️ Salut i Energia (QFB)' }
 ];
 
 const typeFilters = [
@@ -62,7 +63,14 @@ const items = [
   { sda: 'acrosport', type: 'idoceo' },
   { sda: 'acrosport', type: 'idoceo' },
   { sda: 'acrosport', type: 'idoceo' },
-  { sda: 'acrosport', type: 'guia' }
+  { sda: 'acrosport', type: 'guia' },
+  // Salut i Energia (6)
+  { sda: 'salut', type: 'webapp' },
+  { sda: 'salut', type: 'imprimible' },
+  { sda: 'salut', type: 'idoceo' },
+  { sda: 'salut', type: 'idoceo' },
+  { sda: 'salut', type: 'idoceo' },
+  { sda: 'salut', type: 'guia' }
 ];
 
 const matches = (sda, types) => {
@@ -74,25 +82,29 @@ const matches = (sda, types) => {
 const showWebApps = computed(() =>
   matches('atletisme', ['webapp']) ||
   matches('korfbal', ['webapp']) ||
-  matches('acrosport', ['webapp'])
+  matches('acrosport', ['webapp']) ||
+  matches('salut', ['webapp'])
 );
 
 const showImprimibles = computed(() =>
   matches('korfbal', ['imprimible']) ||
   matches('atletisme', ['imprimible']) ||
-  matches('acrosport', ['imprimible'])
+  matches('acrosport', ['imprimible']) ||
+  matches('salut', ['imprimible'])
 );
 
 const showIdoceo = computed(() =>
   matches('korfbal', ['idoceo']) ||
   matches('atletisme', ['idoceo']) ||
-  matches('acrosport', ['idoceo'])
+  matches('acrosport', ['idoceo']) ||
+  matches('salut', ['idoceo'])
 );
 
 const showGuies = computed(() =>
   matches('korfbal', ['guia']) ||
   matches('atletisme', ['guia', 'script']) ||
-  matches('acrosport', ['guia'])
+  matches('acrosport', ['guia']) ||
+  matches('salut', ['guia'])
 );
 
 const visibleCount = computed(() =>
@@ -199,6 +211,13 @@ Espai unificat amb totes les **aplicacions web interactives per a Chromebooks i 
       <small>Radar interactiu de 4 radis (CE1–CE4, escala 1–4) amb impressió en PDF per a la Sessió 8</small>
     </div>
   </a>
+  <a v-show="matches('salut', ['webapp'])" class="resource-card" :href="$withBase('/recursos/salut/Diari_Borg_Pulsacions_Salut.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">❤️</span>
+    <div>
+      <strong>Web App: Diari de Borg i Pulsacions · Salut (Chromebooks)</strong>
+      <small>Calculadora automàtica de ppm (15" × 4), Escala de Borg 1–10 i Diana Final</small>
+    </div>
+  </a>
 </div>
 
 </section>
@@ -283,6 +302,13 @@ Espai unificat amb totes les **aplicacions web interactives per a Chromebooks i 
     <div>
       <strong>Full de Ruta Coreogràfic i Coavaluació · Acrosport (S2–S8)</strong>
       <small>Fitxa d'equip per anotar figures triades, fotos del Google Forms, enllaços i coavaluació</small>
+    </div>
+  </a>
+  <a v-show="matches('salut', ['imprimible'])" class="resource-card" :href="$withBase('/recursos/salut/Targetes_Reptes_Salut_QFB.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">⚡</span>
+    <div>
+      <strong>Targetes d'Estació: 4 Reptes QFB+Salut (4 DIN-A4)</strong>
+      <small>Resistència, Velocitat, Força Segura i Mobilitat sense eliminacions</small>
     </div>
   </a>
 </div>
@@ -405,6 +431,37 @@ Cada Situació d'Aprenentatge inclou el seu paquet complet d'avaluació preparat
       </a>
     </div>
   </div>
+
+  <!-- BLOC SALUT -->
+  <div v-show="matches('salut', ['idoceo'])" class="idoceo-hub-card">
+    <div class="idoceo-hub-header">
+      <span class="idoceo-hub-badge">❤️ SdA 4 · Salut i Energia (6 Sessions)</span>
+      <h3>Paquet Complet iDoceo · Salut i QFB</h3>
+    </div>
+    <div class="resource-grid">
+      <a class="resource-card" :href="$withBase('/recursos/salut/iDoceo/Avaluacio_iDoceo_SdA_Salut.xlsx')" download>
+        <span class="resource-icon">📊</span>
+        <div>
+          <strong>Quadern Excel Mestre · Salut (.xlsx)</strong>
+          <small>25 alumnes, 7 criteris ponderats i fórmula automàtica AE/AN/AS/NA</small>
+        </div>
+      </a>
+      <a class="resource-card" :href="$withBase('/recursos/salut/iDoceo/Rubrica_Global_iDoceo.csv')" download>
+        <span class="resource-icon">📥</span>
+        <div>
+          <strong>Rúbrica Global iDoceo · Salut (.csv)</strong>
+          <small>Importació directa dels 7 criteris i 4 nivells competencials</small>
+        </div>
+      </a>
+      <a class="resource-card" :href="$withBase('/recursos/salut/iDoceo/Columnes_Criteris_iDoceo.csv')" download>
+        <span class="resource-icon">📑</span>
+        <div>
+          <strong>Columnes i Pesos iDoceo · Salut (.csv)</strong>
+          <small>Plantilla de columnes ponderades (10%–20%) i blocs 60/20/20</small>
+        </div>
+      </a>
+    </div>
+  </div>
 </div>
 
 </section>
@@ -461,6 +518,13 @@ Cada Situació d'Aprenentatge inclou el seu paquet complet d'avaluació preparat
     <div>
       <strong>Guia Docent Mestra · Acrosport (Google Docs)</strong>
       <small>Concreció curricular, mapa de les 8 sessions i triangulació amb còpia nativa a Docs</small>
+    </div>
+  </a>
+  <a v-show="matches('salut', ['guia'])" class="resource-card" :href="$withBase('/recursos/salut/Guia_Docent_SdA_Salut_CS.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">📖</span>
+    <div>
+      <strong>Guia Docent Mestra · Salut i Energia (Google Docs)</strong>
+      <small>Concreció curricular, mapa de les 6 sessions sense eliminació i còpia a Docs</small>
     </div>
   </a>
 </div>

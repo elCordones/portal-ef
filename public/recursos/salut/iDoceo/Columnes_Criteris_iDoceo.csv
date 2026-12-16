@@ -1,0 +1,10 @@
+Columna,Competència,Pes (%),Tipus,Escala
+Crit. 1.1 Escalfament hidratació i higiene,CE1,15,Numèrica,0-10
+Crit. 1.2 Escala de Borg i presa de pols,CE1,20,Numèrica,0-10
+Crit. 2.1 Resistència i velocitat en joc,CE2,15,Numèrica,0-10
+Crit. 2.2 Força segura i mobilitat,CE2,15,Numèrica,0-10
+Crit. 3.1 Cooperació 5è-6è i zero agressivitat,CE3,15,Numèrica,0-10
+Crit. 3.2 Respecte de regles i esportivitat,CE3,10,Numèrica,0-10
+Crit. 4.1 Jocs tradicionals com a salut,CE4,10,Numèrica,0-10
+Coavaluació Pols i Suport (S4-S5),CE1/CE3,20 (Bloc),Numèrica,0-10
+Diari Borg i Diana (S6),CE1-CE4,20 (Bloc),Escala 1-4,1-4
