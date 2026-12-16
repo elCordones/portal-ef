@@ -14,7 +14,8 @@
   - `salut/`: SdA 4 (*Reptes de Salut i Energia: Condició Física Lúdica!*), 5 pàgines troncals i 6 sessions (`sessio-01.md` a `sessio-06.md`).
   - `recursos/index.md`: Hub `/recursos/` amb doble filtre interactiu en viu (per SdA i tipus de recurs) que cataloga els 40 recursos del portal en 4 seccions (`#web-apps`, `#imprimibles`, `#idoceo`, `#guies`).
   - `public/`: Icones PWA/iOS (`apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `favicon-32x32.png`, `favicon.svg`, `manifest.webmanifest`) i subcarpeta `public/recursos/` amb els HTML interactius/imprimibles i fitxers iDoceo.
-  - `DOCUMENTACIO_PROJECTE.md` i `ARQUITECTURA_I_GUIA_PORTAL_WEB.md`: Documentació tècnica detallada i guia d'arquitectura existents al repositori.
+  - `ARQUITECTURA_I_GUIA_PORTAL_WEB.md`: Guia tècnica i d'arquitectura integrada al portal.
+  - `_privada/` (ignorada per Git): Arxiu local organitzat amb `Curriculum_EF/` (5 PDFs oficials del Decret 175/2022), `Fonts_SdA_Integrades/` (`SdA_Korfbal/`, `SdA_Atletisme/`, `SdA_antigues/`) i `Historic/` (`DOCUMENTACIO_PROJECTE.md`).
 
 ## 2. Estat Actual i Punt de Control (Darrera sessió: 2026-12-16)
 - **Estat general**: Funcional i desplegat en producció a GitHub Pages (`https://elcordones.github.io/portal-ef/`), amb 4 Situacions d'Aprenentatge operatives (Korfbal, Atletisme, Acrosport i Salut/QFB).
@@ -27,9 +28,9 @@
   - [x] **SdA 4 (Reptes de Salut i Energia: Condició Física Lúdica!)** (`2026-12-16`): Transformada l'antiga `UD QFB CS.docx` a `salut/` (5 pàgines troncals + 6 sessions sense eliminacions amb Escala de Borg, pols 15"×4 i Gimcana Final), creats `Diari_Borg_Pulsacions_Salut.html`, `Targetes_Reptes_Salut_QFB.html`, `Guia_Docent_SdA_Salut_CS.html` i paquet `iDoceo/`, i integrats a `.vitepress/config.mjs`, `theme/index.js`, `theme/custom.css`, `index.md` i `recursos/index.md` (40 recursos totals).
 - **Punt exacte on ens hem quedat**:
   - SdA 1, 2, 3 i 4 completament integrades, compilades i publicades a GitHub Pages (`origin/main`).
+  - [x] **Neteja i reorganització del workspace (`_privada/`)** (`2026-12-16`): Moguts els esborranys font (`SdA Atletisme`, `SdA Korfbal`, `SdA antigues`), els 5 PDFs oficials (`Curriculum_EF/`) i l'històric `DOCUMENTACIO_PROJECTE.md` dins `_privada/` (eliminats 3 PDFs duplicats), deixant neta l'arrel i el repositori públic de GitHub.
 - **Decisions tècniques i incidències conegudes**:
-  - Les carpetes de treball `SdA Atletisme/` i `SdA Korfbal/` es mantenen al repositori com a font interna, però excloses de la compilació de VitePress mitjançant `srcExclude`.
-  - El projecte ja disposa de `DOCUMENTACIO_PROJECTE.md` i `ARQUITECTURA_I_GUIA_PORTAL_WEB.md`; aquest `PROJECT_STATUS.md` actua com a fitxer estàndard de continuïtat a l'arrel.
+  - La carpeta `_privada/` està inclosa a `.gitignore` i `srcExclude` per mantenir el repositori públic lleuger i només amb els actius vius del portal.
 
 ## 3. Full de Ruta d'Implementació (Roadmap / Propers Passos)
 - **Tasques immediates per a la següent sessió**:

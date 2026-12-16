@@ -11,7 +11,7 @@ export default defineConfig({
   lang: 'ca',
   base,
   cleanUrls: false,
-  srcExclude: ['README.md', 'DOCUMENTACIO_PROJECTE.md', 'PROJECT_STATUS.md', 'Bucle Gauntlet.md', 'SdA Atletisme/**', 'SdA Korfbal/**', 'docs/**', '_privada/**', 'Currículum EF/**', 'SdA antigues/**'],
+  srcExclude: ['README.md', 'PROJECT_STATUS.md', 'docs/**', '_privada/**'],
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
     ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: `${base}favicon-32x32.png` }],
