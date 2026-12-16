@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diana d'Autoavaluació — Acrosport Cooperatiu</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d28d9'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23fbbf24' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23fbbf24'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --primary: #6d28d9; --soft: #f5f3ff; --border: #cbd5e1; --text: #0f172a; --muted: #475569; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: #f1f5f9; color: var(--text); min-height: 100vh; display: flex; flex-direction: column; }
+    .container { max-width: 880px; margin: 20px auto; background: #fff; border-radius: 16px; padding: 22px; box-shadow: 0 10px 28px rgba(15,23,42,0.08); width: calc(100% - 24px); }
+    h1, h2 { font-family: 'Outfit', sans-serif; margin: 0; }
+    .header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 2px solid var(--soft); padding-bottom: 12px; margin-bottom: 16px; }
+    .kicker { font-size: 0.76rem; font-weight: 800; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em; }
+    .grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 20px; align-items: center; }
+    .axis-card { border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 10px; background: #f8fafc; }
+    .axis-card strong { display: block; font-family: 'Outfit', sans-serif; color: var(--primary); margin-bottom: 4px; font-size: 0.92rem; }
+    .axis-card p { margin: 0 0 8px; font-size: 0.8rem; color: var(--muted); }
+    .scale-btns { display: flex; gap: 6px; }
+    .scale-btn { flex: 1; padding: 6px; border: 1px solid var(--border); border-radius: 8px; background: #fff; font-weight: 700; cursor: pointer; font-family: 'Outfit', sans-serif; }
+    .scale-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .radar-wrap { display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--soft); border-radius: 14px; padding: 16px; border: 1px solid #ddd6fe; }
+    .score-pill { margin-top: 10px; background: #fff; border: 1px solid #ddd6fe; border-radius: 999px; padding: 6px 14px; font-family: 'Outfit', sans-serif; font-weight: 800; color: var(--primary); }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+    .btn { font-family: 'Outfit', sans-serif; font-weight: 700; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border); background: #fff; cursor: pointer; }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .app-footer { margin-top: auto; padding: 0.85rem 1rem; background: #f8f9fa; border-top: 1px solid #e9ecef; text-align: center; font-size: 0.8rem; color: #5d7066; }
+    .app-footer a { color: #0d6efd; text-decoration: none; }
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+    @media print { .actions, .app-footer { display: none !important; } body { background: #fff; } .container { box-shadow: none; margin: 0; max-width: 100%; } }
+  </style>
+</head>
+<body>
+<main class="container">
+  <div class="header">
+    <div>
+      <div class="kicker">🎯 Autoavaluació Final · Sessió 8 · Acrosport CS</div>
+      <h1>Diana de 4 Radis — Construïm en Equip!</h1>
+    </div>
+    <input type="text" id="alumne" placeholder="Nom i Equip (5è/6è)" style="padding:7px 10px; border:1px solid #cbd5e1; border-radius:8px; font-family:inherit; width:210px;">
+  </div>
+
+  <div class="grid">
+    <div>
+      <div class="axis-card" data-axis="0">
+        <strong>1. Seguretat i Zones Verdes (CE1)</strong>
+        <p>He escalfat canells/esquena i he carregat només a espatlles i malucs?</p>
+        <div class="scale-btns">
+          <button type="button" class="scale-btn" data-val="1">1</button>
+          <button type="button" class="scale-btn" data-val="2">2</button>
+          <button type="button" class="scale-btn" data-val="3">3</button>
+          <button type="button" class="scale-btn active" data-val="4">4</button>
+        </div>
+      </div>
+      <div class="axis-card" data-axis="1">
+        <strong>2. Estabilitat 3" i Enllaços (CE2)</strong>
+        <p>He mantingut l'equilibri 3 segons i he enllaçat les figures al ritme?</p>
+        <div class="scale-btns">
+          <button type="button" class="scale-btn" data-val="1">1</button>
+          <button type="button" class="scale-btn" data-val="2">2</button>
+          <button type="button" class="scale-btn active" data-val="3">3</button>
+          <button type="button" class="scale-btn" data-val="4">4</button>
+        </div>
+      </div>
+      <div class="axis-card" data-axis="2">
+        <strong>3. Rols i Cooperació 5è–6è (CE3)</strong>
+        <p>He rotat pels rols de Portor/a, Àgil i Ajuda cuidant els companys?</p>
+        <div class="scale-btns">
+          <button type="button" class="scale-btn" data-val="1">1</button>
+          <button type="button" class="scale-btn" data-val="2">2</button>
+          <button type="button" class="scale-btn" data-val="3">3</button>
+          <button type="button" class="scale-btn active" data-val="4">4</button>
+        </div>
+      </div>
+      <div class="axis-card" data-axis="3">
+        <strong>4. Gala Final i Fotos Chromebook (CE4)</strong>
+        <p>He participat amb expressivitat a la Gala i al dossier del Google Forms?</p>
+        <div class="scale-btns">
+          <button type="button" class="scale-btn" data-val="1">1</button>
+          <button type="button" class="scale-btn" data-val="2">2</button>
+          <button type="button" class="scale-btn active" data-val="3">3</button>
+          <button type="button" class="scale-btn" data-val="4">4</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="radar-wrap">
+      <svg id="radar" viewBox="0 0 280 280" width="260" height="260" aria-label="Gràfic Diana de 4 radis">
+        <circle cx="140" cy="140" r="25" fill="none" stroke="#c4b5fd" stroke-width="1"/>
+        <circle cx="140" cy="140" r="50" fill="none" stroke="#c4b5fd" stroke-width="1"/>
+        <circle cx="140" cy="140" r="75" fill="none" stroke="#c4b5fd" stroke-width="1"/>
+        <circle cx="140" cy="140" r="100" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+        <line x1="140" y1="35" x2="140" y2="245" stroke="#a78bfa" stroke-width="1"/>
+        <line x1="35" y1="140" x2="245" y2="140" stroke="#a78bfa" stroke-width="1"/>
+        <polygon id="poly" points="140,40 215,140 140,240 65,140" fill="rgba(109,40,217,0.28)" stroke="#6d28d9" stroke-width="2.5"/>
+        <text x="140" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#4c1d95">CE1 Seguretat</text>
+        <text x="252" y="144" text-anchor="end" font-size="11" font-weight="700" fill="#4c1d95">CE2 Tècnica</text>
+        <text x="140" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#4c1d95">CE3 Rols</text>
+        <text x="28" y="144" text-anchor="start" font-size="11" font-weight="700" fill="#4c1d95">CE4 Gala</text>
+      </svg>
+      <div class="score-pill" id="avgPill">Mitjana: 3.5 / 4.0</div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button type="button" class="btn btn-primary" onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+  </div>
+</main>
+
+<footer class="app-footer">
+  © David Cordones · 2026 · Codi: <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener">AGPL v3</a> · Contingut: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+</footer>
+
+<script>
+  const vals = [4, 3, 4, 3];
+  function render() {
+    const c = 140, step = 25;
+    const pts = [
+      `${c},${c - vals[0]*step}`,
+      `${c + vals[1]*step},${c}`,
+      `${c},${c + vals[2]*step}`,
+      `${c - vals[3]*step},${c}`
+    ].join(' ');
+    document.getElementById('poly').setAttribute('points', pts);
+    const avg = (vals.reduce((a,b)=>a+b,0) / 4).toFixed(2);
+    document.getElementById('avgPill').textContent = `Mitjana: ${avg} / 4.0`;
+  }
+  document.querySelectorAll('.axis-card').forEach(card => {
+    const idx = Number(card.dataset.axis);
+    card.querySelectorAll('.scale-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        card.querySelectorAll('.scale-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        vals[idx] = Number(btn.dataset.val);
+        render();
+      });
+    });
+  });
+  render();
+</script>
+</body>
+</html>

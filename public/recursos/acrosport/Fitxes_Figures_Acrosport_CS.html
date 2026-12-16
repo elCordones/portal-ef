@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Làmines de Figures d'Acrosport (Parelles a 6–7) — Cicle Superior</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d28d9'/%3E%3Cpath d='M16 44 L32 18 L48 44 Z' fill='none' stroke='%23fbbf24' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #6d28d9;
+      --primary-soft: #f5f3ff;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --red: #b91c1c;
+      --red-soft: #fef2f2;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+    }
+    @page { size: A4 portrait; margin: 8mm; }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: #eef2f6; color: var(--text); }
+    h1, h2, h3 { font-family: 'Outfit', system-ui, sans-serif; margin: 0; }
+
+    .toolbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border); padding: 10px 16px;
+      display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center;
+    }
+    .btn {
+      font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 0.84rem;
+      padding: 7px 13px; border-radius: 8px; border: 1px solid var(--border);
+      background: #fff; color: var(--text); cursor: pointer;
+    }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn:hover { opacity: 0.92; }
+
+    .sheets { max-width: 210mm; margin: 16px auto; display: flex; flex-direction: column; gap: 16px; }
+    .sheet {
+      background: #fff; padding: 9mm 10mm; border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.08);
+      min-height: 277mm; display: flex; flex-direction: column; gap: 10px;
+    }
+    .head {
+      display: flex; justify-content: space-between; align-items: flex-end;
+      border-bottom: 3px solid var(--primary); padding-bottom: 6px;
+    }
+    .kicker { font-family: 'Outfit', sans-serif; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .head h1 { font-size: 1.35rem; margin-top: 2px; }
+    .badge { background: var(--primary-soft); color: var(--primary); border: 1px solid #ddd6fe; border-radius: 999px; padding: 3px 10px; font-weight: 700; font-size: 0.76rem; }
+
+    .safety-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .card { border: 1.5px solid var(--border); border-radius: 10px; padding: 10px 12px; background: #f8fafc; }
+    .card.green { border-color: #86efac; background: var(--green-soft); }
+    .card.red { border-color: #fecaca; background: var(--red-soft); }
+    .card.amber { border-color: #fde68a; background: var(--amber-soft); }
+    .card h2 { font-size: 0.95rem; margin-bottom: 6px; }
+    .card ul { margin: 0; padding-left: 18px; font-size: 0.84rem; line-height: 1.45; }
+
+    .roles-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .role-box { border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 10px; background: #fff; text-align: center; }
+    .role-box strong { display: block; font-family: 'Outfit', sans-serif; font-size: 0.95rem; color: var(--primary); margin-bottom: 4px; }
+    .role-box p { margin: 0; font-size: 0.8rem; color: var(--muted); }
+
+    .protocol-strip {
+      background: #1e1b4b; color: #fff; border-radius: 10px; padding: 10px 14px;
+      display: flex; justify-content: space-around; align-items: center; text-align: center; gap: 8px;
+      font-size: 0.82rem; font-weight: 600;
+    }
+    .protocol-strip span strong { display: block; color: #fbbf24; font-size: 0.95rem; }
+
+    .figure-frame {
+      flex: 1; border: 2px solid #e2e8f0; border-radius: 12px; padding: 10px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: #fff;
+    }
+    .figure-frame img {
+      max-width: 100%; max-height: 205mm; object-fit: contain; border-radius: 6px;
+    }
+    .tip-bar {
+      background: var(--primary-soft); border-left: 4px solid var(--primary);
+      padding: 8px 12px; border-radius: 6px; font-size: 0.82rem; color: #312e81;
+    }
+
+    .app-footer {
+      margin-top: auto; padding: 0.7rem 1rem; background: #f8f9fa; border-top: 1px solid #e9ecef;
+      text-align: center; font-family: system-ui, sans-serif; font-size: 0.8rem; color: #5d7066;
+    }
+    .app-footer .footer-content { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.45rem; }
+    .app-footer a { color: #0d6efd; text-decoration: none; }
+
+    @media print {
+      body { background: #fff; }
+      .toolbar, .app-footer { display: none !important; }
+      .sheets { margin: 0; max-width: 100%; gap: 0; }
+      .sheet { box-shadow: none; border-radius: 0; padding: 0; min-height: 0; page-break-after: always; break-after: page; }
+      .sheet:last-child { page-break-after: auto; break-after: auto; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button type="button" class="btn btn-primary" onclick="window.print()">🖨️ Imprimir Pack Complet (6 Làmines DIN-A4)</button>
+  <span style="font-size:0.82rem; color:#475569;">Recomanat imprimir a color i plastificar per a les 5 zones de màrfegues</span>
+</div>
+
+<main class="sheets">
+  <!-- FULL 1: SEGURETAT I ROLS -->
+  <section class="sheet">
+    <header class="head">
+      <div>
+        <div class="kicker">🤸 SdA Acrosport Cooperatiu · Làmina 1 de 6</div>
+        <h1>Contracte de Seguretat, Zones de Càrrega i Rols</h1>
+      </div>
+      <span class="badge">Lectura Obligatòria (S1–S8)</span>
+    </header>
+
+    <div class="safety-grid">
+      <div class="card green">
+        <h2>🟢 ZONES VERDES (On SÍ es pot recolzar)</h2>
+        <ul>
+          <li><strong>Espatlles</strong> (cintura escapular) amb braços ferms.</li>
+          <li><strong>Malucs</strong> (part lateral i cresta ilíaca).</li>
+          <li><strong>Cuixes</strong> prop del genoll o prop del maluc.</li>
+          <li>Sempre amb l'esquena del Portor <strong>plana com una taula</strong>.</li>
+        </ul>
+      </div>
+      <div class="card red">
+        <h2>🔴 ZONES VERMELLES (PROHIBIT recolzar)</h2>
+        <ul>
+          <li><strong>Zona lumbar</strong> (centre de l'esquena).</li>
+          <li><strong>Coll i cervicals</strong>.</li>
+          <li><strong>Centre dels bessons</strong> o articulacions sense suport.</li>
+          <li><strong>PROHIBIT</strong> saltar sobre el company/a o deixar-se caure.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="roles-row">
+      <div class="role-box">
+        <strong>🪨 PORTOR/A (Base)</strong>
+        <p>Base ampla, abdomen fort, esquena recta. Diu <em>«Llest!»</em> abans que pugi l'Àgil.</p>
+      </div>
+      <div class="role-box">
+        <strong>🦅 ÀGIL (Equilibri)</strong>
+        <p>Puja sense saltar, trepitja només zones verdes i manté l'equilibri 3 segons.</p>
+      </div>
+      <div class="role-box">
+        <strong>🛡️ AJUDA / CÀMERA</strong>
+        <p>Vigila desequilibris, compta <em>«1, 2, 3»</em> en veu alta i fa la foto al Chromebook.</p>
+      </div>
+    </div>
+
+    <div class="protocol-strip">
+      <span><strong>1. PREPARAT?</strong>Consens verbal abans de pujar</span>
+      <span><strong>2. 1-2-3 AMUNT</strong>Pujada suau pas a pas</span>
+      <span><strong>3. AGUANTA 3"</strong>Figura immòbil i alineada</span>
+      <span><strong>4. 1-2-3 AVALL</strong>Baixada controlada sense cops</span>
+    </div>
+
+    <div class="card amber">
+      <h2>🤝 Preses de Mà Segures i Ús del Chromebook</h2>
+      <ul>
+        <li><strong>Presa Simple / Pinça:</strong> Agafeu sempre el <strong>canell</strong> del company (mai només els dits).</li>
+        <li><strong>Estació Chromebook Segura:</strong> El Chromebook es queda sempre a la banqueta lateral (fora de les màrfegues). Només es fa la foto quan l'Ajuda valida els 3 segons d'estabilitat.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FULL 2: PARELLES -->
+  <section class="sheet">
+    <header class="head">
+      <div>
+        <div class="kicker">🤸 SdA Acrosport Cooperatiu · Làmina 2 de 6</div>
+        <h1>Nivell 1 — Figures per Parelles (2 Alumnes)</h1>
+      </div>
+      <span class="badge">Sessions S1 i S2 · Triar 1–2</span>
+    </header>
+    <div class="figure-frame">
+      <img src="img/figures-parelles.png" alt="Repertori de figures d'Acrosport per parelles">
+    </div>
+    <div class="tip-bar">
+      <strong>Consigna d'Equip (5 alumnes):</strong> Treballeu en <strong>2 parelles simultànies + 1 Ajuda/Càmera</strong> rotatiu cada 90 segons. Proveu de les més senzilles a les més complexes i marqueu al Full de Ruta les <strong>1 o 2 figures</strong> triades.
+    </div>
+  </section>
+
+  <!-- FULL 3: TRIOS -->
+  <section class="sheet">
+    <header class="head">
+      <div>
+        <div class="kicker">🤸 SdA Acrosport Cooperatiu · Làmina 3 de 6</div>
+        <h1>Nivell 2 — Figures en Trios (3 Alumnes)</h1>
+      </div>
+      <span class="badge">Sessions S3 i S4 · Triar 1–2</span>
+    </header>
+    <div class="figure-frame">
+      <img src="img/figures-trios.png" alt="Repertori de figures d'Acrosport en trios">
+    </div>
+    <div class="tip-bar">
+      <strong>Consigna d'Equip (5 alumnes):</strong> <strong>1 Trio executa + 2 Ajudes actives</strong> (un davant i un darrere/càmera). Cap trio munta una figura sense l'OK de les Ajudes. A S4 feu la foto oficial per al Google Forms.
+    </div>
+  </section>
+
+  <!-- FULL 4: GRUPS DE 4 -->
+  <section class="sheet">
+    <header class="head">
+      <div>
+        <div class="kicker">🤸 SdA Acrosport Cooperatiu · Làmina 4 de 6</div>
+        <h1>Nivell 3 — Figures en Grups de 4 (4 Alumnes)</h1>
+      </div>
+      <span class="badge">Sessió S5 · Triar 1–2</span>
+    </header>
+    <div class="figure-frame">
+      <img src="img/figures-grups-4.png" alt="Repertori de figures d'Acrosport en grups de 4">
+    </div>
+    <div class="tip-bar">
+      <strong>Consigna d'Equip (5 alumnes):</strong> <strong>4 membres construeixen la figura + el 5è fa d'Ajuda dedicat</strong> (rota cada 2 minuts). Assegureu que els dos portors tinguin la mateixa alçada i base simètrica.
+    </div>
+  </section>
+
+  <!-- FULL 5: GRUPS DE 5 -->
+  <section class="sheet">
+    <header class="head">
+      <div>
+        <div class="kicker">🤸 SdA Acrosport Cooperatiu · Làmina 5 de 6</div>
+        <h1>Nivell 4 — Grans Piràmides de 5 (5 Alumnes)</h1>
+      </div>
+      <span class="badge">Sessió S6 · Triar 1–2</span>
+    </header>
+    <div class="figure-frame">
+      <img src="img/figures-grups-5.png" alt="Repertori de figures d'Acrosport en grups de 5">
+    </div>
+    <div class="tip-bar">
+      <strong>Seguretat i Càmera Creuada:</strong> Quan tot l'equip de 5 puja a la figura, <strong>l'equip veí fa d'Ajuda extern i dispara la foto</strong> amb el Chromebook (o temporitzador de 5").
+    </div>
+  </section>
+
+  <!-- FULL 6: GRUPS DE 6-7 -->
+  <section class="sheet">
+    <header class="head">
+      <div>
+        <div class="kicker">🤸 SdA Acrosport Cooperatiu · Làmina 6 de 6 (Ampliació DUA)</div>
+        <h1>Nivell Extra — Figures de 6–7 Alumnes</h1>
+      </div>
+      <span class="badge">Ampliació S6 / Gala</span>
+    </header>
+    <div class="figure-frame">
+      <img src="img/figures-grups-6-7.png" alt="Repertori de figures d'Acrosport en grups de 6 i 7">
+    </div>
+    <div class="tip-bar">
+      <strong>Repte d'Ampliació:</strong> Només amb supervisió directa del docent i unint puntualment membres de dos equips amb doble cordó d'ajuda.
+    </div>
+  </section>
+</main>
+
+<footer class="app-footer">
+  <div class="footer-content">
+    <span>© David Cordones · 2026</span> ·
+    <span>Codi: <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener">AGPL v3</a></span> ·
+    <span>Contingut: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

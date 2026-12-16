@@ -12,6 +12,7 @@ export default {
       const p = route.path || '';
       if (p.includes('/korfbal/')) return 'korfbal';
       if (p.includes('/atletisme/')) return 'atletisme';
+      if (p.includes('/acrosport/')) return 'acrosport';
       return 'hub';
     });
 
@@ -21,23 +22,28 @@ export default {
       return current === fullTarget;
     };
 
+    const SDA_CONFIG = {
+      korfbal: { prefix: '/korfbal', total: 8, tag: '🏀 KORFBAL', matLabel: '🃏 TCG' },
+      atletisme: { prefix: '/atletisme', total: 10, tag: '🏃 ATLETISME', matLabel: '🛂 Passaport' },
+      acrosport: { prefix: '/acrosport', total: 8, tag: '🤸 ACROSPORT', matLabel: '🖼️ Figures' }
+    };
+
     const renderQuickBar = () => {
       const sda = currentSda.value;
-      if (sda !== 'korfbal' && sda !== 'atletisme') return null;
+      const cfg = SDA_CONFIG[sda];
+      if (!cfg) return null;
 
-      const isKorfbal = sda === 'korfbal';
-      const prefix = isKorfbal ? '/korfbal' : '/atletisme';
-      const totalSessions = isKorfbal ? 8 : 10;
+      const { prefix, total, tag, matLabel } = cfg;
 
       const coreLinks = [
         { label: '🎯 Resum', path: `${prefix}/` },
         { label: '📋 Prog.', path: `${prefix}/programacio.html` },
         { label: '🧩 DUA', path: `${prefix}/dua-metodologia.html` },
-        { label: isKorfbal ? '🃏 TCG' : '🛂 Passaport', path: `${prefix}/materials.html` },
+        { label: matLabel, path: `${prefix}/materials.html` },
         { label: '📊 Avaluació', path: `${prefix}/avaluacio.html` }
       ];
 
-      const sessionLinks = Array.from({ length: totalSessions }, (_, i) => {
+      const sessionLinks = Array.from({ length: total }, (_, i) => {
         const num = String(i + 1).padStart(2, '0');
         return {
           label: `S${i + 1}`,
@@ -48,7 +54,7 @@ export default {
 
       return h('nav', { class: ['sda-quickbar', `sda-quickbar-${sda}`], 'aria-label': 'Navegació ràpida de pista' }, [
         h('div', { class: 'sda-quickbar-group sda-quickbar-core' }, [
-          h('span', { class: 'sda-quickbar-tag' }, isKorfbal ? '🏀 KORFBAL' : '🏃 ATLETISME'),
+          h('span', { class: 'sda-quickbar-tag' }, tag),
           ...coreLinks.map((item) =>
             h(
               'a',

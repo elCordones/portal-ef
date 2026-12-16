@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full de Ruta Coreogràfic i Coavaluació — Acrosport CS</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d28d9'/%3E%3Cpath d='M16 44 L32 18 L48 44 Z' fill='none' stroke='%23fbbf24' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --primary: #6d28d9; --soft: #f5f3ff; --border: #cbd5e1; --text: #0f172a; --muted: #475569; }
+    @page { size: A4 portrait; margin: 8mm; }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: #eef2f6; color: var(--text); }
+    h1, h2 { font-family: 'Outfit', system-ui, sans-serif; margin: 0; }
+    .toolbar {
+      position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border); padding: 10px 16px; display: flex; gap: 8px; justify-content: center;
+    }
+    .btn { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 0.84rem; padding: 7px 13px; border-radius: 8px; border: 1px solid var(--border); background: #fff; cursor: pointer; }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .sheet {
+      max-width: 210mm; margin: 16px auto; background: #fff; padding: 9mm 10mm; border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.08); display: flex; flex-direction: column; gap: 10px;
+    }
+    .head { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid var(--primary); padding-bottom: 6px; }
+    .kicker { font-family: 'Outfit', sans-serif; font-size: 0.72rem; font-weight: 800; color: var(--primary); text-transform: uppercase; }
+    .head h1 { font-size: 1.3rem; }
+    .meta { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; font-size: 0.82rem; background: #f8fafc; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); }
+    .meta input { width: 100%; border: none; border-bottom: 1.5px solid #94a3b8; background: transparent; font-family: inherit; font-size: 0.82rem; outline: none; }
+    .section-title { font-family: 'Outfit', sans-serif; font-size: 0.96rem; font-weight: 800; color: var(--primary); margin-top: 2px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+    th, td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; }
+    th { background: var(--soft); font-family: 'Outfit', sans-serif; color: #312e81; }
+    td input[type="text"] { width: 100%; border: none; background: transparent; font-family: inherit; font-size: 0.8rem; outline: none; }
+    .coeval-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .box { border: 1.5px solid var(--border); border-radius: 8px; padding: 8px 10px; background: #f8fafc; font-size: 0.8rem; }
+    .box h2 { font-size: 0.88rem; color: var(--primary); margin-bottom: 6px; }
+    .chk-row { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+    .app-footer { padding: 0.7rem 1rem; background: #f8f9fa; border-top: 1px solid #e9ecef; text-align: center; font-size: 0.8rem; color: #5d7066; }
+    .app-footer a { color: #0d6efd; text-decoration: none; }
+    @media print {
+      body { background: #fff; }
+      .toolbar, .app-footer { display: none !important; }
+      .sheet { margin: 0; box-shadow: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+<div class="toolbar">
+  <button type="button" class="btn btn-primary" onclick="window.print()">🖨️ Imprimir Full de Ruta (DIN-A4)</button>
+  <button type="button" class="btn" onclick="resetForm()">🗑️ Netejar</button>
+</div>
+
+<main class="sheet">
+  <header class="head">
+    <div>
+      <div class="kicker">🤸 SdA Acrosport Cooperatiu · Sessions S2 a S8</div>
+      <h1>Full de Ruta Coreogràfic, Google Forms i Coavaluació</h1>
+    </div>
+    <span style="font-size:0.78rem; font-weight:700; color:#6d28d9;">5è–6è Primària</span>
+  </header>
+
+  <div class="meta">
+    <label><strong>Equip (1–5) i Nom:</strong><input type="text" data-k="equip" placeholder="Ex: Equip 3 - Els Ponts"></label>
+    <label><strong>Membres (5è/6è):</strong><input type="text" data-k="membres" placeholder="5 noms"></label>
+    <label><strong>Música / Títol Gala:</strong><input type="text" data-k="musica" placeholder="Base rítmica"></label>
+  </div>
+
+  <div class="section-title">1. Repertori Oficial de Figures Triades i Enllaços (S2–S7)</div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:18%;">Agrupació</th>
+        <th style="width:32%;">Figura/es Triada/es (Núm. Làmina)</th>
+        <th style="width:32%;">Enllaç Gimnàstic Següent (S7)</th>
+        <th style="width:18%; text-align:center;">Foto Forms ✓</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Salutació Inicial</strong></td>
+        <td><input type="text" data-k="sal_ini" placeholder="Posició d'inici (5&quot;)"></td>
+        <td><input type="text" data-k="enl_0" placeholder="Ex: Desplaçament a 4 temps"></td>
+        <td style="text-align:center;">—</td>
+      </tr>
+      <tr>
+        <td><strong>Nivell 1: Parelles</strong><br><small>(S2 · 1–2 fig.)</small></td>
+        <td><input type="text" data-k="fig_2" placeholder="Ex: Parelles #2 i #4"></td>
+        <td><input type="text" data-k="enl_2" placeholder="Ex: Gir 360° sincronitzat"></td>
+        <td style="text-align:center;"><input type="checkbox" data-c="f2"> S4</td>
+      </tr>
+      <tr>
+        <td><strong>Nivell 2: Trios</strong><br><small>(S4 · 1–2 fig.)</small></td>
+        <td><input type="text" data-k="fig_3" placeholder="Ex: Trios #3"></td>
+        <td><input type="text" data-k="enl_3" placeholder="Ex: Ona en cadena + passos"></td>
+        <td style="text-align:center;"><input type="checkbox" data-c="f3"> S4</td>
+      </tr>
+      <tr>
+        <td><strong>Nivell 3: Grup de 4</strong><br><small>(S5 · 1 fig.)</small></td>
+        <td><input type="text" data-k="fig_4" placeholder="Ex: Grup 4 #2"></td>
+        <td><input type="text" data-k="enl_4" placeholder="Ex: Roda lateral / equilibri"></td>
+        <td style="text-align:center;"><input type="checkbox" data-c="f4"> S6</td>
+      </tr>
+      <tr>
+        <td><strong>Nivell 4: Grup de 5</strong><br><small>(S6 · 1 fig.)</small></td>
+        <td><input type="text" data-k="fig_5" placeholder="Ex: Grup 5 #1 + Salutació final"></td>
+        <td><input type="text" data-k="enl_5" placeholder="Salutació final + somriure!"></td>
+        <td style="text-align:center;"><input type="checkbox" data-c="f5"> S6</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="coeval-grid">
+    <div class="box">
+      <h2>2. Coavaluació Prèvia a l'Assaig (Sessió 7)</h2>
+      <p style="margin:0 0 6px; color:#475569;"><strong>Equip observador:</strong> <input type="text" data-k="obs_s7" style="border:none; border-bottom:1px solid #94a3b8; width:120px; background:transparent;"></p>
+      <div class="chk-row"><input type="checkbox" data-c="s7_1"> Totes les figures s'aguanten 3" estables.</div>
+      <div class="chk-row"><input type="checkbox" data-c="s7_2"> Càrrega sempre en zones verdes + rol d'Ajuda.</div>
+      <div class="chk-row"><input type="checkbox" data-c="s7_3"> Enllaços fluids al ritme (sense caminar parat).</div>
+      <p style="margin:6px 0 0;"><strong>1 millora per a la Gala:</strong><br><input type="text" data-k="millora_s7" style="width:100%; border:none; border-bottom:1px dashed #94a3b8; background:transparent;"></p>
+    </div>
+
+    <div class="box">
+      <h2>3. Públic-Jurat a la Gala Final (Sessió 8)</h2>
+      <p style="margin:0 0 6px; color:#475569;">Marca un punt fort de l'equip observat (1 a 5):</p>
+      <div class="chk-row"><input type="checkbox" data-c="s8_1"> Seguretat impecable i desmuntatge suau.</div>
+      <div class="chk-row"><input type="checkbox" data-c="s8_2"> Sincronia musical i enllaços creatius.</div>
+      <div class="chk-row"><input type="checkbox" data-c="s8_3"> Expressivitat, actitud i cooperació de tots 5.</div>
+      <p style="margin:6px 0 0;"><strong>Felicitació al grup:</strong><br><input type="text" data-k="felic_s8" style="width:100%; border:none; border-bottom:1px dashed #94a3b8; background:transparent;"></p>
+    </div>
+  </div>
+</main>
+
+<footer class="app-footer">
+  © David Cordones · 2026 · Codi: <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener">AGPL v3</a> · Contingut: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+</footer>
+
+<script>
+  const KEY = 'acrosport_full_ruta_v1';
+  function save() {
+    const d = { k: {}, c: {} };
+    document.querySelectorAll('[data-k]').forEach(el => { if (el.value) d.k[el.dataset.k] = el.value; });
+    document.querySelectorAll('[data-c]').forEach(el => { if (el.checked) d.c[el.dataset.c] = true; });
+    try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (_) {}
+  }
+  function load() {
+    try {
+      const d = JSON.parse(localStorage.getItem(KEY) || '{}');
+      if (d.k) document.querySelectorAll('[data-k]').forEach(el => { if (d.k[el.dataset.k]) el.value = d.k[el.dataset.k]; });
+      if (d.c) document.querySelectorAll('[data-c]').forEach(el => { el.checked = !!d.c[el.dataset.c]; });
+    } catch (_) {}
+  }
+  function resetForm() {
+    document.querySelectorAll('[data-k]').forEach(el => el.value = '');
+    document.querySelectorAll('[data-c]').forEach(el => el.checked = false);
+    try { localStorage.removeItem(KEY); } catch (_) {}
+  }
+  document.addEventListener('input', save);
+  document.addEventListener('change', save);
+  load();
+</script>
+</body>
+</html>

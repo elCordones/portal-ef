@@ -9,7 +9,8 @@ const activeType = ref('all');
 const sdaFilters = [
   { id: 'all', label: 'Totes les SdA' },
   { id: 'korfbal', label: '🏀 Korfbal Coeducatiu' },
-  { id: 'atletisme', label: '🏃 Atletisme Cooperatiu' }
+  { id: 'atletisme', label: '🏃 Atletisme Cooperatiu' },
+  { id: 'acrosport', label: '🤸 Acrosport Cooperatiu' }
 ];
 
 const typeFilters = [
@@ -53,7 +54,15 @@ const items = [
   { sda: 'atletisme', type: 'guia' },
   { sda: 'atletisme', type: 'guia' },
   // Apps Script (1)
-  { sda: 'atletisme', type: 'script' }
+  { sda: 'atletisme', type: 'script' },
+  // Acrosport (7)
+  { sda: 'acrosport', type: 'webapp' },
+  { sda: 'acrosport', type: 'imprimible' },
+  { sda: 'acrosport', type: 'imprimible' },
+  { sda: 'acrosport', type: 'idoceo' },
+  { sda: 'acrosport', type: 'idoceo' },
+  { sda: 'acrosport', type: 'idoceo' },
+  { sda: 'acrosport', type: 'guia' }
 ];
 
 const matches = (sda, types) => {
@@ -64,22 +73,26 @@ const matches = (sda, types) => {
 
 const showWebApps = computed(() =>
   matches('atletisme', ['webapp']) ||
-  matches('korfbal', ['webapp'])
+  matches('korfbal', ['webapp']) ||
+  matches('acrosport', ['webapp'])
 );
 
 const showImprimibles = computed(() =>
   matches('korfbal', ['imprimible']) ||
-  matches('atletisme', ['imprimible'])
+  matches('atletisme', ['imprimible']) ||
+  matches('acrosport', ['imprimible'])
 );
 
 const showIdoceo = computed(() =>
   matches('korfbal', ['idoceo']) ||
-  matches('atletisme', ['idoceo'])
+  matches('atletisme', ['idoceo']) ||
+  matches('acrosport', ['idoceo'])
 );
 
 const showGuies = computed(() =>
   matches('korfbal', ['guia']) ||
-  matches('atletisme', ['guia', 'script'])
+  matches('atletisme', ['guia', 'script']) ||
+  matches('acrosport', ['guia'])
 );
 
 const visibleCount = computed(() =>
@@ -179,6 +192,13 @@ Espai unificat amb totes les **aplicacions web interactives per a Chromebooks i 
       <small>Els 7 criteris ponderats amb descriptors graduats (Nivells 1–4) i còpia ràpida per a la carpeta de camp</small>
     </div>
   </a>
+  <a v-show="matches('acrosport', ['webapp'])" class="resource-card" :href="$withBase('/recursos/acrosport/Diana_Autoavaluacio_Acrosport.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">🎯</span>
+    <div>
+      <strong>Web App: Diana d'Autoavaluació · Acrosport (Chromebooks)</strong>
+      <small>Radar interactiu de 4 radis (CE1–CE4, escala 1–4) amb impressió en PDF per a la Sessió 8</small>
+    </div>
+  </a>
 </div>
 
 </section>
@@ -249,6 +269,20 @@ Espai unificat amb totes les **aplicacions web interactives per a Chromebooks i 
     <div>
       <strong>Diana d'Autoavaluació en Paper · Atletisme (Pla B A4)</strong>
       <small>Diana concèntrica imprimible per acolorir a mà amb descriptors visuals 1–4</small>
+    </div>
+  </a>
+  <a v-show="matches('acrosport', ['imprimible'])" class="resource-card" :href="$withBase('/recursos/acrosport/Fitxes_Figures_Acrosport_CS.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">🤸</span>
+    <div>
+      <strong>Làmines de Figures Progressives · Acrosport (6 DIN-A4)</strong>
+      <small>Contracte de seguretat (zones verdes/vermelles) i repertori visual de parelles a grups de 6–7</small>
+    </div>
+  </a>
+  <a v-show="matches('acrosport', ['imprimible'])" class="resource-card" :href="$withBase('/recursos/acrosport/Full_Ruta_Coreografia_Acrosport.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">📝</span>
+    <div>
+      <strong>Full de Ruta Coreogràfic i Coavaluació · Acrosport (S2–S8)</strong>
+      <small>Fitxa d'equip per anotar figures triades, fotos del Google Forms, enllaços i coavaluació</small>
     </div>
   </a>
 </div>
@@ -340,6 +374,37 @@ Cada Situació d'Aprenentatge inclou el seu paquet complet d'avaluació preparat
       </a>
     </div>
   </div>
+
+  <!-- BLOC ACROSPORT -->
+  <div v-show="matches('acrosport', ['idoceo'])" class="idoceo-hub-card">
+    <div class="idoceo-hub-header">
+      <span class="idoceo-hub-badge">🤸 SdA 3 · Acrosport Cooperatiu (8 Sessions)</span>
+      <h3>Paquet Complet iDoceo · Acrosport</h3>
+    </div>
+    <div class="resource-grid">
+      <a class="resource-card" :href="$withBase('/recursos/acrosport/iDoceo/Avaluacio_iDoceo_SdA_Acrosport.xlsx')" download>
+        <span class="resource-icon">📊</span>
+        <div>
+          <strong>Quadern Excel Mestre · Acrosport (.xlsx)</strong>
+          <small>25 alumnes, 7 criteris ponderats i fórmula automàtica AE/AN/AS/NA</small>
+        </div>
+      </a>
+      <a class="resource-card" :href="$withBase('/recursos/acrosport/iDoceo/Rubrica_Global_iDoceo.csv')" download>
+        <span class="resource-icon">📥</span>
+        <div>
+          <strong>Rúbrica Global iDoceo · Acrosport (.csv)</strong>
+          <small>Importació directa dels 7 criteris i 4 nivells competencials</small>
+        </div>
+      </a>
+      <a class="resource-card" :href="$withBase('/recursos/acrosport/iDoceo/Columnes_Criteris_iDoceo.csv')" download>
+        <span class="resource-icon">📑</span>
+        <div>
+          <strong>Columnes i Pesos iDoceo · Acrosport (.csv)</strong>
+          <small>Plantilla de columnes ponderades (10%–20%) i blocs 60/20/20</small>
+        </div>
+      </a>
+    </div>
+  </div>
 </div>
 
 </section>
@@ -389,6 +454,13 @@ Cada Situació d'Aprenentatge inclou el seu paquet complet d'avaluació preparat
     <div>
       <strong>Apps Script: Formulari Diana Google Forms (.js)</strong>
       <small>Codi Google Apps Script per autogenerar a Google Drive el formulari de la Sessió 10</small>
+    </div>
+  </a>
+  <a v-show="matches('acrosport', ['guia'])" class="resource-card" :href="$withBase('/recursos/acrosport/Guia_Docent_SdA_Acrosport_CS.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">📖</span>
+    <div>
+      <strong>Guia Docent Mestra · Acrosport (Google Docs)</strong>
+      <small>Concreció curricular, mapa de les 8 sessions i triangulació amb còpia nativa a Docs</small>
     </div>
   </a>
 </div>

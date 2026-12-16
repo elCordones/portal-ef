@@ -11,7 +11,7 @@ export default defineConfig({
   lang: 'ca',
   base,
   cleanUrls: false,
-  srcExclude: ['README.md', 'DOCUMENTACIO_PROJECTE.md', 'Bucle Gauntlet.md', 'SdA Atletisme/**', 'SdA Korfbal/**', 'docs/**', '_privada/**'],
+  srcExclude: ['README.md', 'DOCUMENTACIO_PROJECTE.md', 'PROJECT_STATUS.md', 'Bucle Gauntlet.md', 'SdA Atletisme/**', 'SdA Korfbal/**', 'docs/**', '_privada/**', 'Currículum EF/**', 'SdA antigues/**'],
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
     ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: `${base}favicon-32x32.png` }],
@@ -49,7 +49,8 @@ export default defineConfig({
             text: '🟢 Cicle Superior Primària (5è i 6è)',
             items: [
               { text: '🏀 SdA 1 · Korfbal Coeducatiu (8 Sessions)', link: '/korfbal/' },
-              { text: '🏃 SdA 2 · Atletisme Cooperatiu (10 Sessions)', link: '/atletisme/' }
+              { text: '🏃 SdA 2 · Atletisme Cooperatiu (10 Sessions)', link: '/atletisme/' },
+              { text: '🤸 SdA 3 · Acrosport Cooperatiu (8 Sessions)', link: '/acrosport/' }
             ]
           },
           {
@@ -149,7 +150,36 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: '🏀 SdA 1 · Korfbal Coeducatiu', link: '/korfbal/' },
-            { text: '🏃 SdA 2 · Atletisme Cooperatiu', link: '/atletisme/' }
+            { text: '🏃 SdA 2 · Atletisme Cooperatiu', link: '/atletisme/' },
+            { text: '🤸 SdA 3 · Acrosport Cooperatiu', link: '/acrosport/' }
+          ]
+        }
+      ],
+
+      '/acrosport/': [
+        {
+          text: '🤸 SdA 3: Acrosport Cooperatiu',
+          collapsed: false,
+          items: [
+            { text: 'Visió General i Context', link: '/acrosport/' },
+            { text: 'Programació i Criteris (175/2022)', link: '/acrosport/programacio' },
+            { text: 'Mesures DUA i Seguretat', link: '/acrosport/dua-metodologia' },
+            { text: 'Làmines, Rols i Google Forms', link: '/acrosport/materials' },
+            { text: 'Avaluació, Rúbrica i iDoceo', link: '/acrosport/avaluacio' }
+          ]
+        },
+        {
+          text: '⏱️ Sessions a Peu de Pista (S1–S8)',
+          collapsed: false,
+          items: [
+            { text: 'S1 (60\'): Seguretat, preses i parelles 1', link: '/acrosport/sessions/sessio-01' },
+            { text: 'S2 (45\'): Exploració parelles i Chromebook', link: '/acrosport/sessions/sessio-02' },
+            { text: 'S3 (60\'): Els 3 rols i trios inicials', link: '/acrosport/sessions/sessio-03' },
+            { text: 'S4 (45\'): Trios avançats i 1r Forms', link: '/acrosport/sessions/sessio-04' },
+            { text: 'S5 (60\'): Piràmides en grups de 4', link: '/acrosport/sessions/sessio-05' },
+            { text: 'S6 (45\'): Grans figures de 5 i Forms', link: '/acrosport/sessions/sessio-06' },
+            { text: 'S7 (60\'): Enllaços, música i assaig', link: '/acrosport/sessions/sessio-07' },
+            { text: 'S8 (45\'): Gala Final i Diana', link: '/acrosport/sessions/sessio-08' }
           ]
         }
       ]

@@ -12,6 +12,9 @@ hero:
     - theme: brand
       text: 🏃 SdA 2 · Atletisme Cooperatiu
       link: /atletisme/
+    - theme: brand
+      text: 🤸 SdA 3 · Acrosport Cooperatiu
+      link: /acrosport/
     - theme: alt
       text: 🚀 Guia i GitHub Pages
       link: /ARQUITECTURA_I_GUIA_PORTAL_WEB
@@ -63,6 +66,7 @@ const visibleSdaCount = computed(() => {
   let count = 0;
   if (matchesSda('cs', 'equip')) count++;
   if (matchesSda('cs', 'atletics')) count++;
+  if (matchesSda('cs', 'expressio')) count++;
   return count;
 });
 
@@ -214,13 +218,60 @@ const resetFilters = () => {
     </div>
   </article>
 
+  <!-- BENTO CARD 3: ACROSPORT -->
+  <article v-show="matchesSda('cs', 'expressio')" class="bento-card bento-acrosport">
+    <div class="bento-glow"></div>
+    <div class="bento-header">
+      <span class="bento-status-pill">🤸 SdA 03 · Cicle Superior (5è i 6è)</span>
+      <span class="bento-live-badge"><span class="pulse-dot"></span> 100% Operativa</span>
+    </div>
+    <h3 class="bento-title">
+      <a :href="$withBase('/acrosport/')">Acrosport Cooperatiu: Construïm en Equip!</a>
+    </h3>
+    <p class="bento-desc">
+      Progressió segura de parelles, trios i piràmides de 4–5 amb zones verdes/vermelles, rols rotatius (<em>Portor, Àgil, Ajuda</em>), dossier fotogràfic amb Chromebook + Google Forms i Gala Coreogràfica Final.
+    </p>
+    <div class="bento-metrics">
+      <div class="bento-metric">
+        <strong>8 Sessions</strong>
+        <span>4 setmanes · 60'/45'</span>
+      </div>
+      <div class="bento-metric">
+        <strong>&gt; 85% TCM</strong>
+        <span>5 zones de màrfegues</span>
+      </div>
+      <div class="bento-metric">
+        <strong>Forms + Gala</strong>
+        <span>Chromebook + Diana</span>
+      </div>
+    </div>
+    <div class="bento-sessions-box">
+      <span class="bento-sessions-label">⏱️ Accés directe a pista (S1–S8):</span>
+      <div class="bento-session-pills">
+        <a :href="$withBase('/acrosport/sessions/sessio-01.html')" title="S1: Seguretat, preses i parelles 1">S1</a>
+        <a :href="$withBase('/acrosport/sessions/sessio-02.html')" title="S2: Exploració parelles i Chromebook">S2</a>
+        <a :href="$withBase('/acrosport/sessions/sessio-03.html')" title="S3: Els 3 rols i trios inicials">S3</a>
+        <a :href="$withBase('/acrosport/sessions/sessio-04.html')" title="S4: Trios avançats i 1r Forms">S4</a>
+        <a :href="$withBase('/acrosport/sessions/sessio-05.html')" title="S5: Piràmides en grups de 4">S5</a>
+        <a :href="$withBase('/acrosport/sessions/sessio-06.html')" title="S6: Grans figures de 5 i Forms">S6</a>
+        <a :href="$withBase('/acrosport/sessions/sessio-07.html')" title="S7: Enllaços, música i assaig">S7</a>
+        <a :href="$withBase('/acrosport/sessions/sessio-08.html')" title="S8: Gala Final i Diana">S8</a>
+      </div>
+    </div>
+    <div class="bento-actions">
+      <a class="bento-btn bento-btn-primary" :href="$withBase('/acrosport/')">Obrir SdA Acrosport <span>→</span></a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/acrosport/materials.html')">🤸 Figures</a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/acrosport/avaluacio.html')">📊 Rúbrica</a>
+    </div>
+  </article>
+
   <!-- ESTAT BUIT QUAN EL FILTRE ENCARA NO TÉ SDA PUBLICADA -->
   <div v-if="visibleSdaCount === 0" class="bento-card bento-empty-state">
     <div class="empty-state-icon">🚧</div>
     <h4>Properament noves Situacions d'Aprenentatge en aquesta categoria</h4>
     <p>Actualment les SdA publicades corresponen a <strong>Cicle Superior (5è i 6è)</strong> en els àmbits de <strong>Coeducatius d'Equip (Korfbal)</strong> i <strong>Atlètics i Salut (Atletisme)</strong>. Noves unitats en preparació!</p>
     <button type="button" class="bento-btn bento-btn-ghost" @click="resetFilters">
-      ↺ Mostrar totes les SdA disponibles (2)
+      ↺ Mostrar totes les SdA disponibles (3)
     </button>
   </div>
 

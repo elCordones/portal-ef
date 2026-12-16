@@ -46,6 +46,20 @@
   --vp-c-brand-soft: rgba(16, 185, 129, 0.18);
 }
 
+.theme-acrosport {
+  --vp-c-brand-1: #6d28d9;
+  --vp-c-brand-2: #7c3aed;
+  --vp-c-brand-3: #d97706;
+  --vp-c-brand-soft: rgba(124, 58, 237, 0.12);
+}
+
+.dark .theme-acrosport {
+  --vp-c-brand-1: #a78bfa;
+  --vp-c-brand-2: #8b5cf6;
+  --vp-c-brand-3: #fbbf24;
+  --vp-c-brand-soft: rgba(139, 92, 246, 0.18);
+}
+
 /* Geometric Typography for Headings & Hero */
 .VPHero .name,
 .VPHero .text,
@@ -299,6 +313,16 @@
   box-shadow: 0 20px 38px -15px rgba(5, 150, 105, 0.18);
 }
 
+.bento-acrosport {
+  background: linear-gradient(160deg, rgba(109, 40, 217, 0.06) 0%, var(--vp-c-bg-soft) 55%, rgba(217, 119, 6, 0.05) 100%);
+  border-top: 4px solid #7c3aed;
+}
+
+.bento-acrosport:hover {
+  border-color: #7c3aed;
+  box-shadow: 0 20px 38px -15px rgba(124, 58, 237, 0.18);
+}
+
 .bento-header {
   display: flex;
   align-items: center;
@@ -468,6 +492,13 @@
   transform: translateY(-2px);
 }
 
+.bento-acrosport .bento-session-pills a:hover {
+  background: #7c3aed;
+  color: #ffffff !important;
+  border-color: #7c3aed;
+  transform: translateY(-2px);
+}
+
 .bento-actions {
   display: flex;
   flex-wrap: wrap;
@@ -505,6 +536,16 @@
 
 .bento-atletisme .bento-btn-primary:hover {
   background: #059669;
+  transform: translateX(2px);
+}
+
+.bento-acrosport .bento-btn-primary {
+  background: #6d28d9;
+  color: #ffffff !important;
+}
+
+.bento-acrosport .bento-btn-primary:hover {
+  background: #7c3aed;
   transform: translateX(2px);
 }
 
@@ -614,6 +655,10 @@
 
 .sda-quickbar-atletisme {
   border-left: 4px solid #059669;
+}
+
+.sda-quickbar-acrosport {
+  border-left: 4px solid #7c3aed;
 }
 
 .sda-quickbar-group {
