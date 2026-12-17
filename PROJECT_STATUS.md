@@ -29,11 +29,16 @@
 - **Punt exacte on ens hem quedat**:
   - SdA 1, 2, 3 i 4 completament integrades, compilades i publicades a GitHub Pages (`origin/main`).
   - [x] **Neteja i reorganització del workspace (`_privada/`)** (`2026-12-16`): Moguts els esborranys font (`SdA Atletisme`, `SdA Korfbal`, `SdA antigues`), els 5 PDFs oficials (`Curriculum_EF/`) i l'històric `DOCUMENTACIO_PROJECTE.md` dins `_privada/` (eliminats 3 PDFs duplicats), deixant neta l'arrel i el repositori públic de GitHub.
+  - Afegida la carpeta `SdA Antigues/` a l'arrel amb materials d'altres cursos (`COLPBOL`, `EXPRESSIÓ CORPORAL`, `MALABARS`, `UD BÀDMINTON.docx`, `UD ESQUEMA CORPORAL, ESPAI I TEMPS.docx`, `UD EXPRESSIÓ CORPORAL.docx`, `UD HANDBOL.docx`) amb l'objectiu d'organitzar el catàleg en **2 blocs biennals** perquè l'alumnat que fa 5è no repeteixi SdA en passar a 6è.
 - **Decisions tècniques i incidències conegudes**:
   - La carpeta `_privada/` està inclosa a `.gitignore` i `srcExclude` per mantenir el repositori públic lleuger i només amb els actius vius del portal.
+  - Cal tenir present que `SdA Antigues/` és actualment a l'arrel del workspace (pendent de revisar i, si escau, moure a `_privada/` o ignorar a `.gitignore` abans d'un `git push`).
 
 ## 3. Full de Ruta d'Implementació (Roadmap / Propers Passos)
 - **Tasques immediates per a la següent sessió**:
+  - [ ] **Revisar i actualitzar les noves SdA (`SdA Antigues/`)**: Analitzar i adaptar els materials existents (Colpbol, Expressió Corporal, Malabars, Bàdminton, Handbol, Esquema Corporal) al format del portal i planificar l'estructura en **2 blocs biennals** (per alternar cada 2 cursos entre 5è i 6è sense repeticions).
+  - [ ] **Marcar / desmarcar les SdA biennals**: Explorar com implementar un mecanisme per activar/desactivar o marcar/desmarcar fàcilment les SdA segons el bloc biennal vigent (p. ex. Bloc A / Bloc B o visibilitat al portal).
+  - [ ] **Buscar propostes de noves SdA (currículum + cerca web)**: Analitzar els blocs del currículum oficial (`_privada/Curriculum_EF/`) i cercar propostes per internet per dissenyar noves SdA que donin resposta a tots els blocs curriculars.
   - [ ] Dissenyar noves Situacions d'Aprenentatge per ampliar les etapes/famílies del catàleg (CI, CM, ESO o Medi Natural).
 - **Millores futures i backlog**:
   - [ ] Afegir les Targetes Plastificables d'Estació (bilingües català-francès) i el Pla B d'Intempèrie per a la SdA d'Atletisme.
