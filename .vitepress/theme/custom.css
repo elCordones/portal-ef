@@ -573,6 +573,47 @@
   white-space: nowrap;
 }
 
+.swap-bloc-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-family: var(--vp-font-family-heading);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.18rem 0.52rem;
+  border-radius: 999px;
+  border: 1px solid var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.swap-bloc-btn:hover {
+  background: var(--vp-c-brand-1);
+  color: #ffffff;
+}
+
+.dark .swap-bloc-btn:hover {
+  color: #0f172a;
+}
+
+.biennial-item-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.biennial-map-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 .bento-header {
   display: flex;
   align-items: center;

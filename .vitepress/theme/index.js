@@ -1,6 +1,7 @@
 import { h, computed } from 'vue';
 import { withBase, useRoute } from 'vitepress';
 import DefaultTheme from 'vitepress/theme';
+import { SDA_BLOCS } from '../biennal.mjs';
 import './custom.css';
 
 export default {
@@ -25,11 +26,11 @@ export default {
     };
 
     const SDA_CONFIG = {
-      korfbal: { prefix: '/korfbal', total: 8, tag: '🏀 KORFBAL · BLOC A', matLabel: '🃏 TCG' },
-      atletisme: { prefix: '/atletisme', total: 10, tag: '🏃 ATLETISME · BLOC A', matLabel: '🛂 Passaport' },
-      acrosport: { prefix: '/acrosport', total: 8, tag: '🤸 ACROSPORT · BLOC A', matLabel: '🖼️ Figures' },
-      salut: { prefix: '/salut', total: 6, tag: '❤️ SALUT I QFB · BLOC A', matLabel: '❤️ Diari Borg' },
-      colpbol: { prefix: '/colpbol', total: 8, tag: '🏐 COLPBOL · BLOC B', matLabel: '📋 Estratègia' }
+      korfbal: { prefix: '/korfbal', total: 8, tag: `🏀 KORFBAL · BLOC ${SDA_BLOCS.korfbal}`, matLabel: '🃏 TCG' },
+      atletisme: { prefix: '/atletisme', total: 10, tag: `🏃 ATLETISME · BLOC ${SDA_BLOCS.atletisme}`, matLabel: '🛂 Passaport' },
+      acrosport: { prefix: '/acrosport', total: 8, tag: `🤸 ACROSPORT · BLOC ${SDA_BLOCS.acrosport}`, matLabel: '🖼️ Figures' },
+      salut: { prefix: '/salut', total: 6, tag: `❤️ SALUT I QFB · BLOC ${SDA_BLOCS.salut}`, matLabel: '❤️ Diari Borg' },
+      colpbol: { prefix: '/colpbol', total: 8, tag: `🏐 COLPBOL · BLOC ${SDA_BLOCS.colpbol}`, matLabel: '📋 Estratègia' }
     };
 
     const renderQuickBar = () => {

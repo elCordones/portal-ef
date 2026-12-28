@@ -1,4 +1,12 @@
 import { defineConfig } from 'vitepress';
+import { SDA_BLOCS, SDA_NAV_ITEMS } from './biennal.mjs';
+
+const navBlocA = SDA_NAV_ITEMS.filter((it) => SDA_BLOCS[it.id] === 'A').map(({ text, link }) => ({ text, link }));
+const navBlocB = SDA_NAV_ITEMS.filter((it) => SDA_BLOCS[it.id] === 'B').map(({ text, link }) => ({ text, link }));
+const recursosSdaSidebar = SDA_NAV_ITEMS.map((it) => ({
+  text: `${it.shortText} (Bloc ${SDA_BLOCS[it.id]})`,
+  link: it.link
+}));
 
 // Detecció automàtica de la ruta base per a GitHub Pages (ex: /portal-ef/) i entorn local (/)
 const repoName = process.env.GITHUB_REPOSITORY ? process.env.GITHUB_REPOSITORY.split('/')[1] : '';
@@ -45,21 +53,12 @@ export default defineConfig({
       {
         text: '📚 Situacions d\'Aprenentatge',
         items: [
-          {
-            text: '🟦 Cicle Superior · Bloc Biennal A (5è i 6è)',
-            items: [
-              { text: '🏀 SdA 1 · Korfbal Coeducatiu (8 Sessions)', link: '/korfbal/' },
-              { text: '🏃 SdA 2 · Atletisme Cooperatiu (10 Sessions)', link: '/atletisme/' },
-              { text: '🤸 SdA 3 · Acrosport Cooperatiu (8 Sessions)', link: '/acrosport/' },
-              { text: '❤️ SdA 4 · Salut i Energia Lúdica (6 Sessions)', link: '/salut/' }
-            ]
-          },
-          {
-            text: '🟧 Cicle Superior · Bloc Biennal B (5è i 6è)',
-            items: [
-              { text: '🏐 SdA 5 · Colpbol Coeducatiu (8 Sessions)', link: '/colpbol/' }
-            ]
-          },
+          ...(navBlocA.length
+            ? [{ text: '🟦 Cicle Superior · Bloc Biennal A (5è i 6è)', items: navBlocA }]
+            : []),
+          ...(navBlocB.length
+            ? [{ text: '🟧 Cicle Superior · Bloc Biennal B (5è i 6è)', items: navBlocB }]
+            : []),
           {
             text: '🗂️ Navegació Global',
             items: [
@@ -155,13 +154,7 @@ export default defineConfig({
         {
           text: '📚 Anar a les Situacions d\'Aprenentatge',
           collapsed: false,
-          items: [
-            { text: '🏀 SdA 1 · Korfbal Coeducatiu (Bloc A)', link: '/korfbal/' },
-            { text: '🏃 SdA 2 · Atletisme Cooperatiu (Bloc A)', link: '/atletisme/' },
-            { text: '🤸 SdA 3 · Acrosport Cooperatiu (Bloc A)', link: '/acrosport/' },
-            { text: '❤️ SdA 4 · Salut i Energia Lúdica (Bloc A)', link: '/salut/' },
-            { text: '🏐 SdA 5 · Colpbol Coeducatiu (Bloc B)', link: '/colpbol/' }
-          ]
+          items: recursosSdaSidebar
         }
       ],
 

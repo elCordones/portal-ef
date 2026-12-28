@@ -2,17 +2,18 @@
 
 <script setup>
 import { ref, computed } from 'vue';
+import { SDA_BLOCS } from '../.vitepress/biennal.mjs';
 
 const activeSda = ref('all');
 const activeType = ref('all');
 
 const sdaFilters = [
   { id: 'all', label: 'Totes les SdA' },
-  { id: 'korfbal', label: '🏀 Korfbal (Bloc A)' },
-  { id: 'atletisme', label: '🏃 Atletisme (Bloc A)' },
-  { id: 'acrosport', label: '🤸 Acrosport (Bloc A)' },
-  { id: 'salut', label: '❤️ Salut i QFB (Bloc A)' },
-  { id: 'colpbol', label: '🏐 Colpbol (Bloc B)' }
+  { id: 'korfbal', label: `🏀 Korfbal (Bloc ${SDA_BLOCS.korfbal})` },
+  { id: 'atletisme', label: `🏃 Atletisme (Bloc ${SDA_BLOCS.atletisme})` },
+  { id: 'acrosport', label: `🤸 Acrosport (Bloc ${SDA_BLOCS.acrosport})` },
+  { id: 'salut', label: `❤️ Salut i QFB (Bloc ${SDA_BLOCS.salut})` },
+  { id: 'colpbol', label: `🏐 Colpbol (Bloc ${SDA_BLOCS.colpbol})` }
 ];
 
 const typeFilters = [
@@ -501,7 +502,7 @@ Cada Situació d'Aprenentatge inclou el seu paquet complet d'avaluació preparat
   <!-- BLOC COLPBOL -->
   <div v-show="matches('colpbol', ['idoceo'])" class="idoceo-hub-card">
     <div class="idoceo-hub-card-head">
-      <h3>🏐 SdA 5 · Colpbol Coeducatiu (Bloc B)</h3>
+      <h3>🏐 SdA 5 · Colpbol Coeducatiu (Bloc {{ SDA_BLOCS.colpbol }})</h3>
       <a class="idoceo-hub-link" :href="$withBase('/colpbol/avaluacio.html')">Obrir guia d'avaluació i rúbrica →</a>
     </div>
     <div class="resource-grid">

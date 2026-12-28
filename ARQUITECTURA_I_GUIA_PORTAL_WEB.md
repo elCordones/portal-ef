@@ -123,8 +123,9 @@ El portal està dissenyat amb una arquitectura escalable capaç d'allotjar **10,
    * Dins de `themeConfig.sidebar`, afegir l'arbre lateral per a `/acrosport/` i l'accés directe dins la secció de `'/recursos/'`.
 4. **Activar la barra píndola superior (`.sda-quickbar`) a `.vitepress/theme/index.js`**:
    * Afegir la detecció de la nova ruta a `currentSda` i `renderQuickBar` perquè totes les pàgines de la nova SdA mostrin automàticament les píndoles d'accés ràpid (`S1`, `S2`...).
-5. **Afegir la targeta al Bento Grid filtrable de `index.md`**:
-   * Incorporar la targeta `<article v-show="matchesSda('<cicle>', '<familia>')" class="bento-card ...">` indicant el seu cicle (`ci`, `cm`, `cs` o `eso`) i la seva família motriu (`equip`, `atletics`, `expressio` o `natura`), i afegir la condició a `visibleSdaCount`.
+5. **Registrar el bloc biennal a `.vitepress/biennal.mjs` i afegir la targeta al Bento Grid de `index.md`**:
+   * Assignar la nova SdA a `'A'` o `'B'` dins `SDA_BLOCS` (i afegir-la a `SDA_NAV_ITEMS` i `BIENNAL_MAP_ITEMS`) dins de `.vitepress/biennal.mjs`: automàticament s'actualitzen el menú desplegable, la barra ràpida de sessions, el Centre de Recursos i el Mapa Biennal. Per canviar qualsevol SdA de bloc en el futur, només cal editar `'A'` o `'B'` en aquest únic fitxer!
+   * Incorporar la targeta `<article v-show="matchesSda('<id>', '<cicle>', '<familia>')" class="bento-card ...">` a `index.md` i afegir-la a `catalogSdas`.
 6. **Executar `.\desplegar-github.ps1`** per compilar, validar enllaços i publicar a GitHub Pages.
 
 ---

@@ -36,29 +36,72 @@ features:
 
 <script setup>
 import { ref, computed, onMounted } from 'vue';
+import { BLOC_CURS_DEFECTE, SDA_BLOCS, BIENNAL_MAP_ITEMS } from './.vitepress/biennal.mjs';
 
-const STORAGE_KEY = 'portal_ef_bloc_vigent';
+const STORAGE_BLOC_KEY = 'portal_ef_bloc_actiu';
+const STORAGE_CUSTOM_KEY = 'portal_ef_custom_sda_blocs';
+
+const defaultBlocs = Object.fromEntries(
+  BIENNAL_MAP_ITEMS.map((item) => [item.id, SDA_BLOCS[item.id] || item.defaultBloc])
+);
+
 const activeCycle = ref('all');
 const activeFamily = ref('all');
-const activeBloc = ref('all');
-const currentYearBloc = ref('A'); // 'A' | 'B' | 'none'
+const activeBloc = ref(BLOC_CURS_DEFECTE); // 'all' | 'A' | 'B'
+const sdaBlocs = ref({ ...defaultBlocs });
+const editBlocsMode = ref(false);
 
 onMounted(() => {
   if (typeof window !== 'undefined' && window.localStorage) {
-    const saved = window.localStorage.getItem(STORAGE_KEY);
-    if (saved === 'A' || saved === 'B' || saved === 'none') {
-      currentYearBloc.value = saved;
+    const savedBloc = window.localStorage.getItem(STORAGE_BLOC_KEY);
+    if (savedBloc === 'all' || savedBloc === 'A' || savedBloc === 'B') {
+      activeBloc.value = savedBloc;
+    }
+    try {
+      const savedCustom = window.localStorage.getItem(STORAGE_CUSTOM_KEY);
+      if (savedCustom) {
+        const parsed = JSON.parse(savedCustom);
+        if (parsed && typeof parsed === 'object') {
+          const merged = { ...defaultBlocs };
+          for (const key of Object.keys(defaultBlocs)) {
+            if (parsed[key] === 'A' || parsed[key] === 'B') {
+              merged[key] = parsed[key];
+            }
+          }
+          sdaBlocs.value = merged;
+        }
+      }
+    } catch {
+      // Ignore malformed localStorage
     }
   }
 });
 
-const setVigentBloc = (bloc) => {
-  currentYearBloc.value = bloc;
+const selectBloc = (bloc) => {
+  activeBloc.value = bloc;
   if (typeof window !== 'undefined' && window.localStorage) {
-    window.localStorage.setItem(STORAGE_KEY, bloc);
+    window.localStorage.setItem(STORAGE_BLOC_KEY, bloc);
   }
-  if (bloc === 'none' && activeBloc.value === 'vigent') {
-    activeBloc.value = 'all';
+};
+
+const getBloc = (id) => sdaBlocs.value[id] || defaultBlocs[id] || 'A';
+
+const toggleSdaBloc = (id) => {
+  const next = getBloc(id) === 'A' ? 'B' : 'A';
+  sdaBlocs.value = { ...sdaBlocs.value, [id]: next };
+  if (typeof window !== 'undefined' && window.localStorage) {
+    window.localStorage.setItem(STORAGE_CUSTOM_KEY, JSON.stringify(sdaBlocs.value));
+  }
+};
+
+const hasCustomBlocs = computed(() =>
+  Object.keys(defaultBlocs).some((k) => sdaBlocs.value[k] !== defaultBlocs[k])
+);
+
+const resetCustomBlocs = () => {
+  sdaBlocs.value = { ...defaultBlocs };
+  if (typeof window !== 'undefined' && window.localStorage) {
+    window.localStorage.removeItem(STORAGE_CUSTOM_KEY);
   }
 };
 
@@ -78,44 +121,48 @@ const familyFilters = [
   { id: 'natura', label: '🧭 Medi Natural' }
 ];
 
-const blocFilters = computed(() => [
-  { id: 'all', label: 'Tots els blocs' },
-  { id: 'A', label: '🟦 Bloc Biennal A' },
-  { id: 'B', label: '🟧 Bloc Biennal B' },
-  ...(currentYearBloc.value !== 'none'
-    ? [{ id: 'vigent', label: `⭐ Només curs vigent (Bloc ${currentYearBloc.value})` }]
-    : [])
-]);
-
 const catalogSdas = [
-  { id: 'korfbal', cycle: 'cs', family: 'equip', bloc: 'A' },
-  { id: 'atletisme', cycle: 'cs', family: 'atletics', bloc: 'A' },
-  { id: 'acrosport', cycle: 'cs', family: 'expressio', bloc: 'A' },
-  { id: 'salut', cycle: 'cs', family: 'atletics', bloc: 'A' },
-  { id: 'colpbol', cycle: 'cs', family: 'equip', bloc: 'B' }
+  { id: 'korfbal', cycle: 'cs', family: 'equip' },
+  { id: 'atletisme', cycle: 'cs', family: 'atletics' },
+  { id: 'acrosport', cycle: 'cs', family: 'expressio' },
+  { id: 'salut', cycle: 'cs', family: 'atletics' },
+  { id: 'colpbol', cycle: 'cs', family: 'equip' }
 ];
 
-const matchesSda = (cycle, family, bloc) => {
+const countBlocOperational = (bloc) =>
+  catalogSdas.filter((s) => getBloc(s.id) === bloc).length;
+
+const blocFilters = computed(() => [
+  { id: 'all', label: `👁️ Tots dos blocs (${catalogSdas.length})` },
+  { id: 'A', label: `🟦 Curs Bloc A (${countBlocOperational('A')})` },
+  { id: 'B', label: `🟧 Curs Bloc B (${countBlocOperational('B')})` }
+]);
+
+const matchesSda = (id, cycle, family) => {
   const cMatch = activeCycle.value === 'all' || activeCycle.value === cycle;
   const fMatch = activeFamily.value === 'all' || activeFamily.value === family;
-  let bMatch = true;
-  if (activeBloc.value === 'A' || activeBloc.value === 'B') {
-    bMatch = activeBloc.value === bloc;
-  } else if (activeBloc.value === 'vigent' && currentYearBloc.value !== 'none') {
-    bMatch = currentYearBloc.value === bloc;
-  }
+  const bMatch = activeBloc.value === 'all' || activeBloc.value === getBloc(id);
   return cMatch && fMatch && bMatch;
 };
 
-const isVigent = (bloc) => currentYearBloc.value === bloc;
+const isActiveYearBloc = (id) => activeBloc.value === getBloc(id);
 
-const blocLabel = (bloc) => {
-  if (isVigent(bloc)) return `⭐ Bloc ${bloc} · Curs vigent`;
-  return bloc === 'A' ? '🟦 Bloc A' : '🟧 Bloc B';
+const blocBadgeClass = (id) => [
+  getBloc(id) === 'A' ? 'bloc-a' : 'bloc-b',
+  { 'is-vigent': isActiveYearBloc(id) }
+];
+
+const blocLabel = (id) => {
+  const b = getBloc(id);
+  if (activeBloc.value === b) return `⭐ Bloc ${b} · Curs actiu`;
+  return b === 'A' ? '🟦 Bloc A' : '🟧 Bloc B';
 };
 
+const mapBlocA = computed(() => BIENNAL_MAP_ITEMS.filter((it) => getBloc(it.id) === 'A'));
+const mapBlocB = computed(() => BIENNAL_MAP_ITEMS.filter((it) => getBloc(it.id) === 'B'));
+
 const visibleSdaCount = computed(() =>
-  catalogSdas.filter((s) => matchesSda(s.cycle, s.family, s.bloc)).length
+  catalogSdas.filter((s) => matchesSda(s.id, s.cycle, s.family)).length
 );
 
 const hasActiveFilters = computed(
@@ -125,7 +172,7 @@ const hasActiveFilters = computed(
 const resetFilters = () => {
   activeCycle.value = 'all';
   activeFamily.value = 'all';
-  activeBloc.value = 'all';
+  selectBloc('all');
 };
 </script>
 
@@ -163,7 +210,7 @@ const resetFilters = () => {
     </div>
   </div>
   <div class="filter-row">
-    <span class="filter-group-label">📅 Bloc Biennal:</span>
+    <span class="filter-group-label">📅 Curs / Bloc:</span>
     <div class="filter-chips">
       <button
         v-for="item in blocFilters"
@@ -171,7 +218,7 @@ const resetFilters = () => {
         type="button"
         class="filter-chip"
         :class="{ active: activeBloc === item.id }"
-        @click="activeBloc = item.id"
+        @click="selectBloc(item.id)"
       >
         {{ item.label }}
       </button>
@@ -180,49 +227,44 @@ const resetFilters = () => {
   <div class="filter-status-bar">
     <span class="filter-count">
       Mostrant <strong>{{ visibleSdaCount }}</strong> de {{ catalogSdas.length }} {{ visibleSdaCount === 1 ? "Situació d'Aprenentatge" : "Situacions d'Aprenentatge" }}
+      <span v-if="activeBloc !== 'all'"> · <strong>⭐ Bloc {{ activeBloc }} desat com a curs actiu</strong></span>
     </span>
-    <div class="biennial-active-selector" aria-label="Marcar el bloc biennal del curs vigent">
-      <span class="biennial-selector-label">📌 Marcar curs vigent:</span>
+    <div class="biennial-active-selector">
       <button
         type="button"
         class="biennial-toggle-btn"
-        :class="{ active: currentYearBloc === 'A' }"
-        @click="setVigentBloc('A')"
+        :class="{ active: editBlocsMode }"
+        @click="editBlocsMode = !editBlocsMode"
       >
-        🟦 Bloc A
+        {{ editBlocsMode ? '✅ Tancar edició de blocs' : '⚙️ Moure SdA de bloc (A ⇄ B)' }}
       </button>
       <button
+        v-if="hasCustomBlocs"
         type="button"
-        class="biennial-toggle-btn"
-        :class="{ active: currentYearBloc === 'B' }"
-        @click="setVigentBloc('B')"
+        class="filter-reset-btn"
+        @click="resetCustomBlocs"
       >
-        🟧 Bloc B
-      </button>
-      <button
-        type="button"
-        class="biennial-toggle-btn"
-        :class="{ active: currentYearBloc === 'none' }"
-        @click="setVigentBloc('none')"
-      >
-        Cap
+        ↺ Restaurar blocs oficials
       </button>
       <button v-if="hasActiveFilters" type="button" class="filter-reset-btn" @click="resetFilters">
-        ↺ Restablir
+        ↺ Veure tot
       </button>
     </div>
   </div>
 </div>
 
 <div class="sda-bento-grid">
-  <!-- BENTO CARD 1: KORFBAL (BLOC A) -->
-  <article v-show="matchesSda('cs', 'equip', 'A')" class="bento-card bento-korfbal" :class="{ 'is-vigent-card': isVigent('A') }">
+  <!-- BENTO CARD 1: KORFBAL -->
+  <article v-show="matchesSda('korfbal', 'cs', 'equip')" class="bento-card bento-korfbal" :class="{ 'is-vigent-card': isActiveYearBloc('korfbal') }">
     <div class="bento-glow"></div>
     <div class="bento-header">
       <span class="bento-status-pill">🏀 SdA 01 · Cicle Superior (5è i 6è)</span>
       <div class="bento-badges-right">
-        <span class="bento-bloc-badge bloc-a" :class="{ 'is-vigent': isVigent('A') }">{{ blocLabel('A') }}</span>
-        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+        <span class="bento-bloc-badge" :class="blocBadgeClass('korfbal')">{{ blocLabel('korfbal') }}</span>
+        <button v-if="editBlocsMode" type="button" class="swap-bloc-btn" @click="toggleSdaBloc('korfbal')">
+          ⇄ Passar a Bloc {{ getBloc('korfbal') === 'A' ? 'B' : 'A' }}
+        </button>
+        <span v-else class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
       </div>
     </div>
     <h3 class="bento-title">
@@ -265,14 +307,17 @@ const resetFilters = () => {
     </div>
   </article>
 
-  <!-- BENTO CARD 2: ATLETISME (BLOC A) -->
-  <article v-show="matchesSda('cs', 'atletics', 'A')" class="bento-card bento-atletisme" :class="{ 'is-vigent-card': isVigent('A') }">
+  <!-- BENTO CARD 2: ATLETISME -->
+  <article v-show="matchesSda('atletisme', 'cs', 'atletics')" class="bento-card bento-atletisme" :class="{ 'is-vigent-card': isActiveYearBloc('atletisme') }">
     <div class="bento-glow"></div>
     <div class="bento-header">
       <span class="bento-status-pill">🏃 SdA 02 · Cicle Superior (5è i 6è)</span>
       <div class="bento-badges-right">
-        <span class="bento-bloc-badge bloc-a" :class="{ 'is-vigent': isVigent('A') }">{{ blocLabel('A') }}</span>
-        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+        <span class="bento-bloc-badge" :class="blocBadgeClass('atletisme')">{{ blocLabel('atletisme') }}</span>
+        <button v-if="editBlocsMode" type="button" class="swap-bloc-btn" @click="toggleSdaBloc('atletisme')">
+          ⇄ Passar a Bloc {{ getBloc('atletisme') === 'A' ? 'B' : 'A' }}
+        </button>
+        <span v-else class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
       </div>
     </div>
     <h3 class="bento-title">
@@ -317,14 +362,17 @@ const resetFilters = () => {
     </div>
   </article>
 
-  <!-- BENTO CARD 3: ACROSPORT (BLOC A) -->
-  <article v-show="matchesSda('cs', 'expressio', 'A')" class="bento-card bento-acrosport" :class="{ 'is-vigent-card': isVigent('A') }">
+  <!-- BENTO CARD 3: ACROSPORT -->
+  <article v-show="matchesSda('acrosport', 'cs', 'expressio')" class="bento-card bento-acrosport" :class="{ 'is-vigent-card': isActiveYearBloc('acrosport') }">
     <div class="bento-glow"></div>
     <div class="bento-header">
       <span class="bento-status-pill">🤸 SdA 03 · Cicle Superior (5è i 6è)</span>
       <div class="bento-badges-right">
-        <span class="bento-bloc-badge bloc-a" :class="{ 'is-vigent': isVigent('A') }">{{ blocLabel('A') }}</span>
-        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+        <span class="bento-bloc-badge" :class="blocBadgeClass('acrosport')">{{ blocLabel('acrosport') }}</span>
+        <button v-if="editBlocsMode" type="button" class="swap-bloc-btn" @click="toggleSdaBloc('acrosport')">
+          ⇄ Passar a Bloc {{ getBloc('acrosport') === 'A' ? 'B' : 'A' }}
+        </button>
+        <span v-else class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
       </div>
     </div>
     <h3 class="bento-title">
@@ -367,14 +415,17 @@ const resetFilters = () => {
     </div>
   </article>
 
-  <!-- BENTO CARD 4: SALUT I ENERGIA (BLOC A) -->
-  <article v-show="matchesSda('cs', 'atletics', 'A')" class="bento-card bento-salut" :class="{ 'is-vigent-card': isVigent('A') }">
+  <!-- BENTO CARD 4: SALUT I ENERGIA -->
+  <article v-show="matchesSda('salut', 'cs', 'atletics')" class="bento-card bento-salut" :class="{ 'is-vigent-card': isActiveYearBloc('salut') }">
     <div class="bento-glow"></div>
     <div class="bento-header">
       <span class="bento-status-pill">❤️ SdA 04 · Cicle Superior (5è i 6è)</span>
       <div class="bento-badges-right">
-        <span class="bento-bloc-badge bloc-a" :class="{ 'is-vigent': isVigent('A') }">{{ blocLabel('A') }}</span>
-        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+        <span class="bento-bloc-badge" :class="blocBadgeClass('salut')">{{ blocLabel('salut') }}</span>
+        <button v-if="editBlocsMode" type="button" class="swap-bloc-btn" @click="toggleSdaBloc('salut')">
+          ⇄ Passar a Bloc {{ getBloc('salut') === 'A' ? 'B' : 'A' }}
+        </button>
+        <span v-else class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
       </div>
     </div>
     <h3 class="bento-title">
@@ -415,14 +466,17 @@ const resetFilters = () => {
     </div>
   </article>
 
-  <!-- BENTO CARD 5: COLPBOL COEDUCATIU (BLOC B) -->
-  <article v-show="matchesSda('cs', 'equip', 'B')" class="bento-card bento-colpbol" :class="{ 'is-vigent-card': isVigent('B') }">
+  <!-- BENTO CARD 5: COLPBOL COEDUCATIU -->
+  <article v-show="matchesSda('colpbol', 'cs', 'equip')" class="bento-card bento-colpbol" :class="{ 'is-vigent-card': isActiveYearBloc('colpbol') }">
     <div class="bento-glow"></div>
     <div class="bento-header">
       <span class="bento-status-pill">🏐 SdA 05 · Cicle Superior (5è i 6è)</span>
       <div class="bento-badges-right">
-        <span class="bento-bloc-badge bloc-b" :class="{ 'is-vigent': isVigent('B') }">{{ blocLabel('B') }}</span>
-        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+        <span class="bento-bloc-badge" :class="blocBadgeClass('colpbol')">{{ blocLabel('colpbol') }}</span>
+        <button v-if="editBlocsMode" type="button" class="swap-bloc-btn" @click="toggleSdaBloc('colpbol')">
+          ⇄ Passar a Bloc {{ getBloc('colpbol') === 'A' ? 'B' : 'A' }}
+        </button>
+        <span v-else class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
       </div>
     </div>
     <h3 class="bento-title">
@@ -469,7 +523,7 @@ const resetFilters = () => {
   <div v-if="visibleSdaCount === 0" class="bento-card bento-empty-state">
     <div class="empty-state-icon">🚧</div>
     <h4>Properament noves Situacions d'Aprenentatge en aquesta categoria</h4>
-    <p>Actualment les 5 SdA publicades corresponen a <strong>Cicle Superior (5è i 6è)</strong> repartides entre el <strong>Bloc Biennal A</strong> (Korfbal, Atletisme, Acrosport i Salut) i el <strong>Bloc Biennal B</strong> (Colpbol).</p>
+    <p>Actualment les 5 SdA publicades corresponen a <strong>Cicle Superior (5è i 6è)</strong> repartides entre el <strong>Bloc Biennal A</strong> i el <strong>Bloc Biennal B</strong>.</p>
     <button type="button" class="bento-btn bento-btn-ghost" @click="resetFilters">
       ↺ Mostrar totes les SdA disponibles ({{ catalogSdas.length }})
     </button>
@@ -478,36 +532,54 @@ const resetFilters = () => {
   <!-- BENTO WIDE: MAPA BIENNAL CICLE SUPERIOR (5È I 6È SENSE REPETICIONS) -->
   <div class="bento-card bento-wide">
     <div class="bento-wide-content">
-      <div class="bento-wide-info">
-        <span class="bento-kicker">📅 PLANIFICACIÓ BIENNAL DE CICLE SUPERIOR (5È I 6È) · ZERO REPETICIONS</span>
-        <h4>Estructura Mirall en 2 Blocs Alterns (Bloc A ↔ Bloc B)</h4>
-        <p>Cada bloc cobreix les 4 Competències Específiques (CE1–CE4) perquè l'alumnat de 5è no repeteixi cap Situació d'Aprenentatge en passar a 6è. Utilitza el selector superior <strong>«Marcar curs vigent»</strong> per destacar o filtrar el bloc actiu aquest curs.</p>
+      <div class="biennial-map-head-row">
+        <div class="bento-wide-info">
+          <span class="bento-kicker">📅 PLANIFICACIÓ BIENNAL DE CICLE SUPERIOR (5È I 6È) · ZERO REPETICIONS</span>
+          <h4>Estructura Mirall en 2 Blocs Alterns (Bloc A ↔ Bloc B)</h4>
+          <p>Selecciona <strong>🟦 Curs Bloc A</strong> o <strong>🟧 Curs Bloc B</strong> al filtre superior per veure només les SdA del curs vigent. Si vols intercanviar alguna SdA entre blocs, prem <strong>⚙️ Moure SdA de bloc</strong> (desat al navegador) o edita <code>.vitepress/biennal.mjs</code> per fer-ho permanent a tot el portal.</p>
+        </div>
+        <button
+          type="button"
+          class="biennial-toggle-btn"
+          :class="{ active: editBlocsMode }"
+          @click="editBlocsMode = !editBlocsMode"
+        >
+          {{ editBlocsMode ? '✅ Fet' : '⚙️ Moure SdA (A ⇄ B)' }}
+        </button>
       </div>
       <div class="biennial-map-grid">
         <div class="biennial-col col-a">
           <div class="biennial-col-head">
-            <strong>🟦 Bloc Biennal A (Curs 1 · ~40 sessions)</strong>
-            <span v-if="isVigent('A')" class="bento-bloc-badge is-vigent">⭐ Curs vigent</span>
+            <strong>🟦 Bloc Biennal A (Curs 1 · {{ mapBlocA.length }} SdA)</strong>
+            <span v-if="activeBloc === 'A'" class="bento-bloc-badge is-vigent">⭐ Curs actiu</span>
           </div>
           <ul>
-            <li><a :href="$withBase('/salut/')">❤️ SdA 4 · Salut i Energia (6 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
-            <li><a :href="$withBase('/korfbal/')">🏀 SdA 1 · Korfbal Coeducatiu (8 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
-            <li><a :href="$withBase('/acrosport/')">🤸 SdA 3 · Acrosport Cooperatiu (8 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
-            <li><span>🏸 Bàdminton Cooperatiu (8 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
-            <li><a :href="$withBase('/atletisme/')">🏃 SdA 2 · Atletisme Cooperatiu (10 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
+            <li v-for="item in mapBlocA" :key="item.id">
+              <a v-if="item.link" :href="$withBase(item.link)">{{ item.title }}</a>
+              <span v-else>{{ item.title }}</span>
+              <span class="biennial-item-right">
+                <button v-if="editBlocsMode" type="button" class="swap-bloc-btn" @click="toggleSdaBloc(item.id)">⇄ Bloc B</button>
+                <span v-else-if="item.operational" class="biennial-tag-ok">✅ Operativa</span>
+                <span v-else class="biennial-tag-soon">🛠️ En adaptació</span>
+              </span>
+            </li>
           </ul>
         </div>
         <div class="biennial-col col-b">
           <div class="biennial-col-head">
-            <strong>🟧 Bloc Biennal B (Curs 2 · ~38 sessions)</strong>
-            <span v-if="isVigent('B')" class="bento-bloc-badge is-vigent">⭐ Curs vigent</span>
+            <strong>🟧 Bloc Biennal B (Curs 2 · {{ mapBlocB.length }} SdA)</strong>
+            <span v-if="activeBloc === 'B'" class="bento-bloc-badge is-vigent">⭐ Curs actiu</span>
           </div>
           <ul>
-            <li><span>🧭 Esquema Corporal, Espai-Temps i Cohesió CS (6 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
-            <li><a :href="$withBase('/colpbol/')">🏐 SdA 5 · Colpbol Coeducatiu (8 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
-            <li><span>🎪 Malabars en Acció i Circ Sostenible (8 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
-            <li><span>🎭 El Cos Parla: Teatre de Gestos (8 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
-            <li><span>🤾 Mini-Handbol Inclusiu 4x4 (8 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
+            <li v-for="item in mapBlocB" :key="item.id">
+              <a v-if="item.link" :href="$withBase(item.link)">{{ item.title }}</a>
+              <span v-else>{{ item.title }}</span>
+              <span class="biennial-item-right">
+                <button v-if="editBlocsMode" type="button" class="swap-bloc-btn" @click="toggleSdaBloc(item.id)">⇄ Bloc A</button>
+                <span v-else-if="item.operational" class="biennial-tag-ok">✅ Operativa</span>
+                <span v-else class="biennial-tag-soon">🛠️ En adaptació</span>
+              </span>
+            </li>
           </ul>
         </div>
       </div>
