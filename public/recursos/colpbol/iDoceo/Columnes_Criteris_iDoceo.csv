@@ -1,0 +1,10 @@
+﻿Columna;Competència;Pes (%);Tipus;Escala
+Crit. 1.1 Escalfament articular, hidratació i higiene;CE1;10;Numèrica;0-10
+Crit. 1.2 Escala de Borg (5-7) i control de força del colpeig;CE1;15;Numèrica;0-10
+Crit. 2.1 Colpeig a 1 sol toc amb palmell obert (sense retenir);CE2;20;Numèrica;0-10
+Crit. 2.2 Ocupació espacial Anti-Eixam (>2m), serveis i porter/a;CE2;15;Numèrica;0-10
+Crit. 3.1 Cooperació mixta 5è-6è i gols cooperatius;CE3;15;Numèrica;0-10
+Crit. 3.2 Reglament oficial i rols arbitrals a Zona Tècnica;CE3;10;Numèrica;0-10
+Crit. 4.1 Origen cultural del Colpbol (1997) i lleure actiu;CE4;15;Numèrica;0-10
+Coavaluació Tàctica Anti-Eixam i Rols (S5-S7);CE2/CE3;20 (Bloc);Numèrica;0-10
+Diana Autoavaluació Chromebook (S8);CE1-CE4;20 (Bloc);Escala 1-4;1-4

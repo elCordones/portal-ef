@@ -74,6 +74,20 @@
   --vp-c-brand-soft: rgba(34, 211, 238, 0.18);
 }
 
+.theme-colpbol {
+  --vp-c-brand-1: #c2410c;
+  --vp-c-brand-2: #ea580c;
+  --vp-c-brand-3: #0284c7;
+  --vp-c-brand-soft: rgba(234, 88, 12, 0.12);
+}
+
+.dark .theme-colpbol {
+  --vp-c-brand-1: #fb923c;
+  --vp-c-brand-2: #f97316;
+  --vp-c-brand-3: #38bdf8;
+  --vp-c-brand-soft: rgba(249, 115, 22, 0.18);
+}
+
 /* Geometric Typography for Headings & Hero */
 .VPHero .name,
 .VPHero .text,
@@ -347,6 +361,218 @@
   box-shadow: 0 20px 38px -15px rgba(8, 145, 178, 0.18);
 }
 
+.bento-colpbol {
+  background: linear-gradient(160deg, rgba(194, 65, 12, 0.06) 0%, var(--vp-c-bg-soft) 55%, rgba(2, 132, 199, 0.05) 100%);
+  border-top: 4px solid #ea580c;
+}
+
+.bento-colpbol:hover {
+  border-color: #ea580c;
+  box-shadow: 0 20px 38px -15px rgba(234, 88, 12, 0.18);
+}
+
+.bento-colpbol .bento-title a:hover {
+  color: #ea580c !important;
+}
+
+/* Biennial Active Block Selector & Badges */
+.biennial-active-selector {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.biennial-selector-label {
+  font-family: var(--vp-font-family-heading);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+.biennial-toggle-btn {
+  font-family: var(--vp-font-family-base);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-2);
+  border: 1px solid var(--vp-c-divider);
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.biennial-toggle-btn:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
+.biennial-toggle-btn.active {
+  background: #f59e0b;
+  color: #ffffff;
+  border-color: #d97706;
+}
+
+.dark .biennial-toggle-btn.active {
+  color: #0f172a;
+}
+
+.bento-badges-right {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.bento-bloc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-family: var(--vp-font-family-heading);
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.bento-bloc-badge.bloc-a {
+  background: rgba(37, 99, 235, 0.12);
+  color: #1d4ed8;
+  border-color: rgba(37, 99, 235, 0.25);
+}
+
+.dark .bento-bloc-badge.bloc-a {
+  background: rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+}
+
+.bento-bloc-badge.bloc-b {
+  background: rgba(234, 88, 12, 0.12);
+  color: #c2410c;
+  border-color: rgba(234, 88, 12, 0.28);
+}
+
+.dark .bento-bloc-badge.bloc-b {
+  background: rgba(249, 115, 22, 0.22);
+  color: #fdba74;
+}
+
+.bento-bloc-badge.is-vigent {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #f59e0b;
+  box-shadow: 0 2px 6px rgba(245, 158, 11, 0.2);
+}
+
+.dark .bento-bloc-badge.is-vigent {
+  background: rgba(245, 158, 11, 0.25);
+  color: #fde68a;
+  border-color: #fbbf24;
+}
+
+.bento-card.is-vigent-card {
+  box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.35);
+}
+
+.biennial-map-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem;
+}
+
+@media (max-width: 760px) {
+  .biennial-map-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.biennial-col {
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+}
+
+.biennial-col.col-a {
+  border-top: 4px solid #2563eb;
+}
+
+.biennial-col.col-b {
+  border-top: 4px solid #ea580c;
+}
+
+.biennial-col-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.biennial-col-head strong {
+  font-family: var(--vp-font-family-heading);
+  font-size: 0.92rem;
+}
+
+.biennial-col ul {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+}
+
+.biennial-col li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.45rem;
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+}
+
+.biennial-col li a {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--vp-c-text-1);
+}
+
+.biennial-col li a:hover {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+}
+
+.biennial-tag-ok {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #15803d;
+  background: #dcfce7;
+  padding: 0.12rem 0.45rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.dark .biennial-tag-ok {
+  color: #86efac;
+  background: rgba(22, 163, 74, 0.22);
+}
+
+.biennial-tag-soon {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--vp-c-text-2);
+  background: var(--vp-c-bg);
+  border: 1px dashed var(--vp-c-divider);
+  padding: 0.12rem 0.45rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
 .bento-header {
   display: flex;
   align-items: center;
@@ -530,6 +756,13 @@
   transform: translateY(-2px);
 }
 
+.bento-colpbol .bento-session-pills a:hover {
+  background: #ea580c;
+  color: #ffffff !important;
+  border-color: #ea580c;
+  transform: translateY(-2px);
+}
+
 .bento-actions {
   display: flex;
   flex-wrap: wrap;
@@ -587,6 +820,16 @@
 
 .bento-salut .bento-btn-primary:hover {
   background: #06b6d4;
+  transform: translateX(2px);
+}
+
+.bento-colpbol .bento-btn-primary {
+  background: #c2410c;
+  color: #ffffff !important;
+}
+
+.bento-colpbol .bento-btn-primary:hover {
+  background: #ea580c;
   transform: translateX(2px);
 }
 
@@ -704,6 +947,10 @@
 
 .sda-quickbar-salut {
   border-left: 4px solid #0891b2;
+}
+
+.sda-quickbar-colpbol {
+  border-left: 4px solid #ea580c;
 }
 
 .sda-quickbar-group {
@@ -1058,12 +1305,18 @@
   color: #93c5fd;
 }
 
-.resource-card[href*="Chromebooks"]::before {
+.resource-card[href*="Chromebooks"]::before,
+.resource-card[href*="Diana_Autoavaluacio_Acrosport"]::before,
+.resource-card[href*="Diana_Autoavaluacio_Colpbol"]::before,
+.resource-card[href*="Diari_Borg_Pulsacions"]::before {
   content: 'WEB APP';
   background: rgba(37, 99, 235, 0.15);
   color: #2563eb;
 }
-.dark .resource-card[href*="Chromebooks"]::before {
+.dark .resource-card[href*="Chromebooks"]::before,
+.dark .resource-card[href*="Diana_Autoavaluacio_Acrosport"]::before,
+.dark .resource-card[href*="Diana_Autoavaluacio_Colpbol"]::before,
+.dark .resource-card[href*="Diari_Borg_Pulsacions"]::before {
   color: #60a5fa;
 }
 

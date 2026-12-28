@@ -4,41 +4,63 @@ layout: home
 hero:
   name: "Portal d'Educació Física"
   text: "Hub de Situacions d'Aprenentatge"
-  tagline: "Programacions competencials, sessions minut a minut a peu de pista, mesures DUA, aplicacions interactives i avaluació per a iDoceo (Decret 175/2022 · LOMLOE)."
+  tagline: "Programacions competencials en 2 blocs biennals (5è i 6è sense repeticions), sessions minut a minut a peu de pista, mesures DUA, web apps i avaluació per a iDoceo (Decret 175/2022)."
   actions:
     - theme: brand
-      text: 🏀 SdA 1 · Korfbal Coeducatiu
-      link: /korfbal/
+      text: 🔎 Catàleg i Blocs Biennals
+      link: /#cataleg-sda
     - theme: brand
-      text: 🏃 SdA 2 · Atletisme Cooperatiu
-      link: /atletisme/
-    - theme: brand
-      text: 🤸 SdA 3 · Acrosport Cooperatiu
-      link: /acrosport/
+      text: 🏐 Novetat · SdA 5 Colpbol (Bloc B)
+      link: /colpbol/
     - theme: alt
-      text: 🚀 Guia i GitHub Pages
+      text: 🧭 Centre de Recursos (48)
+      link: /recursos/
+    - theme: alt
+      text: 🚀 Guia del Portal
       link: /ARQUITECTURA_I_GUIA_PORTAL_WEB
 
 features:
   - icon: 📱
     title: Disseny 100% Mobile-First (iPhone)
     details: Esquemes tàctics adaptatius, cronogrames minut a minut i cerca instantània offline per consultar directament a peu de pista.
-  - icon: ⚡
-    title: Compromís Motor > 80–85% (OMS)
-    details: Erradicació total de files índies i jocs eliminatoris mitjançant estacions simultànies, matrius de rotació olímpica i Zona Tècnica activa.
+  - icon: 📅
+    title: Organització Biennal (Bloc A / Bloc B)
+    details: Dues programacions mirall per alternar cada curs a Cicle Superior perquè l'alumnat de 5è no repeteixi cap SdA en passar a 6è.
   - icon: 🧩
-    title: DUA i Inclusió Real
-    details: Mesures específiques per a alumnat amb TEA, TDAH, nouvinguts francòfons i grups multinivell (cotutoria positiva entre 5è i 6è).
+    title: DUA i Inclusió Real (> 85% TCM)
+    details: Erradicació de files i eliminacions, mesures TEA/TDAH/acollida, Zona Tècnica activa i cotutoria cooperativa entre 5è i 6è.
   - icon: 📊
     title: Avaluació Triangulada i iDoceo
     details: Rúbriques oficials dels 7 criteris ponderats, mirada focalitzada a pista, dianes d'autoavaluació en Chromebooks i quaderns Excel/CSV per a iDoceo.
 ---
 
 <script setup>
-import { ref, computed } from 'vue';
+import { ref, computed, onMounted } from 'vue';
 
+const STORAGE_KEY = 'portal_ef_bloc_vigent';
 const activeCycle = ref('all');
 const activeFamily = ref('all');
+const activeBloc = ref('all');
+const currentYearBloc = ref('A'); // 'A' | 'B' | 'none'
+
+onMounted(() => {
+  if (typeof window !== 'undefined' && window.localStorage) {
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    if (saved === 'A' || saved === 'B' || saved === 'none') {
+      currentYearBloc.value = saved;
+    }
+  }
+});
+
+const setVigentBloc = (bloc) => {
+  currentYearBloc.value = bloc;
+  if (typeof window !== 'undefined' && window.localStorage) {
+    window.localStorage.setItem(STORAGE_KEY, bloc);
+  }
+  if (bloc === 'none' && activeBloc.value === 'vigent') {
+    activeBloc.value = 'all';
+  }
+};
 
 const cycleFilters = [
   { id: 'all', label: 'Totes les etapes' },
@@ -56,25 +78,54 @@ const familyFilters = [
   { id: 'natura', label: '🧭 Medi Natural' }
 ];
 
-const matchesSda = (cycle, family) => {
+const blocFilters = computed(() => [
+  { id: 'all', label: 'Tots els blocs' },
+  { id: 'A', label: '🟦 Bloc Biennal A' },
+  { id: 'B', label: '🟧 Bloc Biennal B' },
+  ...(currentYearBloc.value !== 'none'
+    ? [{ id: 'vigent', label: `⭐ Només curs vigent (Bloc ${currentYearBloc.value})` }]
+    : [])
+]);
+
+const catalogSdas = [
+  { id: 'korfbal', cycle: 'cs', family: 'equip', bloc: 'A' },
+  { id: 'atletisme', cycle: 'cs', family: 'atletics', bloc: 'A' },
+  { id: 'acrosport', cycle: 'cs', family: 'expressio', bloc: 'A' },
+  { id: 'salut', cycle: 'cs', family: 'atletics', bloc: 'A' },
+  { id: 'colpbol', cycle: 'cs', family: 'equip', bloc: 'B' }
+];
+
+const matchesSda = (cycle, family, bloc) => {
   const cMatch = activeCycle.value === 'all' || activeCycle.value === cycle;
   const fMatch = activeFamily.value === 'all' || activeFamily.value === family;
-  return cMatch && fMatch;
+  let bMatch = true;
+  if (activeBloc.value === 'A' || activeBloc.value === 'B') {
+    bMatch = activeBloc.value === bloc;
+  } else if (activeBloc.value === 'vigent' && currentYearBloc.value !== 'none') {
+    bMatch = currentYearBloc.value === bloc;
+  }
+  return cMatch && fMatch && bMatch;
 };
 
-const visibleSdaCount = computed(() => {
-  let count = 0;
-  if (matchesSda('cs', 'equip')) count++;
-  if (matchesSda('cs', 'atletics')) count += 2;
-  if (matchesSda('cs', 'expressio')) count++;
-  return count;
-});
+const isVigent = (bloc) => currentYearBloc.value === bloc;
 
-const hasActiveFilters = computed(() => activeCycle.value !== 'all' || activeFamily.value !== 'all');
+const blocLabel = (bloc) => {
+  if (isVigent(bloc)) return `⭐ Bloc ${bloc} · Curs vigent`;
+  return bloc === 'A' ? '🟦 Bloc A' : '🟧 Bloc B';
+};
+
+const visibleSdaCount = computed(() =>
+  catalogSdas.filter((s) => matchesSda(s.cycle, s.family, s.bloc)).length
+);
+
+const hasActiveFilters = computed(
+  () => activeCycle.value !== 'all' || activeFamily.value !== 'all' || activeBloc.value !== 'all'
+);
 
 const resetFilters = () => {
   activeCycle.value = 'all';
   activeFamily.value = 'all';
+  activeBloc.value = 'all';
 };
 </script>
 
@@ -111,23 +162,68 @@ const resetFilters = () => {
       </button>
     </div>
   </div>
+  <div class="filter-row">
+    <span class="filter-group-label">📅 Bloc Biennal:</span>
+    <div class="filter-chips">
+      <button
+        v-for="item in blocFilters"
+        :key="item.id"
+        type="button"
+        class="filter-chip"
+        :class="{ active: activeBloc === item.id }"
+        @click="activeBloc = item.id"
+      >
+        {{ item.label }}
+      </button>
+    </div>
+  </div>
   <div class="filter-status-bar">
     <span class="filter-count">
-      Mostrant <strong>{{ visibleSdaCount }}</strong> {{ visibleSdaCount === 1 ? "Situació d'Aprenentatge" : "Situacions d'Aprenentatge" }}
+      Mostrant <strong>{{ visibleSdaCount }}</strong> de {{ catalogSdas.length }} {{ visibleSdaCount === 1 ? "Situació d'Aprenentatge" : "Situacions d'Aprenentatge" }}
     </span>
-    <button v-if="hasActiveFilters" type="button" class="filter-reset-btn" @click="resetFilters">
-      ↺ Restablir filtres
-    </button>
+    <div class="biennial-active-selector" aria-label="Marcar el bloc biennal del curs vigent">
+      <span class="biennial-selector-label">📌 Marcar curs vigent:</span>
+      <button
+        type="button"
+        class="biennial-toggle-btn"
+        :class="{ active: currentYearBloc === 'A' }"
+        @click="setVigentBloc('A')"
+      >
+        🟦 Bloc A
+      </button>
+      <button
+        type="button"
+        class="biennial-toggle-btn"
+        :class="{ active: currentYearBloc === 'B' }"
+        @click="setVigentBloc('B')"
+      >
+        🟧 Bloc B
+      </button>
+      <button
+        type="button"
+        class="biennial-toggle-btn"
+        :class="{ active: currentYearBloc === 'none' }"
+        @click="setVigentBloc('none')"
+      >
+        Cap
+      </button>
+      <button v-if="hasActiveFilters" type="button" class="filter-reset-btn" @click="resetFilters">
+        ↺ Restablir
+      </button>
+    </div>
   </div>
 </div>
 
 <div class="sda-bento-grid">
-  <!-- BENTO CARD 1: KORFBAL -->
-  <article v-show="matchesSda('cs', 'equip')" class="bento-card bento-korfbal">
+  <!-- BENTO CARD 1: KORFBAL (BLOC A) -->
+  <article v-show="matchesSda('cs', 'equip', 'A')" class="bento-card bento-korfbal" :class="{ 'is-vigent-card': isVigent('A') }">
     <div class="bento-glow"></div>
     <div class="bento-header">
       <span class="bento-status-pill">🏀 SdA 01 · Cicle Superior (5è i 6è)</span>
-      <span class="bento-live-badge"><span class="pulse-dot"></span> 100% Operativa</span>
+      <div class="bento-badges-right">
+        <span class="bento-bloc-badge bloc-a" :class="{ 'is-vigent': isVigent('A') }">{{ blocLabel('A') }}</span>
+        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+      </div>
     </div>
     <h3 class="bento-title">
       <a :href="$withBase('/korfbal/')">Korfbal Coeducatiu: Tothom Suma!</a>
@@ -169,12 +265,15 @@ const resetFilters = () => {
     </div>
   </article>
 
-  <!-- BENTO CARD 2: ATLETISME -->
-  <article v-show="matchesSda('cs', 'atletics')" class="bento-card bento-atletisme">
+  <!-- BENTO CARD 2: ATLETISME (BLOC A) -->
+  <article v-show="matchesSda('cs', 'atletics', 'A')" class="bento-card bento-atletisme" :class="{ 'is-vigent-card': isVigent('A') }">
     <div class="bento-glow"></div>
     <div class="bento-header">
       <span class="bento-status-pill">🏃 SdA 02 · Cicle Superior (5è i 6è)</span>
-      <span class="bento-live-badge"><span class="pulse-dot"></span> 100% Operativa</span>
+      <div class="bento-badges-right">
+        <span class="bento-bloc-badge bloc-a" :class="{ 'is-vigent': isVigent('A') }">{{ blocLabel('A') }}</span>
+        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+      </div>
     </div>
     <h3 class="bento-title">
       <a :href="$withBase('/atletisme/')">Míting d'Atletisme Cooperatiu</a>
@@ -218,12 +317,15 @@ const resetFilters = () => {
     </div>
   </article>
 
-  <!-- BENTO CARD 3: ACROSPORT -->
-  <article v-show="matchesSda('cs', 'expressio')" class="bento-card bento-acrosport">
+  <!-- BENTO CARD 3: ACROSPORT (BLOC A) -->
+  <article v-show="matchesSda('cs', 'expressio', 'A')" class="bento-card bento-acrosport" :class="{ 'is-vigent-card': isVigent('A') }">
     <div class="bento-glow"></div>
     <div class="bento-header">
       <span class="bento-status-pill">🤸 SdA 03 · Cicle Superior (5è i 6è)</span>
-      <span class="bento-live-badge"><span class="pulse-dot"></span> 100% Operativa</span>
+      <div class="bento-badges-right">
+        <span class="bento-bloc-badge bloc-a" :class="{ 'is-vigent': isVigent('A') }">{{ blocLabel('A') }}</span>
+        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+      </div>
     </div>
     <h3 class="bento-title">
       <a :href="$withBase('/acrosport/')">Acrosport Cooperatiu: Construïm en Equip!</a>
@@ -265,12 +367,15 @@ const resetFilters = () => {
     </div>
   </article>
 
-  <!-- BENTO CARD 4: SALUT I ENERGIA (QFB) -->
-  <article v-show="matchesSda('cs', 'atletics')" class="bento-card bento-salut">
+  <!-- BENTO CARD 4: SALUT I ENERGIA (BLOC A) -->
+  <article v-show="matchesSda('cs', 'atletics', 'A')" class="bento-card bento-salut" :class="{ 'is-vigent-card': isVigent('A') }">
     <div class="bento-glow"></div>
     <div class="bento-header">
       <span class="bento-status-pill">❤️ SdA 04 · Cicle Superior (5è i 6è)</span>
-      <span class="bento-live-badge"><span class="pulse-dot"></span> 100% Operativa</span>
+      <div class="bento-badges-right">
+        <span class="bento-bloc-badge bloc-a" :class="{ 'is-vigent': isVigent('A') }">{{ blocLabel('A') }}</span>
+        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+      </div>
     </div>
     <h3 class="bento-title">
       <a :href="$withBase('/salut/')">Reptes de Salut i Energia (QFB)</a>
@@ -310,17 +415,106 @@ const resetFilters = () => {
     </div>
   </article>
 
+  <!-- BENTO CARD 5: COLPBOL COEDUCATIU (BLOC B) -->
+  <article v-show="matchesSda('cs', 'equip', 'B')" class="bento-card bento-colpbol" :class="{ 'is-vigent-card': isVigent('B') }">
+    <div class="bento-glow"></div>
+    <div class="bento-header">
+      <span class="bento-status-pill">🏐 SdA 05 · Cicle Superior (5è i 6è)</span>
+      <div class="bento-badges-right">
+        <span class="bento-bloc-badge bloc-b" :class="{ 'is-vigent': isVigent('B') }">{{ blocLabel('B') }}</span>
+        <span class="bento-live-badge"><span class="pulse-dot"></span> Operativa</span>
+      </div>
+    </div>
+    <h3 class="bento-title">
+      <a :href="$withBase('/colpbol/')">Colpbol Coeducatiu: L'Esport d'1 Sol Toc!</a>
+    </h3>
+    <p class="bento-desc">
+      Esport mixt d'invasió (Juanjo Bendicho, 1997) basat en la pilota valenciana. Palmell obert a 1 sol toc, tàctica <em>Anti-Eixam</em> (&gt; 2 m), <strong>Gols Cooperatius x3</strong>, 2 minipistes + Zona Tècnica i Pla B de sostre baix.
+    </p>
+    <div class="bento-metrics">
+      <div class="bento-metric">
+        <strong>8 Sessions</strong>
+        <span>4 setmanes · 60'/45'</span>
+      </div>
+      <div class="bento-metric">
+        <strong>&gt; 85% TCM</strong>
+        <span>2 minipistes + ZT</span>
+      </div>
+      <div class="bento-metric">
+        <strong>Pla B Pluja</strong>
+        <span>Mans Baixes + Diana</span>
+      </div>
+    </div>
+    <div class="bento-sessions-box">
+      <span class="bento-sessions-label">⏱️ Accés directe a pista (S1–S8):</span>
+      <div class="bento-session-pills">
+        <a :href="$withBase('/colpbol/sessions/sessio-01.html')" title="S1: De la mà al peu i palmell obert">S1</a>
+        <a :href="$withBase('/colpbol/sessions/sessio-02.html')" title="S2: Ocupació d'espai Stop & Go">S2</a>
+        <a :href="$withBase('/colpbol/sessions/sessio-03.html')" title="S3: 1 Sol Toc i Partit de Poders x3">S3</a>
+        <a :href="$withBase('/colpbol/sessions/sessio-04.html')" title="S4: Porter/a i serveis explosius">S4</a>
+        <a :href="$withBase('/colpbol/sessions/sessio-05.html')" title="S5: Temps Mort, Estratègia i Pla B">S5</a>
+        <a :href="$withBase('/colpbol/sessions/sessio-06.html')" title="S6: Mà no dominant i feedback">S6</a>
+        <a :href="$withBase('/colpbol/sessions/sessio-07.html')" title="S7: Lliga Viu el Colpbol (iDoceo)">S7</a>
+        <a :href="$withBase('/colpbol/sessions/sessio-08.html')" title="S8: Gran Final, Túnel i Diana">S8</a>
+      </div>
+    </div>
+    <div class="bento-actions">
+      <a class="bento-btn bento-btn-primary" :href="$withBase('/colpbol/')">Obrir SdA Colpbol <span>→</span></a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/colpbol/materials.html')">📋 Estratègia</a>
+      <a class="bento-btn bento-btn-ghost" :href="$withBase('/colpbol/avaluacio.html')">📊 Rúbrica</a>
+    </div>
+  </article>
+
   <!-- ESTAT BUIT QUAN EL FILTRE ENCARA NO TÉ SDA PUBLICADA -->
   <div v-if="visibleSdaCount === 0" class="bento-card bento-empty-state">
     <div class="empty-state-icon">🚧</div>
     <h4>Properament noves Situacions d'Aprenentatge en aquesta categoria</h4>
-    <p>Actualment les SdA publicades corresponen a <strong>Cicle Superior (5è i 6è)</strong> en els àmbits de <strong>Coeducatius d'Equip (Korfbal)</strong> i <strong>Atlètics i Salut (Atletisme)</strong>. Noves unitats en preparació!</p>
+    <p>Actualment les 5 SdA publicades corresponen a <strong>Cicle Superior (5è i 6è)</strong> repartides entre el <strong>Bloc Biennal A</strong> (Korfbal, Atletisme, Acrosport i Salut) i el <strong>Bloc Biennal B</strong> (Colpbol).</p>
     <button type="button" class="bento-btn bento-btn-ghost" @click="resetFilters">
-      ↺ Mostrar totes les SdA disponibles (4)
+      ↺ Mostrar totes les SdA disponibles ({{ catalogSdas.length }})
     </button>
   </div>
 
-  <!-- BENTO CARD 3: SPAN 2 ARQUITECTURA CURRICULAR -->
+  <!-- BENTO WIDE: MAPA BIENNAL CICLE SUPERIOR (5È I 6È SENSE REPETICIONS) -->
+  <div class="bento-card bento-wide">
+    <div class="bento-wide-content">
+      <div class="bento-wide-info">
+        <span class="bento-kicker">📅 PLANIFICACIÓ BIENNAL DE CICLE SUPERIOR (5È I 6È) · ZERO REPETICIONS</span>
+        <h4>Estructura Mirall en 2 Blocs Alterns (Bloc A ↔ Bloc B)</h4>
+        <p>Cada bloc cobreix les 4 Competències Específiques (CE1–CE4) perquè l'alumnat de 5è no repeteixi cap Situació d'Aprenentatge en passar a 6è. Utilitza el selector superior <strong>«Marcar curs vigent»</strong> per destacar o filtrar el bloc actiu aquest curs.</p>
+      </div>
+      <div class="biennial-map-grid">
+        <div class="biennial-col col-a">
+          <div class="biennial-col-head">
+            <strong>🟦 Bloc Biennal A (Curs 1 · ~40 sessions)</strong>
+            <span v-if="isVigent('A')" class="bento-bloc-badge is-vigent">⭐ Curs vigent</span>
+          </div>
+          <ul>
+            <li><a :href="$withBase('/salut/')">❤️ SdA 4 · Salut i Energia (6 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
+            <li><a :href="$withBase('/korfbal/')">🏀 SdA 1 · Korfbal Coeducatiu (8 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
+            <li><a :href="$withBase('/acrosport/')">🤸 SdA 3 · Acrosport Cooperatiu (8 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
+            <li><span>🏸 Bàdminton Cooperatiu (8 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
+            <li><a :href="$withBase('/atletisme/')">🏃 SdA 2 · Atletisme Cooperatiu (10 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
+          </ul>
+        </div>
+        <div class="biennial-col col-b">
+          <div class="biennial-col-head">
+            <strong>🟧 Bloc Biennal B (Curs 2 · ~38 sessions)</strong>
+            <span v-if="isVigent('B')" class="bento-bloc-badge is-vigent">⭐ Curs vigent</span>
+          </div>
+          <ul>
+            <li><span>🧭 Esquema Corporal, Espai-Temps i Cohesió CS (6 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
+            <li><a :href="$withBase('/colpbol/')">🏐 SdA 5 · Colpbol Coeducatiu (8 s.)</a><span class="biennial-tag-ok">✅ Operativa</span></li>
+            <li><span>🎪 Malabars en Acció i Circ Sostenible (8 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
+            <li><span>🎭 El Cos Parla: Teatre de Gestos (8 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
+            <li><span>🤾 Mini-Handbol Inclusiu 4x4 (8 s.)</span><span class="biennial-tag-soon">🛠️ En adaptació</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BENTO WIDE: ARQUITECTURA CURRICULAR -->
   <div class="bento-card bento-wide">
     <div class="bento-wide-content">
       <div class="bento-wide-info">
@@ -332,7 +526,7 @@ const resetFilters = () => {
         <div class="ce-chip ce-1"><strong>CE1 · 25%</strong><span>Vida activa, escalfament i Escala de Borg</span></div>
         <div class="ce-chip ce-2"><strong>CE2 · 35%</strong><span>Resolució motriu, tàctica i biomecànica</span></div>
         <div class="ce-chip ce-3"><strong>CE3 · 25%</strong><span>Coeducació, joc net, arbitratge i emocions</span></div>
-        <div class="ce-chip ce-4"><strong>CE4 · 15%</strong><span>Cultura motriu, Selecció Catalana i Para-Esport</span></div>
+        <div class="ce-chip ce-4"><strong>CE4 · 15%</strong><span>Cultura motriu, esports alternatius i expressió</span></div>
       </div>
     </div>
   </div>
@@ -347,20 +541,27 @@ const resetFilters = () => {
     <span class="resource-icon">🧭</span>
     <div>
       <strong>Centre de Recursos Complet (Amb Filtres)</strong>
-      <small>Filtra tots els 27 recursos per SdA i tipus: Web Apps, làmines DIN-A4, iDoceo i Google Docs</small>
+      <small>Filtra tots els 48 recursos per SdA i tipus: Web Apps, làmines DIN-A4, iDoceo i Google Docs</small>
     </div>
   </a>
   <a class="resource-card" :href="$withBase('/recursos/#idoceo')">
     <span class="resource-icon">📊</span>
     <div>
       <strong>Paquets iDoceo (.xlsx i .csv)</strong>
-      <small>Accés directe als quaderns mestres, columnes, criteris i rúbriques de Korfbal i Atletisme</small>
+      <small>Accés directe als quaderns mestres, columnes, criteris i rúbriques de les 5 SdA</small>
+    </div>
+  </a>
+  <a class="resource-card" :href="$withBase('/recursos/colpbol/Diana_Autoavaluacio_Colpbol.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">🏐</span>
+    <div>
+      <strong>Web App: Diana Interactiva de Colpbol</strong>
+      <small>Autoavaluació amb radar SVG dinàmic en 4 radis (CE1–CE4) i exportació PDF</small>
     </div>
   </a>
   <a class="resource-card" :href="$withBase('/recursos/atletisme/Diana_Autoavaluacio_Chromebooks.html')" target="_blank" rel="noopener">
     <span class="resource-icon">💻</span>
     <div>
-      <strong>Web App: Diana Interactiva (Chromebooks)</strong>
+      <strong>Web App: Diana Interactiva (Atletisme)</strong>
       <small>Autoavaluació amb gràfic radar SVG dinàmic i exportació PDF</small>
     </div>
   </a>
@@ -371,18 +572,11 @@ const resetFilters = () => {
       <small>Làmina col·leccionable a tot color llesta per imprimir i retallar</small>
     </div>
   </a>
-  <a class="resource-card" :href="$withBase('/recursos/atletisme/Passaport_Athletic_Alumnat.html')" target="_blank" rel="noopener">
-    <span class="resource-icon">🛂</span>
+  <a class="resource-card" :href="$withBase('/recursos/colpbol/Pissarra_Estrategia_Rols_Colpbol.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">📋</span>
     <div>
-      <strong>Passaport Atlètic Cooperatiu (A4)</strong>
-      <small>Seguiment dels reptes d'equip 5è-6è durant les 10 sessions</small>
-    </div>
-  </a>
-  <a class="resource-card" :href="$withBase('/recursos/atletisme/Rubrica_Avaluacio_SdA_Atletisme.html')" target="_blank" rel="noopener">
-    <span class="resource-icon">🧮</span>
-    <div>
-      <strong>Simulador de Qualificacions (Decret 175/2022)</strong>
-      <small>Calculadora interactiva dels 7 criteris (AE, AN, AS, NA)</small>
+      <strong>Pissarra d'Estratègia i Rols de Colpbol (A4)</strong>
+      <small>Formació 1-2-1, coavaluació Anti-Eixam i 5 targetes plastificables de gestos</small>
     </div>
   </a>
 </div>

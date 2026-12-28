@@ -46,7 +46,7 @@ export default defineConfig({
         text: '📚 Situacions d\'Aprenentatge',
         items: [
           {
-            text: '🟢 Cicle Superior Primària (5è i 6è)',
+            text: '🟦 Cicle Superior · Bloc Biennal A (5è i 6è)',
             items: [
               { text: '🏀 SdA 1 · Korfbal Coeducatiu (8 Sessions)', link: '/korfbal/' },
               { text: '🏃 SdA 2 · Atletisme Cooperatiu (10 Sessions)', link: '/atletisme/' },
@@ -55,9 +55,15 @@ export default defineConfig({
             ]
           },
           {
+            text: '🟧 Cicle Superior · Bloc Biennal B (5è i 6è)',
+            items: [
+              { text: '🏐 SdA 5 · Colpbol Coeducatiu (8 Sessions)', link: '/colpbol/' }
+            ]
+          },
+          {
             text: '🗂️ Navegació Global',
             items: [
-              { text: '🔎 Explorar Catàleg amb Filtres (CI · CM · CS · ESO)', link: '/#cataleg-sda' }
+              { text: '🔎 Explorar Catàleg i Blocs Biennals', link: '/#cataleg-sda' }
             ]
           }
         ]
@@ -150,10 +156,11 @@ export default defineConfig({
           text: '📚 Anar a les Situacions d\'Aprenentatge',
           collapsed: false,
           items: [
-            { text: '🏀 SdA 1 · Korfbal Coeducatiu', link: '/korfbal/' },
-            { text: '🏃 SdA 2 · Atletisme Cooperatiu', link: '/atletisme/' },
-            { text: '🤸 SdA 3 · Acrosport Cooperatiu', link: '/acrosport/' },
-            { text: '❤️ SdA 4 · Salut i Energia Lúdica', link: '/salut/' }
+            { text: '🏀 SdA 1 · Korfbal Coeducatiu (Bloc A)', link: '/korfbal/' },
+            { text: '🏃 SdA 2 · Atletisme Cooperatiu (Bloc A)', link: '/atletisme/' },
+            { text: '🤸 SdA 3 · Acrosport Cooperatiu (Bloc A)', link: '/acrosport/' },
+            { text: '❤️ SdA 4 · Salut i Energia Lúdica (Bloc A)', link: '/salut/' },
+            { text: '🏐 SdA 5 · Colpbol Coeducatiu (Bloc B)', link: '/colpbol/' }
           ]
         }
       ],
@@ -208,6 +215,34 @@ export default defineConfig({
             { text: 'S6 (45\'): Grans figures de 5 i Forms', link: '/acrosport/sessions/sessio-06' },
             { text: 'S7 (60\'): Enllaços, música i assaig', link: '/acrosport/sessions/sessio-07' },
             { text: 'S8 (45\'): Gala Final i Diana', link: '/acrosport/sessions/sessio-08' }
+          ]
+        }
+      ],
+
+      '/colpbol/': [
+        {
+          text: '🏐 SdA 5: Colpbol Coeducatiu (Bloc B)',
+          collapsed: false,
+          items: [
+            { text: 'Visió General i Infografia', link: '/colpbol/' },
+            { text: 'Programació i Criteris (175/2022)', link: '/colpbol/programacio' },
+            { text: 'Mesures DUA i Pla B Interior', link: '/colpbol/dua-metodologia' },
+            { text: 'Regles, Rols i Estratègia', link: '/colpbol/materials' },
+            { text: 'Avaluació, Rúbrica i iDoceo', link: '/colpbol/avaluacio' }
+          ]
+        },
+        {
+          text: '⏱️ Sessions a Peu de Pista (S1–S8)',
+          collapsed: false,
+          items: [
+            { text: 'S1 (60\'): De la mà al peu i palmell obert', link: '/colpbol/sessions/sessio-01' },
+            { text: 'S2 (45\'): Ocupació d\'espai «Stop & Go»', link: '/colpbol/sessions/sessio-02' },
+            { text: 'S3 (60\'): 1 Sol Toc i Partit de Poders x3', link: '/colpbol/sessions/sessio-03' },
+            { text: 'S4 (45\'): Porter/a i serveis explosius', link: '/colpbol/sessions/sessio-04' },
+            { text: 'S5 (60\'): Temps Mort, Estratègia i Pla B', link: '/colpbol/sessions/sessio-05' },
+            { text: 'S6 (45\'): Mà no dominant i feedback', link: '/colpbol/sessions/sessio-06' },
+            { text: 'S7 (60\'): Lliga «Viu el Colpbol» (iDoceo)', link: '/colpbol/sessions/sessio-07' },
+            { text: 'S8 (45\'): Gran Final, Túnel i Diana', link: '/colpbol/sessions/sessio-08' }
           ]
         }
       ]

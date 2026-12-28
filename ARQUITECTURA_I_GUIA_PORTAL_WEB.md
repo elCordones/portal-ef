@@ -2,7 +2,7 @@
 
 <span class="pe-badge pe-badge-time">VitePress 1.6 · Mobile-First</span>
 <span class="pe-badge pe-badge-team">GitHub Pages + GitHub Actions</span>
-<span class="pe-badge pe-badge-dua">18 Sessions Desenvolupades (Korfbal + Atletisme)</span>
+<span class="pe-badge pe-badge-dua">40 Sessions Desenvolupades (5 SdA · Blocs Biennals A i B)</span>
 <span class="pe-badge pe-badge-curric">Decret 175/2022 · iDoceo Ready</span>
 
 ---

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pissarra d'Estratègia, Coavaluació Anti-Eixam i 5 Targetes de Rols — Colpbol</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32'%3E🏐%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <style>
+    :root { --primary: #c2410c; --primary-2: #ea580c; --blue: #0284c7; --border: #cbd5e1; --text: #0f172a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #e2e8f0; color: var(--text); }
+    .toolbar { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid var(--border); padding: 10px 16px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .btn { background: var(--primary); color: #fff; border: none; border-radius: 8px; padding: 8px 14px; font-weight: 700; cursor: pointer; font-size: 0.86rem; }
+    .btn-sec { background: #fff; color: var(--text); border: 1px solid var(--border); }
+    .sheet { width: 210mm; min-height: 285mm; margin: 16px auto; background: #fff; padding: 13mm 14mm; border-radius: 8px; box-shadow: 0 6px 20px rgba(15,23,42,0.1); page-break-after: always; }
+    .sheet:last-of-type { page-break-after: auto; }
+    .sheet-head { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid var(--primary-2); padding-bottom: 8px; margin-bottom: 12px; }
+    .sheet-head h1 { margin: 0; font-size: 1.25rem; color: var(--primary); }
+    .badge { background: #ffedd5; color: #9a3412; font-weight: 800; font-size: 0.72rem; padding: 3px 9px; border-radius: 999px; border: 1px solid #fdba74; }
+    .meta-row { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+    .field { border: 1px solid var(--border); border-radius: 8px; padding: 6px 9px; background: #f8fafc; font-size: 0.82rem; }
+    .field label { display: block; font-size: 0.7rem; font-weight: 700; color: #64748b; text-transform: uppercase; }
+    .field input { width: 100%; border: none; background: transparent; font-size: 0.88rem; font-weight: 700; color: var(--text); outline: none; margin-top: 2px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+    .box { border: 1.5px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+    .box h2 { margin: 0 0 8px; font-size: 0.94rem; color: var(--primary); }
+    .pitch { background: #ecfdf5; border: 2px solid #16a34a; border-radius: 10px; height: 155px; position: relative; display: flex; align-items: center; justify-content: space-between; padding: 10px; margin-bottom: 8px; }
+    .pitch::after { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 2px dashed #16a34a; }
+    .goal { width: 18px; height: 68px; border: 2px solid #0284c7; background: rgba(2,132,199,0.12); border-radius: 4px; }
+    .formation-note { font-size: 0.78rem; color: #334155; margin: 0; line-height: 1.4; }
+    .check-list { list-style: none; padding: 0; margin: 0; font-size: 0.82rem; }
+    .check-list li { margin-bottom: 6px; display: flex; gap: 7px; align-items: flex-start; }
+    .sq { display: inline-block; width: 14px; height: 14px; border: 1.5px solid var(--primary); border-radius: 3px; flex-shrink: 0; margin-top: 2px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.8rem; margin-top: 6px; }
+    th, td { border: 1px solid var(--border); padding: 6px 7px; text-align: left; }
+    th { background: #fff7ed; color: #9a3412; font-weight: 700; }
+    .roles-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .role-card { border: 2px dashed var(--primary-2); border-radius: 12px; padding: 11px 12px; background: #fff; position: relative; }
+    .role-card.span2 { grid-column: span 2; }
+    .role-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; border-bottom: 1.5px solid #ffedd5; padding-bottom: 5px; }
+    .role-head strong { font-size: 0.96rem; color: var(--primary); }
+    .role-tag { font-size: 0.7rem; font-weight: 800; background: #0284c7; color: #fff; padding: 2px 8px; border-radius: 999px; }
+    .role-card p { margin: 4px 0; font-size: 0.8rem; line-height: 1.4; }
+    .gesture { background: #fff7ed; border-left: 3px solid var(--primary-2); padding: 5px 8px; border-radius: 6px; font-size: 0.78rem; margin-top: 6px; }
+    .cut-hint { text-align: center; font-size: 0.74rem; color: #64748b; margin-top: 10px; }
+    .app-footer { text-align: center; padding: 10px; font-size: 0.78rem; color: #475569; }
+    @media print {
+      .toolbar, .app-footer { display: none !important; }
+      body { background: #fff; }
+      .sheet { margin: 0; width: 100%; min-height: auto; box-shadow: none; border-radius: 0; padding: 10mm; }
+    }
+  </style>
+</head>
+<body>
+<div class="toolbar">
+  <button type="button" class="btn" onclick="window.print()">🖨️ Imprimir DIN-A4 (2 Pàgines)</button>
+  <button type="button" class="btn btn-sec" onclick="window.scrollTo({top: document.getElementById('pag2').offsetTop - 60, behavior:'smooth'})">🏷️ Anar a les 5 Targetes de Rols</button>
+</div>
+
+<!-- PÀGINA 1: FULL D'ESTRATÈGIA I COAVALUACIÓ ANTI-EIXAM -->
+<section class="sheet" id="pag1">
+  <div class="sheet-head">
+    <div>
+      <span class="badge">🏐 SdA 5 · COLPBOL COEDUCATIU · BLOC BIENNAL B</span>
+      <h1>Full d'Estratègia d'Equip i Coavaluació Anti-Eixam (S5–S8)</h1>
+    </div>
+    <span class="badge">Pàg. 1 / 2 · DIN-A4</span>
+  </div>
+
+  <div class="meta-row">
+    <div class="field"><label>Nom de l'Equip Mixt (5è–6è)</label><input type="text" placeholder="Ex: Els Llamps de l'1 Toc"></div>
+    <div class="field"><label>Porter/a Especialista (Torn 1 / Torn 2)</label><input type="text" placeholder="Nom 1 / Nom 2"></div>
+    <div class="field"><label>Sessió / Data</label><input type="text" placeholder="S5 / S6 / S7"></div>
+  </div>
+
+  <div class="two-col">
+    <div class="box">
+      <h2>🗺️ 1. Pissarra d'Ocupació Espacial (Anti-Eixam &gt; 2 m)</h2>
+      <div class="pitch">
+        <div class="goal" title="Porteria pròpia"></div>
+        <div style="text-align:center; z-index:1; font-size:0.75rem; color:#15803d; font-weight:700; background:rgba(255,255,255,0.85); padding:4px 8px; border-radius:6px;">
+          Dibuixeu les 5 posicions:<br>1 Porter/a + 4 de camp (Rombe 1-2-1 o 2-2)
+        </div>
+        <div class="goal" title="Porteria rival"></div>
+      </div>
+      <p class="formation-note"><strong>Regla tàctica:</strong> Cap parella de companys pot quedar a menys de 2 metres entre si. Obre les bandes per rebre al primer toc!</p>
+    </div>
+
+    <div class="box">
+      <h2>⚡ 2. Pla del Temps Mort Estratègic (1 Minut)</h2>
+      <ul class="check-list">
+        <li><span class="sq"></span><span><strong>Formació triada:</strong> ☐ Rombe (1-2-1) &nbsp; ☐ Quadrat (2-2)</span></li>
+        <li><span class="sq"></span><span><strong>Jugada de servei de banda / córner:</strong><br>_______________________________________________<br>_______________________________________________</span></li>
+        <li><span class="sq"></span><span><strong>Objectiu de Gol Cooperatiu (x3 punts):</strong> Abans de tirar a porteria, passen la pilota els 4 jugadors de camp a 1 sol toc.</span></li>
+        <li><span class="sq"></span><span><strong>Repte personal de millora (S6):</strong><br>_______________________________________________</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>🔍 3. Coavaluació Tàctica des de la Zona Tècnica (Observem l'Equip: __________________)</h2>
+    <p style="margin:0 0 6px; font-size:0.8rem; color:#475569;">Mentre som a la Zona Tècnica, observem durant 5 minuts un equip que juga i marquem amb una <strong>X</strong> el nivell real:</p>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:36%;">Indicador Observable a Pista</th>
+          <th style="width:16%; text-align:center;">🔴 En procés</th>
+          <th style="width:16%; text-align:center;">🟡 Sovint</th>
+          <th style="width:16%; text-align:center;">🟢 Sempre</th>
+          <th style="width:16%;">Consell ràpid</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. Regla d'Or (1 sol toc):</strong> Colpegen amb palmell obert, sense agafar la pilota ni fer doble toc.</td>
+          <td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td><strong>2. Anti-Eixam (&gt; 2 m):</strong> Es mantenen separats ocupant bandes i espais buits (no van tots al darrere de la pilota).</td>
+          <td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td><strong>3. Tothom participa (5è–6è):</strong> La pilota passa per nois i noies de tot l'equip abans de xutar.</td>
+          <td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td><strong>4. Serveis ràpids i Porter/a:</strong> Treuen de banda ràpidament i el porter/a protegeix l'àrea amb seguretat.</td>
+          <td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td><strong>5. Joc Net i Respecte:</strong> Accepten les decisions dels àrbitres i animen quan hi ha una errada.</td>
+          <td></td><td></td><td></td><td></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin:8px 0 0; font-size:0.8rem;"><strong>⭐ 1 cosa molt bona que fa aquest equip:</strong> ___________________________________________________________________<br>
+    <strong>🎯 1 repte concret per millorar a la 2a part:</strong> _________________________________________________________________</p>
+  </div>
+</section>
+
+<!-- PÀGINA 2: 5 TARGETES PLASTIFICABLES DE ROLS I GESTOS ARBITRALS -->
+<section class="sheet" id="pag2">
+  <div class="sheet-head">
+    <div>
+      <span class="badge">✂️ RETALLAR I PLASTIFICAR · ZONA TÈCNICA ACTIVA (0% BANQUETA)</span>
+      <h1>5 Targetes de Rols Actius i Gestos Arbitrals Oficials</h1>
+    </div>
+    <span class="badge">Pàg. 2 / 2 · DIN-A4</span>
+  </div>
+
+  <div class="roles-grid">
+    <article class="role-card">
+      <div class="role-head">
+        <strong>1. 📣 Àrbitre/a de Doble Toc i Puny</strong>
+        <span class="role-tag">CAMP 1 / 2</span>
+      </div>
+      <p><strong>Missió:</strong> Vigilar que tots els colpeigs siguin d'<strong>1 sol toc amb la mà oberta o braços</strong>. Prohibit agafar la pilota o colpejar amb el puny tancat.</p>
+      <div class="gesture">
+        <strong>✋ Gest oficial:</strong><br>
+        • <em>Doble toc:</em> Alçar 2 dits (índex + cor) i assenyalar l'equip que treu.<br>
+        • <em>Retenció / Puny:</em> Mans en creu davant del pit («Falta de retenció»).
+      </div>
+    </article>
+
+    <article class="role-card">
+      <div class="role-head">
+        <strong>2. 👟 Jutge/ssa de Peus, Àrea i Bandes</strong>
+        <span class="role-tag">LÍNIES I ÀREA</span>
+      </div>
+      <p><strong>Missió:</strong> Controlar que cap jugador/a de camp toqui la pilota amb peus/cames, vigilar la línia d'àrea del porter/a i indicar serveis de banda i córner.</p>
+      <div class="gesture">
+        <strong>👇 Gest oficial:</strong><br>
+        • <em>Peu involuntari o voluntari:</em> Assenyalar el peu cap avall + direcció del servei.<br>
+        • <em>Banda / Córner:</em> Braç horitzontal cap al costat de l'equip que treu.
+      </div>
+    </article>
+
+    <article class="role-card">
+      <div class="role-head">
+        <strong>3. 🧭 Observador/a Tàctic Anti-Eixam</strong>
+        <span class="role-tag">COAVALUACIÓ</span>
+      </div>
+      <p><strong>Missió:</strong> Comprovar si l'equip observat manté <strong>&gt; 2 metres de separació</strong> (estructura en rombe o quadrat) i completar la graella de coavaluació.</p>
+      <div class="gesture">
+        <strong>🙌 Gest i consell a la pausa:</strong><br>
+        • Obrir tots dos braços en creu = «Bon espai!» (+1 Punt Tàctic a S2).<br>
+        • A la pausa d'1 minut, donar 1 consell positiu i 1 repte de millora.
+      </div>
+    </article>
+
+    <article class="role-card">
+      <div class="role-head">
+        <strong>4. ⏱️ Cronometrador/a i Serveis Ràpids</strong>
+        <span class="role-tag">TEMPS I RITME</span>
+      </div>
+      <p><strong>Missió:</strong> Controlar el temps oficial de cada torn (5–6 minuts), avisar quan falti 1 minut i comptar els <strong>5 segons màxims</strong> per fer cada servei explosiu.</p>
+      <div class="gesture">
+        <strong>🔔 Senyal acústic DUA (suau):</strong><br>
+        • Compte enrere visual amb els 5 dits als serveis de banda.<br>
+        • Avisa la rotació olímpica de manera ordenada sense crits.
+      </div>
+    </article>
+
+    <article class="role-card span2">
+      <div class="role-head">
+        <strong>5. 🌟 Anotador/a de Gols Cooperatius (x3) i Marcador de Joc Net</strong>
+        <span class="role-tag">TAULA CENTRAL</span>
+      </div>
+      <p><strong>Missió:</strong> Registrar a l'Acta del Torneig els <strong>Gols Normals (1 pt)</strong>, validar els <strong>Gols Cooperatius (3 pts quan han tocat pilota 4 companys diferents a 1 toc abans del gol)</strong> i sumar el <strong>Bonus de Joc Net (+2 pts)</strong> per ànims, mans baixes en interior, zero protestes i acceptació de l'arbitratge.</p>
+      <div class="gesture">
+        <strong>🤝 Criteri Fair Play:</strong> Al final de cada partit, tots dos equips fan el xoc de palmells oberts («Bon Colpbol!») i la Taula valida l'acta.
+      </div>
+    </article>
+  </div>
+
+  <p class="cut-hint">✂️ Retalla per les línies discontínues i plastifica les 5 targetes per utilitzar-les a la Zona Tècnica (S1–S8).</p>
+</section>
+
+<footer class="app-footer">
+  © David Cordones · 2026 · Codi: AGPL v3 · Contingut: CC BY-SA 4.0
+</footer>
+</body>
+</html>

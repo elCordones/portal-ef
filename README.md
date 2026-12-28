@@ -75,20 +75,23 @@
 
 ---
 
-## 📚 Situacions d'Aprenentatge publicades
+## 📚 Situacions d'Aprenentatge publicades (Estructura Biennal 5è–6è)
 
-| Situació d'Aprenentatge | Sessions | Accés al Portal | Recursos destacats |
-| :--- | :---: | :--- | :--- |
-| **🏀 SdA 1: Korfbal Coeducatiu — Tothom Suma!** | 8 sessions (45–60 min) | [Obrir SdA Korfbal](https://elcordones.github.io/portal-ef/korfbal/) | [Àlbum i Laboratori Tàctic](https://elcordones.github.io/portal-ef/recursos/korfbal/Album_Cartes_Tactiques_Korfbal.html) · [8 Cartes TCG A4](https://elcordones.github.io/portal-ef/recursos/korfbal/Cartes_Tactiques_Korfbal_Imprimibles.html) · [Actes del Torneig](https://elcordones.github.io/portal-ef/recursos/korfbal/Acta_Torneig_Taula_Control_Korfbal.html) · [Rúbrica](https://elcordones.github.io/portal-ef/recursos/korfbal/Rubrica_Avaluacio_SdA_Korfbal.html) |
-| **🏃 SdA 2: Míting d'Atletisme Cooperatiu** | 10 sessions (45–60 min) | [Obrir SdA Atletisme](https://elcordones.github.io/portal-ef/atletisme/) | [Web App Diana Chromebooks](https://elcordones.github.io/portal-ef/recursos/atletisme/Diana_Autoavaluacio_Chromebooks.html) · [Passaport Athletic](https://elcordones.github.io/portal-ef/recursos/atletisme/Passaport_Athletic_Alumnat.html) · [Simulador i Rúbrica](https://elcordones.github.io/portal-ef/recursos/atletisme/Rubrica_Avaluacio_SdA_Atletisme.html) |
+| Situació d'Aprenentatge | Bloc Biennal | Sessions | Accés al Portal | Recursos destacats |
+| :--- | :---: | :---: | :--- | :--- |
+| **🏀 SdA 1: Korfbal Coeducatiu — Tothom Suma!** | 🟦 Bloc A | 8 sessions (45–60 min) | [Obrir SdA Korfbal](https://elcordones.github.io/portal-ef/korfbal/) | [Àlbum i Laboratori Tàctic](https://elcordones.github.io/portal-ef/recursos/korfbal/Album_Cartes_Tactiques_Korfbal.html) · [8 Cartes TCG A4](https://elcordones.github.io/portal-ef/recursos/korfbal/Cartes_Tactiques_Korfbal_Imprimibles.html) · [Actes del Torneig](https://elcordones.github.io/portal-ef/recursos/korfbal/Acta_Torneig_Taula_Control_Korfbal.html) · [Rúbrica](https://elcordones.github.io/portal-ef/recursos/korfbal/Rubrica_Avaluacio_SdA_Korfbal.html) |
+| **🏃 SdA 2: Míting d'Atletisme Cooperatiu** | 🟦 Bloc A | 10 sessions (45–60 min) | [Obrir SdA Atletisme](https://elcordones.github.io/portal-ef/atletisme/) | [Web App Diana Chromebooks](https://elcordones.github.io/portal-ef/recursos/atletisme/Diana_Autoavaluacio_Chromebooks.html) · [Passaport Athletic](https://elcordones.github.io/portal-ef/recursos/atletisme/Passaport_Athletic_Alumnat.html) · [Simulador i Rúbrica](https://elcordones.github.io/portal-ef/recursos/atletisme/Rubrica_Avaluacio_SdA_Atletisme.html) |
+| **🤸 SdA 3: Acrosport Cooperatiu — Construïm en Equip!** | 🟦 Bloc A | 8 sessions (45–60 min) | [Obrir SdA Acrosport](https://elcordones.github.io/portal-ef/acrosport/) | [Web App Diana Chromebooks](https://elcordones.github.io/portal-ef/recursos/acrosport/Diana_Autoavaluacio_Acrosport.html) · [6 Làmines Figures A4](https://elcordones.github.io/portal-ef/recursos/acrosport/Fitxes_Figures_Acrosport_CS.html) · [Full Coreografia](https://elcordones.github.io/portal-ef/recursos/acrosport/Full_Ruta_Coreografia_Acrosport.html) |
+| **❤️ SdA 4: Reptes de Salut i Energia (QFB)** | 🟦 Bloc A | 6 sessions (45–60 min) | [Obrir SdA Salut](https://elcordones.github.io/portal-ef/salut/) | [Web App Diari Borg i Pols](https://elcordones.github.io/portal-ef/recursos/salut/Diari_Borg_Pulsacions_Salut.html) · [4 Targetes Estació A4](https://elcordones.github.io/portal-ef/recursos/salut/Targetes_Reptes_Salut_QFB.html) · [Guia Docs](https://elcordones.github.io/portal-ef/recursos/salut/Guia_Docent_SdA_Salut_CS.html) |
+| **🏐 SdA 5: Colpbol Coeducatiu — L'Esport d'1 Sol Toc!** | 🟧 Bloc B | 8 sessions (45–60 min) | [Obrir SdA Colpbol](https://elcordones.github.io/portal-ef/colpbol/) | [Web App Diana Chromebooks](https://elcordones.github.io/portal-ef/recursos/colpbol/Diana_Autoavaluacio_Colpbol.html) · [Pissarra Estratègia i 5 Rols A4](https://elcordones.github.io/portal-ef/recursos/colpbol/Pissarra_Estrategia_Rols_Colpbol.html) · [Acta Lliga A4](https://elcordones.github.io/portal-ef/recursos/colpbol/Acta_Torneig_Colpbol.html) |
 
 ---
 
 ## ✨ Funcionalitats principals
 
-* **Catàleg filtrable amb graella Bento:** Doble filtre combinable en viu per **Etapa / Cicle** i **Família Motriu** directament a la portada.
+* **Catàleg filtrable amb graella Bento i Planificació Biennal:** Triple filtre combinable en viu per **Etapa / Cicle**, **Família Motriu** i **Bloc Biennal (Bloc A / Bloc B)**, amb selector persistent de **«Curs vigent»** per alternar entre 5è i 6è sense repeticions.
 * **Disseny *Mobile-First* a peu de pista:** Barra ràpida de navegació entre sessions (`.sda-quickbar`), cronogrames minut a minut, consignes literals docents i pissarres tàctiques de pista (`.court-grid`).
-* **Centre de Recursos (`/recursos/`):** 27 materials catalogats i filtrables en temps real en 4 categories (*Web Apps interactives*, *Imprimibles DIN-A4*, *Paquets iDoceo* i *Guies Google Docs / Apps Script*).
+* **Centre de Recursos (`/recursos/`):** 48 materials catalogats i filtrables en temps real en 4 categories (*Web Apps interactives*, *Imprimibles DIN-A4*, *Paquets iDoceo* i *Guies Google Docs / Apps Script*).
 * **Avaluació formativa i inclusió DUA:** Mesures DUA integrades a cada sessió, escales d'esforç (Borg), dianes d'autoavaluació per a Chromebooks i quaderns llestos per importar a **iDoceo** (`.xlsx` / `.csv`).
 * **Mode Clar / Fosc automàtic 🌓** i suport d'instal·lació a la pantalla d'inici d'iOS / Android (`manifest.webmanifest` i icones PWA).
 
@@ -127,10 +130,13 @@ portal-ef/
 ├── .vitepress/
 │   ├── config.mjs              # Menús, sidebars per SdA, cercador local i Open Graph
 │   └── theme/                  # Tematització per esport, barra de sessions i pissarres
-├── index.md                    # Portada amb graella Bento i doble filtre interactiu
-├── recursos/index.md           # Hub /recursos/ filtrable (27 recursos en 4 seccions)
-├── korfbal/                    # SdA 1: 5 pàgines troncals + sessions S1–S8
-├── atletisme/                  # SdA 2: 5 pàgines troncals + sessions S1–S10
+├── index.md                    # Portada amb graella Bento, triple filtre i blocs biennals
+├── recursos/index.md           # Hub /recursos/ filtrable (48 recursos en 4 seccions)
+├── korfbal/                    # SdA 1 (Bloc A): 5 pàgines troncals + sessions S1–S8
+├── atletisme/                  # SdA 2 (Bloc A): 5 pàgines troncals + sessions S1–S10
+├── acrosport/                  # SdA 3 (Bloc A): 5 pàgines troncals + sessions S1–S8
+├── salut/                      # SdA 4 (Bloc A): 5 pàgines troncals + sessions S1–S6
+├── colpbol/                    # SdA 5 (Bloc B): 5 pàgines troncals + sessions S1–S8
 ├── public/
 │   ├── icon-192.png            # Icones PWA/iOS i manifest.webmanifest
 │   └── recursos/               # Web Apps HTML, imprimibles DIN-A4 i paquets iDoceo

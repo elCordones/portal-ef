@@ -8,10 +8,11 @@ const activeType = ref('all');
 
 const sdaFilters = [
   { id: 'all', label: 'Totes les SdA' },
-  { id: 'korfbal', label: '🏀 Korfbal Coeducatiu' },
-  { id: 'atletisme', label: '🏃 Atletisme Cooperatiu' },
-  { id: 'acrosport', label: '🤸 Acrosport Cooperatiu' },
-  { id: 'salut', label: '❤️ Salut i Energia (QFB)' }
+  { id: 'korfbal', label: '🏀 Korfbal (Bloc A)' },
+  { id: 'atletisme', label: '🏃 Atletisme (Bloc A)' },
+  { id: 'acrosport', label: '🤸 Acrosport (Bloc A)' },
+  { id: 'salut', label: '❤️ Salut i QFB (Bloc A)' },
+  { id: 'colpbol', label: '🏐 Colpbol (Bloc B)' }
 ];
 
 const typeFilters = [
@@ -70,7 +71,16 @@ const items = [
   { sda: 'salut', type: 'idoceo' },
   { sda: 'salut', type: 'idoceo' },
   { sda: 'salut', type: 'idoceo' },
-  { sda: 'salut', type: 'guia' }
+  { sda: 'salut', type: 'guia' },
+  // Colpbol Coeducatiu (8)
+  { sda: 'colpbol', type: 'webapp' },
+  { sda: 'colpbol', type: 'imprimible' },
+  { sda: 'colpbol', type: 'imprimible' },
+  { sda: 'colpbol', type: 'idoceo' },
+  { sda: 'colpbol', type: 'idoceo' },
+  { sda: 'colpbol', type: 'idoceo' },
+  { sda: 'colpbol', type: 'idoceo' },
+  { sda: 'colpbol', type: 'guia' }
 ];
 
 const matches = (sda, types) => {
@@ -83,28 +93,32 @@ const showWebApps = computed(() =>
   matches('atletisme', ['webapp']) ||
   matches('korfbal', ['webapp']) ||
   matches('acrosport', ['webapp']) ||
-  matches('salut', ['webapp'])
+  matches('salut', ['webapp']) ||
+  matches('colpbol', ['webapp'])
 );
 
 const showImprimibles = computed(() =>
   matches('korfbal', ['imprimible']) ||
   matches('atletisme', ['imprimible']) ||
   matches('acrosport', ['imprimible']) ||
-  matches('salut', ['imprimible'])
+  matches('salut', ['imprimible']) ||
+  matches('colpbol', ['imprimible'])
 );
 
 const showIdoceo = computed(() =>
   matches('korfbal', ['idoceo']) ||
   matches('atletisme', ['idoceo']) ||
   matches('acrosport', ['idoceo']) ||
-  matches('salut', ['idoceo'])
+  matches('salut', ['idoceo']) ||
+  matches('colpbol', ['idoceo'])
 );
 
 const showGuies = computed(() =>
   matches('korfbal', ['guia']) ||
   matches('atletisme', ['guia', 'script']) ||
   matches('acrosport', ['guia']) ||
-  matches('salut', ['guia'])
+  matches('salut', ['guia']) ||
+  matches('colpbol', ['guia'])
 );
 
 const visibleCount = computed(() =>
@@ -167,7 +181,7 @@ Espai unificat amb totes les **aplicacions web interactives per a Chromebooks i 
   <h4>No hi ha recursos per a aquesta combinació de filtres</h4>
   <p>Pots restablir els filtres per veure totes les Web Apps, làmines DIN-A4, paquets iDoceo, guies per a Google Docs i scripts disponibles.</p>
   <button type="button" class="bento-btn bento-btn-ghost" @click="resetFilters">
-    ↺ Mostrar tots els recursos (27)
+    ↺ Mostrar tots els recursos ({{ items.length }})
   </button>
 </div>
 
@@ -216,6 +230,13 @@ Espai unificat amb totes les **aplicacions web interactives per a Chromebooks i 
     <div>
       <strong>Web App: Diari de Borg i Pulsacions · Salut (Chromebooks)</strong>
       <small>Calculadora automàtica de ppm (15" × 4), Escala de Borg 1–10 i Diana Final</small>
+    </div>
+  </a>
+  <a v-show="matches('colpbol', ['webapp'])" class="resource-card" :href="$withBase('/recursos/colpbol/Diana_Autoavaluacio_Colpbol.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">🏐</span>
+    <div>
+      <strong>Web App: Diana d'Autoavaluació · Colpbol (Chromebooks)</strong>
+      <small>Gràfic radar SVG dinàmic en 4 radis (CE1–CE4), mitjana AE/AN/AS/NA i PDF (S8)</small>
     </div>
   </a>
 </div>
@@ -309,6 +330,20 @@ Espai unificat amb totes les **aplicacions web interactives per a Chromebooks i 
     <div>
       <strong>Targetes d'Estació: 4 Reptes QFB+Salut (4 DIN-A4)</strong>
       <small>Resistència, Velocitat, Força Segura i Mobilitat sense eliminacions</small>
+    </div>
+  </a>
+  <a v-show="matches('colpbol', ['imprimible'])" class="resource-card" :href="$withBase('/recursos/colpbol/Pissarra_Estrategia_Rols_Colpbol.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">📋</span>
+    <div>
+      <strong>Full d'Estratègia, Coavaluació i 5 Targetes de Rols · Colpbol (2 DIN-A4)</strong>
+      <small>Pissarra 1-2-1, graella Anti-Eixam i targetes plastificables de gestos arbitrals</small>
+    </div>
+  </a>
+  <a v-show="matches('colpbol', ['imprimible'])" class="resource-card" :href="$withBase('/recursos/colpbol/Acta_Torneig_Colpbol.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">🏆</span>
+    <div>
+      <strong>Acta Oficial de la Lliga «Viu el Colpbol» (DIN-A4 · S7–S8)</strong>
+      <small>Matriu de 5 rondes olímpiques, Gols Cooperatius (x3) i Marcador Ètic</small>
     </div>
   </a>
 </div>
@@ -462,6 +497,44 @@ Cada Situació d'Aprenentatge inclou el seu paquet complet d'avaluació preparat
       </a>
     </div>
   </div>
+
+  <!-- BLOC COLPBOL -->
+  <div v-show="matches('colpbol', ['idoceo'])" class="idoceo-hub-card">
+    <div class="idoceo-hub-card-head">
+      <h3>🏐 SdA 5 · Colpbol Coeducatiu (Bloc B)</h3>
+      <a class="idoceo-hub-link" :href="$withBase('/colpbol/avaluacio.html')">Obrir guia d'avaluació i rúbrica →</a>
+    </div>
+    <div class="resource-grid">
+      <a class="resource-card" :href="$withBase('/recursos/colpbol/iDoceo/Avaluacio_iDoceo_SdA_Colpbol.xlsx')" download>
+        <span class="resource-icon">📊</span>
+        <div>
+          <strong>Excel Mestre Unificat · Colpbol (.xlsx)</strong>
+          <small>4 pestanyes, 25 alumnes, 7 criteris ponderats i conversió AE/AN/AS/NA</small>
+        </div>
+      </a>
+      <a class="resource-card" :href="$withBase('/recursos/colpbol/iDoceo/Rubrica_Global_iDoceo.csv')" download>
+        <span class="resource-icon">📑</span>
+        <div>
+          <strong>Rúbrica Global iDoceo · Colpbol (.csv)</strong>
+          <small>Delimitada per punt i coma (;) per importar a Tipus de Nota i Rúbriques</small>
+        </div>
+      </a>
+      <a class="resource-card" :href="$withBase('/recursos/colpbol/iDoceo/Columnes_Criteris_iDoceo.csv')" download>
+        <span class="resource-icon">📋</span>
+        <div>
+          <strong>Estructura de Columnes iDoceo · Colpbol (.csv)</strong>
+          <small>Crea les 7 columnes ponderades (10%–20%) i blocs de triangulació</small>
+        </div>
+      </a>
+      <a class="resource-card" :href="$withBase('/recursos/colpbol/iDoceo/Criteris_Curriculars_iDoceo.csv')" download>
+        <span class="resource-icon">🧭</span>
+        <div>
+          <strong>Criteris Curriculars Decret 175/2022 · Colpbol (.csv)</strong>
+          <small>Codis EF.CS.1.1–4.1 vinculats a les 4 Competències Específiques</small>
+        </div>
+      </a>
+    </div>
+  </div>
 </div>
 
 </section>
@@ -525,6 +598,13 @@ Cada Situació d'Aprenentatge inclou el seu paquet complet d'avaluació preparat
     <div>
       <strong>Guia Docent Mestra · Salut i Energia (Google Docs)</strong>
       <small>Concreció curricular, mapa de les 6 sessions sense eliminació i còpia a Docs</small>
+    </div>
+  </a>
+  <a v-show="matches('colpbol', ['guia'])" class="resource-card" :href="$withBase('/recursos/colpbol/Guia_Docent_SdA_Colpbol_CS.html')" target="_blank" rel="noopener">
+    <span class="resource-icon">📖</span>
+    <div>
+      <strong>Guia Docent Mestra · Colpbol Coeducatiu (Google Docs)</strong>
+      <small>Concreció curricular, regles d'or, 8 sessions i Pla B interior amb còpia nativa</small>
     </div>
   </a>
 </div>
