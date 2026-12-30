@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 2 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Cistella Adaptable · 4 Angles Visuals</span>
-<span class="pe-badge pe-badge-curric">CE2: Crit. 2.2 (15%) · CE3: Crit. 3.1 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE1: Crit. 1.2 (15%) · CE5: Crit. 5.1 (15%)</span>
 
 ---
 
@@ -112,7 +112,7 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Mirada focalitzada:** El docent avalua exclusivament l'**Equip 5** i l'**Equip 1** (10 alumnes) durant el circuit i el Ringo-Korfbal.
-* **Criteri 2.2 (CE2 · Pes 15%):** Mecànica del tir a dues mans amb triple extensió, paràbola alta i ús dels 4 quadrants (360°).
-* **Criteri 3.1 (CE3 · Pes 15%):** Repartiment equitatiu dels llançaments a cistella entre nois i noies de l'equip.
+* **Criteri 2.2 (CE1 · Pes 15%):** Mecànica del tir a dues mans amb triple extensió, paràbola alta i ús dels 4 quadrants (360°).
+* **Criteri 3.1 (CE5 · Pes 15%):** Repartiment equitatiu dels llançaments a cistella entre nois i noies de l'equip.
 * **Consigna docent de reforç:** *"Quina paràbola més neta! Has impulsat amb les cames i la pilota ha caigut com un paracaigudes dins el cistell!"*
 :::

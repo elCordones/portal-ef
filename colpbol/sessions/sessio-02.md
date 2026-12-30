@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 1 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Referències Visuals de 2 m · Borg 5–7</span>
-<span class="pe-badge pe-badge-curric">CE1 · CE2 (Crit. 1.2, 2.2)</span>
+<span class="pe-badge pe-badge-curric">CE2 · CE1 (Crit. 2.2, 1.2)</span>
 
 ---
 
@@ -86,5 +86,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Equip 3 i Equip 4** (10 alumnes).
-* **Criteris observats:** **Crit. 1.2** (autoregulació a la zona Borg 5–7) i **Crit. 2.2** (ocupació racional de l'espai &gt; 2 m i oferta de línies de passada).
+* **Criteris observats:** **Crit. 2.2** (autoregulació a la zona Borg 5–7) i **Crit. 1.2** (ocupació racional de l'espai &gt; 2 m i oferta de línies de passada).
 :::

@@ -17,7 +17,7 @@ Al llarg de **8 sessions progressives**, els equips exploren lliurement un reper
 1. **Seguretat Postural Innegociable:** Distinció clara entre *zones verdes de suport* (espatlles, malucs, cuixes en bloc) i *zones vermelles prohibides* (zona lumbar, cervical i centre de l'esquena). Preses de mà segures (simple, pinça, doble) i protocol verbal de muntatge/desmuntatge (*"1-2-3 amunt · 3 segons · 1-2-3 avall"*).
 2. **Progressió Ascendent i Autonomia (DUA):** Cada equip prova totes les figures de la fitxa de dificultat creixent i **tria 1 o 2 figures de cada agrupació** (parelles, trios, 4/5) segons les seves possibilitats reals, eliminant la pressió competitiva i el risc de lesió.
 3. **Compromís Motor > 85% sense Temps Morts:** Treballem en **5 zones de màrfegues simultànies**. Quan es practiquen parelles (2 parelles + 1 ajuda rotatiu) o trios (1 trio + 2 ajudes/càmera), tothom té rol motriu o de seguretat actiu cada 90 segons.
-4. **Evidència Digital (Chromebook + Google Forms) i Expressivitat (CE4):** La fotografia de la figura estabilitzada (amb el Chromebook situat en zona segura fora de la màrfega) permet revisar l'alineació corporal abans de la Gala Final.
+4. **Evidència Digital (Chromebook + Google Forms) i Expressivitat (CE3):** La fotografia de la figura estabilitzada (amb el Chromebook situat en zona segura fora de la màrfega) permet revisar l'alineació corporal abans de la Gala Final.
 
 ---
 

@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 2 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Fitxa Català/Francès · 4 Rols de Jutge</span>
-<span class="pe-badge pe-badge-curric">CE2: Crit. 2.1 (20%) · CE3: Crit. 3.1 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE1: Crit. 1.3 (20%) · CE5: Crit. 5.1 (15%)</span>
 
 ---
 
@@ -107,7 +107,7 @@
 * **Higiene i recollida (2'):** Recollida de testimonis i cons i rentat de mans i cara amb aigua i sabó.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo + Coavaluació 10%)
-* **Evidència de Coavaluació (10% de la qualificació final):** El docent recull les fitxes bilingües completades i registra a iDoceo els criteris **Crit. 2.1 (20%)** (lliurament en moviment dins la zona) i **Crit. 3.1 (15%)** (rigor, empatia i integració dels alumnes francòfons durant la coavaluació).
+* **Evidència de Coavaluació (10% de la qualificació final):** El docent recull les fitxes bilingües completades i registra a iDoceo els criteris **Crit. 1.3 (20%)** (lliurament en moviment dins la zona) i **Crit. 5.1 (15%)** (rigor, empatia i integració dels alumnes francòfons durant la coavaluació).
 * **Consigna docent de reforç:** *"Quin canvi de testimoni més elèctric! Tots dos corríeu al màxim quan la mà en V ha atrapat el testimoni!"*
 :::
 

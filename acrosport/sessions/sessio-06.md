@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 3 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Ajuda Creuada · Temporitzador 5"</span>
-<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE4 (Crit. 1.2, 2.1, 4.1)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE3 (Crit. 1.3, 2.2, 3.3)</span>
 
 ---
 
@@ -63,5 +63,5 @@
 * **Higiene (4'):** Desament de Chromebooks i rentat de mans i cara.
 
 ::: warning 📋 Focus d'Avaluació Docent (Google Forms — Tots 5 Equips)
-* **Revisió digital de S6:** El docent revisa les fotografies completes dels 5 equips (**Crit. 1.2** seguretat postural i **Crit. 4.1** qualitat del dossier fotogràfic) per validar que totes les figures triades són segures abans de l'assaig de la Sessió 7.
+* **Revisió digital de S6:** El docent revisa les fotografies completes dels 5 equips (**Crit. 2.2** seguretat postural i **Crit. 3.3** qualitat del dossier fotogràfic) per validar que totes les figures triades són segures abans de l'assaig de la Sessió 7.
 :::

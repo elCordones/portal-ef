@@ -20,7 +20,7 @@ Lluny del model tradicional adultocèntric basat en la mesura excloent en centí
    * Ús exclusiu de **gomes elàstiques toves i inclinades (50 a 80 cm)** en lloc de tanques o llistons rígids, erradicant la por al dolor o a l'ensopegada.
    * **Matalàs llevapors d'alta densitat** per al salt d'alçada en tisora.
    * Puntuació cooperativa per **zones amples de color** en els llançaments i materials bilingües **Català / Francès** amb pictogrames.
-4. **Vivència del Para-Atletisme i Cultura Inclusiva (CE4):** Tot l'alumnat experimenta el llançament adaptat en cadira (anul·lant l'impuls del tren inferior) per comprendre la biomecànica i el valor de l'esport paralímpic.
+4. **Vivència del Para-Atletisme i Cultura Inclusiva (CE5):** Tot l'alumnat experimenta el llançament adaptat en cadira (anul·lant l'impuls del tren inferior) per comprendre la biomecànica i el valor de l'esport paralímpic.
 
 ---
 

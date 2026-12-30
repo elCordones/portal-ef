@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 3 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Petjades de Goma 1-2 · Pictogrames</span>
-<span class="pe-badge pe-badge-curric">CE2: Crit. 2.1 (20%) / 2.2 (15%) · CE3: Crit. 3.1 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE1: Crit. 1.3 (20%) / 2.2 (15%) · CE5: Crit. 5.1 (15%)</span>
 
 ---
 
@@ -107,7 +107,7 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo + Coavaluació 20%)
 * **Evidència de Coavaluació (20% de la nota final):** El docent recull les fitxes d'observació completades per les parelles i revisa el rigor i l'empatia del feedback.
-* **Criteris vinculats:** **Crit. 2.1 (20%)** (tall i recepció en moviment sense passes), **Crit. 2.2 (15%)** (finalització *doorloopbal* a 2 mans) i **Crit. 3.1 (15%)** (generositat en el rol de Poste i respecte en la coavaluació).
+* **Criteris vinculats:** **Crit. 1.3 (20%)** (tall i recepció en moviment sense passes), **Crit. 1.2 (15%)** (finalització *doorloopbal* a 2 mans) i **Crit. 5.1 (15%)** (generositat en el rol de Poste i respecte en la coavaluació).
 * **Consigna docent de reforç:** *"Quina connexió més neta! El Poste ha ofert la pilota al pit i has fet els dos passos sense cap bot!"*
 :::
 

@@ -24,7 +24,7 @@
 | **00' – 04' (4')** | **Act. 1.1: Respiració Conscient d'Obertura**<br>Connexió emocional amb el camí recorregut | Rotllana gran asseguts sobre estores | Gimnàs / aula, música ambiental suau |
 | **04' – 10' (6')** | **Act. 1.2: Fotoreportatge del Gran Míting**<br>Visualització de 15 imatges d'acció i cooperació | Grup classe davant la pantalla digital | Pantalla interactiva / projector |
 | **10' – 20' (10')** | **Act. 2.1: Tancament Interedats del Passaport**<br>Les 4 preguntes de síntesi 5è-6è i signatures | **5 illes cooperatives d'equip** (5 membres) | <a :href="$withBase('/recursos/atletisme/Tancament_Passaport_Sessio_10.html')" target="_blank" rel="noopener">Tancament Passaport A4</a>, bolígrafs |
-| **20' – 35' (15')** | **Act. 2.2: Diana d'Autoavaluació (Chromebooks)**<br>Avaluació individual dels 4 radis (CE1 a CE4) | Individual als **Chromebooks** (o Diana en Paper A4) | <a :href="$withBase('/recursos/atletisme/Diana_Autoavaluacio_Chromebooks.html')" target="_blank" rel="noopener">Web App Diana SVG</a>, Google Classroom |
+| **20' – 35' (15')** | **Act. 2.2: Diana d'Autoavaluació (Chromebooks)**<br>Avaluació individual dels 4 radis (CE2 a CE5) | Individual als **Chromebooks** (o Diana en Paper A4) | <a :href="$withBase('/recursos/atletisme/Diana_Autoavaluacio_Chromebooks.html')" target="_blank" rel="noopener">Web App Diana SVG</a>, Google Classroom |
 | **35' – 45' (10')** | **Part Final: Cerimònia de Diplomes i Cloenda**<br>Segell docent del Passaport i aplaudiment final | Crida solemne dels 5 equips al podi cooperatiu | Passaports complets, Diplomes oficials |
 
 ---
@@ -82,10 +82,10 @@
 
 | Radi Competencial | Nivell 1: Inicial | Nivell 2: Bàsic | Nivell 3: Avançat | Nivell 4: Excel·lent |
 | :--- | :--- | :--- | :--- | :--- |
-| **🟢 Eix 1: CE1 Salut i Borg** | Em canso de seguida i m'aturo; em costa fer l'escalfament sense distreure'm. | Reconec quan estic molt cansat però em costa mantenir un ritme constant sense córrer a estrebades. | Regulo el meu ritme a la zona Borg 4-6 ("Test de la conversa"), em prenc el pols i escalfo bé. | Domino el meu ritme aeròbic en qualsevol cursa, guio l'escalfament i ajudo la meva parella a regular-se. |
-| **🔵 Eix 2: CE2 Tècnica Atlètica** | Em giro per agafar el testimoni, salto verticalment les gomes o llenco sense posar-me de costat. | Aplico algunes tècniques però dubto en el canvi de relleus o en la batuda a 1 peu. | Crido *"HOP!"*, poso la mà en "V", passo gomes a 3 passes, salto en tisora i faig xiular el vòrtex a 45°. | Executo amb gran fluïdesa i seguretat totes les disciplines (cursa, relleus, salts i llançaments). |
-| **🟡 Eix 3: CE3 Equip 5è-6è i Por** | Em frustro si m'equivoco o em bloquejo sense intentar el salt d'alçada. | Col·laboro amb els meus amics però em costa fer de jutge o provar nous reptes. | Treballo molt bé amb companys de 5è i 6è, faig de jutge just i he superat els nervis al llevapors. | Animo tothom, ajudo els qui tenen por o dificultats i transformo cada repte en superació d'equip. |
-| **🟣 Eix 4: CE4 Inclusió i Para-Atletisme** | M'ho prenc només com un joc sense pensar en les persones amb diversitat funcional. | Participo en el llançament en cadira però em costa reflexionar sobre l'accessibilitat. | Valoro l'esforç del para-atletisme en cadira i respecto tots els ritmes i adaptacions de la classe. | Defenso activament que l'esport sigui 100% inclusiu i proposo idees perquè tothom pugui participar. |
+| **🟢 Eix 1: CE2 Salut i Borg** | Em canso de seguida i m'aturo; em costa fer l'escalfament sense distreure'm. | Reconec quan estic molt cansat però em costa mantenir un ritme constant sense córrer a estrebades. | Regulo el meu ritme a la zona Borg 4-6 ("Test de la conversa"), em prenc el pols i escalfo bé. | Domino el meu ritme aeròbic en qualsevol cursa, guio l'escalfament i ajudo la meva parella a regular-se. |
+| **🔵 Eix 2: CE1 Tècnica Atlètica** | Em giro per agafar el testimoni, salto verticalment les gomes o llenco sense posar-me de costat. | Aplico algunes tècniques però dubto en el canvi de relleus o en la batuda a 1 peu. | Crido *"HOP!"*, poso la mà en "V", passo gomes a 3 passes, salto en tisora i faig xiular el vòrtex a 45°. | Executo amb gran fluïdesa i seguretat totes les disciplines (cursa, relleus, salts i llançaments). |
+| **🟡 Eix 3: CE5 Equip 5è-6è i Por** | Em frustro si m'equivoco o em bloquejo sense intentar el salt d'alçada. | Col·laboro amb els meus amics però em costa fer de jutge o provar nous reptes. | Treballo molt bé amb companys de 5è i 6è, faig de jutge just i he superat els nervis al llevapors. | Animo tothom, ajudo els qui tenen por o dificultats i transformo cada repte en superació d'equip. |
+| **🟣 Eix 4: CE5 Inclusió i Para-Atletisme** | M'ho prenc només com un joc sense pensar en les persones amb diversitat funcional. | Participo en el llançament en cadira però em costa reflexionar sobre l'accessibilitat. | Valoro l'esforç del para-atletisme en cadira i respecto tots els ritmes i adaptacions de la classe. | Defenso activament que l'esport sigui 100% inclusiu i proposo idees perquè tothom pugui participar. |
 
 ---
 
@@ -106,7 +106,7 @@
 
 ::: warning 📋 Focus d'Avaluació Docent i Triangulació Final (100% Expedient Decret 175/2022)
 * **Ponderació Final de l'Expedient:**
-  * **60% Heteroavaluació Docent (iDoceo):** Mitjana ponderada dels 7 criteris (`1.1: 10%`, `1.2: 15%`, `2.1: 20%`, `2.2: 15%`, `3.1: 15%`, `3.2: 10%`, `4.1: 15%`).
+  * **60% Heteroavaluació Docent (iDoceo):** Mitjana ponderada dels 7 criteris (`2.1: 10%`, `2.2: 15%`, `1.3: 20%`, `1.2: 15%`, `5.1: 15%`, `5.2: 10%`, `5.3: 15%`).
   * **20% Evidències Cooperatives d'Equip:** Passaport Atlètic completat i full de síntesi interedats 5è-6è.
   * **10% Coavaluació entre Iguals:** Fitxa bilingüe de la Sessió 3 (Relleus).
   * **10% Autoavaluació Metacognitiva:** Diana d'Autoavaluació de la Sessió 10.

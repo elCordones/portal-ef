@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 2 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Gol Cooperatiu x3 · 5 Minigrups</span>
-<span class="pe-badge pe-badge-curric">CE2 · CE3 (Crit. 2.1, 3.1)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE5 (Crit. 1.3, 5.1)</span>
 
 ---
 
@@ -71,5 +71,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Equip 5 i Equip 1** (10 alumnes).
-* **Criteris observats:** **Crit. 2.1** (execució fluida a 1 sol toc de ras i volea sense dobles) i **Crit. 3.1** (recerca activa de tots els companys de 5è i 6è per sumar gols cooperatius).
+* **Criteris observats:** **Crit. 1.3** (execució fluida a 1 sol toc de ras i volea sense dobles) i **Crit. 5.1** (recerca activa de tots els companys de 5è i 6è per sumar gols cooperatius).
 :::

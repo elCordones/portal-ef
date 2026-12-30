@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 4 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Banc d'Enllaços Visuals · Coavaluació</span>
-<span class="pe-badge pe-badge-curric">CE2 · CE3 · CE4 (Crit. 2.2, 3.2, 4.1)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE3 · CE5 (Crit. 1.1, 3.3, 5.1)</span>
 
 ---
 
@@ -68,5 +68,5 @@
 * **Higiene (4'):** Recollida i rentat de mans i cara.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
-* **Observació global (Equips 1 a 5):** **Crit. 2.2** (fluïdesa dels enllaços gimnàstics al ritme musical) i **Crit. 3.2** (qualitat i respecte en la coavaluació creuada).
+* **Observació global (Equips 1 a 5):** **Crit. 1.1** (fluïdesa dels enllaços gimnàstics al ritme musical) i **Crit. 5.1** (qualitat i respecte en la coavaluació creuada).
 :::

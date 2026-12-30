@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 3 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Targetes d'Arbitratge · Cultura Catalana</span>
-<span class="pe-badge pe-badge-curric">CE3: Crit. 3.2 (10%) · CE4: Crit. 4.1 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE5: Crit. 5.2 (10%) · CE4: Crit. 4.1 (15%)</span>
 
 ---
 
@@ -109,7 +109,7 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Mirada focalitzada:** El docent avalua exclusivament l'**Equip 4** i l'**Equip 5** (10 alumnes) en el seu rol de jugadors i d'àrbitres.
-* **Criteri 3.2 (CE3 · Pes 10%):** Exercici rigorós i serè de l'arbitratge compartit i acceptació sense protestes de les decisions dels companys.
+* **Criteri 3.2 (CE5 · Pes 10%):** Exercici rigorós i serè de l'arbitratge compartit i acceptació sense protestes de les decisions dels companys.
 * **Criteri 4.1 (CE4 · Pes 15%):** Valoració de l'estructura coeducativa del Korfbal i del paper internacional de la Selecció Catalana.
 * **Consigna docent de reforç:** *"Excel·lent arbitratge! Has cantat el canvi de zona amb veu clara i els dos equips t'han felicitat!"*
 :::

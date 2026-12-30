@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 1 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Gomes Elàstiques · 3 Distàncies a Triar</span>
-<span class="pe-badge pe-badge-curric">CE2: Crit. 2.1 (20%)</span>
+<span class="pe-badge pe-badge-curric">CE1: Crit. 1.3 (20%)</span>
 
 ---
 
@@ -109,7 +109,7 @@
 * **Higiene i recollida (2'):** Recollida de gomes i cons i rentat de mans i cara amb aigua i sabó.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
-* **Tipus d'avaluació:** Formativa i Reguladora en directe (**CE2 · Crit. 2.1 · Pes 20%**).
+* **Tipus d'avaluació:** Formativa i Reguladora en directe (**CE1 · Crit. 1.3 · Pes 20%**).
 * **Indicadors observables:** Atac horitzontal amb elevació del genoll davanter (sense salt a peus junts), continuïtat de la cursa després d'aterrar i elecció responsable del carril DUA per mantenir les 3 passes.
 * **Consigna docent de reforç:** *"Excel·lent ritme de 3 passes! Has passat per sobre les tres gomes com una fletxa sense perdre velocitat!"*
 :::

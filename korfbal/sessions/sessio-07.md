@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 4 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Escalfament Autònom · Rols Rotatius</span>
-<span class="pe-badge pe-badge-curric">CE1: Crit. 1.1 (10%) · CE2: Crit. 2.1/2.2 (35%) · CE3: Crit. 3.1/3.2 (25%)</span>
+<span class="pe-badge pe-badge-curric">CE2: Crit. 2.1 (10%) · CE1: Crit. 1.3/2.2 (35%) · CE5: Crit. 5.1/3.2 (25%)</span>
 
 ---
 
@@ -12,7 +12,7 @@
 * **Espai físic:** 2 camps complets de Korfbal escolar (14 x 15 m cadascun, dividits en Zona Nord i Zona Sud) + Taula Tècnica Central.
 * **Inventari de material:** 2 pals oficials de Korfbal + 2 cèrcols alts (4 cistelles en total per habilitar les 2 zones a cada camp), 5 pilotes de Korfbal, 25 petos de 5 colors, tauleta docent amb **iDoceo**, cronòmetres, 5 Àlbums de Cartes i l'<a :href="$withBase('/recursos/korfbal/Acta_Torneig_Taula_Control_Korfbal.html')" target="_blank" rel="noopener">Acta de Lliga i Taula de Control (DIN-A4)</a>.
 * **Mesures DUA de la sessió:**
-  * **Autonomia i Mentoria (5è i 6è):** Els capitans de 6è condueixen l'escalfament autònom del seu equip en cotutoria amb l'alumnat de 5è (Crit. 1.1).
+  * **Autonomia i Mentoria (5è i 6è):** Els capitans de 6è condueixen l'escalfament autònom del seu equip en cotutoria amb l'alumnat de 5è (Crit. 2.1).
   * **TEA i TDAH:** Seqüència d'enfrontaments publicada a la pissarra des del minut 0 i rols estructurats a la Taula Tècnica Central.
 
 ---
@@ -22,7 +22,7 @@
 | ⏱️ Temps | Fase i Activitat | Distribució de l'Alumnat (5 Equips Estables) | Espai i Material Clau |
 | :---: | :--- | :--- | :--- |
 | **00' – 05' (5')** | **Act. 1.1: Assemblea Tàctica de Lliga**<br>Recordatori de les 6 regles d'or i quadre de partits | Rotllana d'equips davant la pissarra mòbil | Pissarra amb matriu de 5 rondes |
-| **05' – 15' (10')** | **Act. 1.2: Escalfament Autònom d'Equip**<br>Mobilitat articular, talls i roda de tirs 360° | Cada equip al seu sector assignat gestiona la seva activació (Crit. 1.1) | 5 pilotes, sectors delimitats |
+| **05' – 15' (10')** | **Act. 1.2: Escalfament Autònom d'Equip**<br>Mobilitat articular, talls i roda de tirs 360° | Cada equip al seu sector assignat gestiona la seva activació (Crit. 2.1) | 5 pilotes, sectors delimitats |
 | **15' – 50' (35')** | **Part Principal: Lliga Coeducativa 4x4**<br>5 rondes de 7' · Avaluació sumativa a iDoceo | **Camp 1 (4x4) + Camp 2 (4x4) + Taula Tècnica Central** (Cos Arbitral d'equip) | 2 camps de 2 zones, petos, iDoceo |
 | **50' – 60' (10')** | **Part Final: Balanç, Carta #07 i Higiene**<br>Valoració del Fair-Play, adhesió de carta i rentat | Equips en rotllana. Desbloqueig de la **Carta #07: "El Rellotge de Zones / Joc Net Total"** | Cartes #07, cola, aigua i sabó |
 
@@ -110,6 +110,6 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo · Tancament Heteroavaluació 60%)
 * **Estratègia per rondes:** Dedicant 1 ronda de 7 minuts a cada equip, el docent completa sense estrès els **25 alumnes** a la [Rúbrica Oficial d'iDoceo](/korfbal/avaluacio).
-* **Criteris validats:** **Crit. 1.1 (10%)** en l'escalfament autònom inicial, i **Crit. 2.1 (20%)**, **Crit. 2.2 (15%)**, **Crit. 3.1 (15%)** i **Crit. 3.2 (10%)** durant els 35 minuts de partits.
+* **Criteris validats:** **Crit. 2.1 (10%)** en l'escalfament autònom inicial, i **Crit. 1.3 (20%)**, **Crit. 1.2 (15%)**, **Crit. 5.1 (15%)** i **Crit. 5.2 (10%)** durant els 35 minuts de partits.
 * **Consigna docent de reforç:** *"Heu jugat com un autèntic equip de Korfbal: zero bots, passades contínues entre nois i noies i un respecte exemplar als àrbitres!"*
 :::

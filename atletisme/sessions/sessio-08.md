@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 4 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Vivència Para-Atlètica en Cadira</span>
-<span class="pe-badge pe-badge-curric">CE4: Crit. 4.1 (15%) · CE2: Crit. 2.2 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE5: Crit. 5.3 (15%) · CE1: Crit. 1.2 (15%)</span>
 
 ---
 
@@ -12,7 +12,7 @@
 * **Espai físic:** Pista Exterior 2 (20 x 20 m) dividida en **Carrer A (Empenta Clàssica Dempeus)** i **Carrer B (Empenta Para-Atlètica en Cadira)** amb direcció única de seguretat.
 * **Inventari de material:** 5 pilotes medicinals lleugeres d'1 kg (o pilotes lastrades toves), 5 cadires escolars estables (o 2 bancs suecs), cons delimitadors de seguretat (-3 m) i de franges de distància, cintes mètriques i Passaports Atlètics.
 * **Mesures DUA de la sessió:**
-  * **Disseny Universal per a l'Empatia (CE4):** Tots els 25 alumnes experimenten en primera persona el llançament en cadira amb els peus fora de contacte amb el terra, comprenent vivencialment l'esport paralímpic.
+  * **Disseny Universal per a l'Empatia (CE5):** Tots els 25 alumnes experimenten en primera persona el llançament en cadira amb els peus fora de contacte amb el terra, comprenent vivencialment l'esport paralímpic.
   * **Seguretat Articular:** Empenta obligatòria a **dues mans simètriques des de l'estèrnum/barbeta** (prohibit llançar el pes d'1 kg amb una sola mà en fred per protegir l'espatlla).
 
 ---
@@ -107,8 +107,8 @@
 * **Higiene i recollida (2'):** Desmuntatge cooperatiu de cadires i pilotes i rentat de mans i cara amb aigua i sabó.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
-* **Criteris avaluats:** **Criteri 4.1 (CE4 · Pes 15% · Para-Atletisme i cultura inclusiva)** i **Criteri 2.2 (CE2 · Pes 15% · Empenta segura)**.
-* **Indicadors clau:** Respecte, serietat i empatia durant l'experimentació del llançament en cadira, qualitat de les aportacions a l'assemblea d'accessibilitat (Crit. 4.1) i execució bimanual segura des del pit (Crit. 2.2).
+* **Criteris avaluats:** **Criteri 5.3 (CE5 · Pes 15% · Para-Atletisme i cultura inclusiva)** i **Criteri 1.2 (CE1 · Pes 15% · Empenta segura)**.
+* **Indicadors clau:** Respecte, serietat i empatia durant l'experimentació del llançament en cadira, qualitat de les aportacions a l'assemblea d'accessibilitat (Crit. 5.3) i execució bimanual segura des del pit (Crit. 1.2).
 * **Consigna docent de reforç:** *"Molt bona reflexió! Avui heu comprovat amb el vostre propi cos l'enorme força de tronc i mèrit que tenen els atletes paralímpics!"*
 :::
 

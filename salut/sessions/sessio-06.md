@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 3 · Sessió B · Cloenda)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Superació Personal · Diari Borg Chromebook/A4</span>
-<span class="pe-badge pe-badge-curric">Totes les CE (Crit. 1.1 a 4.1 · 100%)</span>
+<span class="pe-badge pe-badge-curric">Totes les CE (Crit. 2.1 a 4.1 · 100%)</span>
 
 ---
 
@@ -64,7 +64,7 @@
 * **Registre al Diari de Borg i Diana (11'):** Accedint a la <a :href="$withBase('/recursos/salut/Diari_Borg_Pulsacions_Salut.html')" target="_blank" rel="noopener">Web App Diari de Borg i Pulsacions</a> (o en fitxa A4), cada alumne introdueix:
   1. Pols inicial, pols post-gimcana i pols de recuperació (2' després).
   2. La seva zona de Borg predominant (objectiu: **5–7**).
-  3. Els **4 radis de la Diana d'Autoavaluació** (CE1 Escalfament/Higiene, CE1 Pols/Borg, CE2 Capacitats/Seguretat, CE3/CE4 Cooperació i Jocs Tradicionals).
+  3. Els **4 radis de la Diana d'Autoavaluació** (CE2 Escalfament/Higiene, CE2 Pols/Borg, CE1 Capacitats/Seguretat, CE5/CE4 Cooperació i Jocs Tradicionals).
 * **Cloenda i higiene (5'):** Aplaudiment saludable col·lectiu, hidratació i rentat de mans i cara.
 
 ::: warning 📋 Tancament de la Triangulació Final (100% Expedient — Decret 175/2022)

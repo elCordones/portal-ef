@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 2 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Targetes de Gestos Arbitrals · Rotació 90"</span>
-<span class="pe-badge pe-badge-curric">CE2 · CE3 (Crit. 2.2, 3.2)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE5 (Crit. 1.2, 5.2)</span>
 
 ---
 
@@ -67,5 +67,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Equip 2 i Equip 3** (10 alumnes).
-* **Criteris observats:** **Crit. 2.2** (execució de serveis explosius i rol de porter/a dins l'àrea) i **Crit. 3.2** (respecte de les decisions arbitrals i aplicació rigorosa dels gestos oficials a la Zona Tècnica).
+* **Criteris observats:** **Crit. 1.2** (execució de serveis explosius i rol de porter/a dins l'àrea) i **Crit. 5.2** (respecte de les decisions arbitrals i aplicació rigorosa dels gestos oficials a la Zona Tècnica).
 :::

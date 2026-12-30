@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 4 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Escalfament Autònom · Acta Oficial · 0% Banqueta</span>
-<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE3 · CE4 (Sumativa iDoceo · 100%)</span>
+<span class="pe-badge pe-badge-curric">CE2 · CE1 · CE5 · CE4 (Sumativa iDoceo · 100%)</span>
 
 ---
 
@@ -12,7 +12,7 @@
 * **Espai físic:** Pista poliesportiva (28 x 15 m): 2 minipistes oficials (Nord i Sud) + Taula Central de la Zona Tècnica.
 * **Inventari de material:** 5 pilotes toves, 20 cons, 2 jocs de pitralls, **Acta Oficial de la Lliga (DIN-A4)**, 5 Targetes de Rols Arbitrals, cronòmetre i iPad (iDoceo).
 * **Mesures DUA de la sessió:**
-  * **Autonomia guiada (CE1):** Els 3 reptes d'escalfament estan escrits en gran a la pissarra perquè cada equip s'autogestioni al seu ritme (Borg 4–5).
+  * **Autonomia guiada (CE2):** Els 3 reptes d'escalfament estan escrits en gran a la pissarra perquè cada equip s'autogestioni al seu ritme (Borg 4–5).
   * **Marcador Ètic:** Els punts de Joc Net (+2) i Arbitratge Rigorós (+3) tenen tant pes com els gols, eliminant la pressió competitiva excloent.
 
 ---
@@ -31,7 +31,7 @@
 ## 🏃 3. Part Inicial: Escalfament Autònom per 3 Reptes (14 minuts)
 
 ### Activitat 1.2: Els 3 Reptes de Qualificació per a la Lliga (10 minuts)
-* Cada equip demostra la seva autonomia (CE1) superant en equip aquests 3 reptes abans del xiulet inicial:
+* Cada equip demostra la seva autonomia (CE2) superant en equip aquests 3 reptes abans del xiulet inicial:
   1. **Repte 1 (Articulacions):** 2 minuts de mobilitat de canells, dits, espatlles i genolls dirigits per un alumne de 5è o 6è.
   2. **Repte 2 (Control 1 Toc):** Aconseguir **20 tocs seguits** en cercle amb 1 sol bot màxim entre passades, utilitzant també la mà no dominant.
   3. **Repte 3 (Jugada Pactada):** Assajar i completar **3 gols** sortint d'un servei explosiu de banda o córner.
@@ -70,5 +70,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Heteroavaluació sumativa global dels Equips 1 a 5** (completar les caselles pendents a `Avaluacio_iDoceo_SdA_Colpbol.xlsx`).
-* **Criteris observats:** **Tots els 7 criteris (Crit. 1.1 a 4.1)** en situació real de joc, arbitratge i autogestió de l'escalfament.
+* **Criteris observats:** **Tots els 7 criteris (Crit. 2.1 a 4.1)** en situació real de joc, arbitratge i autogestió de l'escalfament.
 :::

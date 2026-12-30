@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 2 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Protocol 3 Temps · Rol Fix d'Ajuda</span>
-<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE3 (Crit. 1.2, 2.1, 3.1)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE5 (Crit. 1.3, 2.2, 5.2)</span>
 
 ---
 
@@ -88,5 +88,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Equip 5 i Equip 1** (10 alumnes).
-* **Criteris observats:** **Crit. 1.2** (pujada/baixada controlada sense salts) i **Crit. 3.1** (assumpció responsable del rol d'Ajuda).
+* **Criteris observats:** **Crit. 2.2** (pujada/baixada controlada sense salts) i **Crit. 5.2** (assumpció responsable del rol d'Ajuda).
 :::

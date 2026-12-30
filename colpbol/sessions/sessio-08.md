@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 4 · Sessió B · Cloenda)</span>
 <span class="pe-badge pe-badge-team">Grup Classe (25 alumnes · 5 Equips)</span>
 <span class="pe-badge pe-badge-dua">DUA: Web App Diana · Cloenda Festiva Inclusiva</span>
-<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE3 · CE4 (Autoavaluació 20%)</span>
+<span class="pe-badge pe-badge-curric">CE2 · CE1 · CE5 · CE4 (Autoavaluació 20%)</span>
 
 ---
 
@@ -24,7 +24,7 @@
 | **00' – 07' (7')** | **Act. 1.1: «Els 100 Tocs de Classe»**<br>Mantenir 5 pilotes vives alhora durant 1 minut | Tota la classe cooperant (25 alumnes) | 5 pilotes toves |
 | **07' – 23' (16')** | **Act. 2.1: Finals Festives «Tothom Suma!»**<br>2 rondes finals de 7' + Marcador Ètic definitiu | 2 minipistes + Zona Tècnica / Mestres | 2 pistes, Acta Oficial |
 | **23' – 30' (7')** | **Act. 2.2: «El Túnel del Colpbol» i Mencions**<br>Passadís d'aplaudiments + 1 toc final + diplomes | Dues files paral·leles (12–13 per costat) | 2 pilotes, Acta / Mencions |
-| **30' – 41' (11')** | **Act. 3.1: Web App Diana en Chromebooks**<br>Autoavaluació en 4 radis (CE1–CE4) + PDF | Individual / Parelles de suport 5è–6è | 25 Chromebooks |
+| **30' – 41' (11')** | **Act. 3.1: Web App Diana en Chromebooks**<br>Autoavaluació en 4 radis (CE1-CE2-CE4-CE5) + PDF | Individual / Parelles de suport 5è–6è | 25 Chromebooks |
 | **41' – 45' (4')** | **Part Final: Higiene i Comiat**<br>Rentat de mans i hidratació | Lavabos i aigua | Aigua, sabó |
 
 ---
@@ -57,7 +57,7 @@
 ## 💻 5. Tancament: Autoavaluació Digital i Focus Final (15 minuts)
 
 ### Activitat 3.1: Web App Diana de 4 Radis en Chromebooks (11 minuts)
-* Cada alumne obre al Chromebook la <a :href="$withBase('/recursos/colpbol/Diana_Autoavaluacio_Colpbol.html')" target="_blank" rel="noopener"><strong>Web App: Diana d'Autoavaluació de Colpbol</strong></a>, valora d'1 a 4 els quatre eixos (*CE1 Borg i Força*, *CE2 1 Toc i Espai*, *CE3 Equip i Arbitratge*, *CE4 Cultura i Estratègia*), escriu el seu reconeixement de joc net a un company/a i desa/imprimeix el PDF del radar SVG.
+* Cada alumne obre al Chromebook la <a :href="$withBase('/recursos/colpbol/Diana_Autoavaluacio_Colpbol.html')" target="_blank" rel="noopener"><strong>Web App: Diana d'Autoavaluació de Colpbol</strong></a>, valora d'1 a 4 els quatre eixos (*CE2 Borg i Força*, *CE1 1 Toc i Espai*, *CE5 Equip i Arbitratge*, *CE4 Cultura i Estratègia*), escriu el seu reconeixement de joc net a un company/a i desa/imprimeix el PDF del radar SVG.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Evidència final recollida:** **Autoavaluació Individual (20% del bloc)** dels 25 alumnes via Diana Chromebook + tancament de la **Triangulació 60% / 20% / 20%** al quadern `Avaluacio_iDoceo_SdA_Colpbol.xlsx` amb conversió automàtica `AE`, `AN`, `AS`, `NA`.

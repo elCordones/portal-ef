@@ -37,7 +37,7 @@ Quan un dels 5 equips descansa de pista durant un torn de 5–6 minuts, es trans
     <span class="resource-icon">🎯</span>
     <div>
       <strong>Web App: Diana d'Autoavaluació (Chromebooks · S8)</strong>
-      <small>Gràfic radar SVG en 4 radis (CE1–CE4), mitjana automàtica i impressió PDF</small>
+      <small>Gràfic radar SVG en 4 radis (CE1-CE2-CE4-CE5), mitjana automàtica i impressió PDF</small>
     </div>
   </a>
   <a class="resource-card" :href="$withBase('/recursos/colpbol/Pissarra_Estrategia_Rols_Colpbol.html')" target="_blank" rel="noopener">

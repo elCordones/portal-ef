@@ -15,7 +15,7 @@ En lloc de proves físiques excloents o jocs eliminatoris on qui perd seu a la b
 
 ### Els 4 Pilars Científics i Pedagògics de la SdA
 1. **Compromís Motor > 85% (Zero Eliminació):** Tots els jocs clàssics (com *Cara i Creu*, *L'Arbre de Punxes*, *El Rei del Castell* o *Policies i Lladres*) s'han redissenyat per punts o rotació temporal: **ningú queda eliminat ni assegut mirant**.
-2. **Autoregulació i Salut (CE1):** L'alumnat aprèn a identificar la zona saludable d'esforç (**Borg 5–7**, respiració activa però capaç de parlar), a prendre's el pols en 15 segons (× 4) i a hidratar-se i recuperar activament.
+2. **Autoregulació i Salut (CE2):** L'alumnat aprèn a identificar la zona saludable d'esforç (**Borg 5–7**, respiració activa però capaç de parlar), a prendre's el pols en 15 segons (× 4) i a hidratar-se i recuperar activament.
 3. **Força Funcional Segura i Mobilitat:** Substitució de càrregues insegures per traccions equilibrades, planxes en cadena, empentes controlades i circuits de mobilitat articular en grups reduïts (sense files llargues).
 4. **Coeducació i DUA:** Els reptes premien la regularitat, l'ajuda mútua i la superació personal (no la marca absoluta), amb suports visuals de Borg i rols actius per a TEA, TDAH i alumnat de 5è/6è.
 

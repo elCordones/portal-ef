@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 1 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Panell Visual · Zones Verdes/Vermelles</span>
-<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE3 (Crit. 1.1, 1.2, 3.1)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE5 (Crit. 2.1, 2.2, 5.2)</span>
 
 ---
 
@@ -90,5 +90,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Equip 1 i Equip 2** (10 alumnes).
-* **Criteris observats:** **Crit. 1.1** (mobilitat de canells/esquena i higiene) i **Crit. 1.2** (respecte a les zones verdes i preses de mà).
+* **Criteris observats:** **Crit. 2.1** (mobilitat de canells/esquena i higiene) i **Crit. 2.2** (respecte a les zones verdes i preses de mà).
 :::

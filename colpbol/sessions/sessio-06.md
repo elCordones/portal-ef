@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 3 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Feedback Immediat · Lateralitat</span>
-<span class="pe-badge pe-badge-curric">CE2 · CE3 (Crit. 2.1, 3.2)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE5 (Crit. 1.3, 5.2)</span>
 
 ---
 
@@ -83,5 +83,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Equip 1, Equip 2 i Equip 3** (15 alumnes).
-* **Criteris observats:** **Crit. 2.1** (ús de la mà no dominant i toc d'avantbraços sense doble toc) i **Crit. 3.2** (capacitat d'acceptar feedback constructiu dels companys i aplicar-lo a pista).
+* **Criteris observats:** **Crit. 1.3** (ús de la mà no dominant i toc d'avantbraços sense doble toc) i **Crit. 5.2** (capacitat d'acceptar feedback constructiu dels companys i aplicar-lo a pista).
 :::

@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 3 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Feedback Postural · 1 Ajuda Fix</span>
-<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE3 (Crit. 1.2, 2.1, 3.2)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE5 (Crit. 1.3, 2.2, 5.1)</span>
 
 ---
 
@@ -80,5 +80,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Equip 4 i Equip 5** (10 alumnes).
-* **Criteris observats:** **Crit. 2.1** (estabilitat 3" en grups de 4) i **Crit. 3.2** (consens respectuós i comunicació en el muntatge).
+* **Criteris observats:** **Crit. 1.3** (estabilitat 3" en grups de 4) i **Crit. 5.1** (consens respectuós i comunicació en el muntatge).
 :::

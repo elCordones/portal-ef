@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 2 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Coavaluació de Pols · Zero Càrregues Lumbars</span>
-<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE3 (Crit. 1.2, 2.1, 3.2)</span>
+<span class="pe-badge pe-badge-curric">CE2 · CE1 · CE5 (Crit. 2.2, 1.3, 5.2)</span>
 
 ---
 
@@ -57,5 +57,5 @@
 * **Hidratació i higiene (4'):** Aigua i rentat de mans i cara.
 
 ::: warning 📋 Focus d'Avaluació Docent (Coavaluació + iDoceo)
-* **Tots els alumnes (per parelles):** **Crit. 1.2** (precisió en la presa de pols i Borg) i **Crit. 3.2** (esportivitat a *Cara i Creu*).
+* **Tots els alumnes (per parelles):** **Crit. 2.2** (precisió en la presa de pols i Borg) i **Crit. 5.2** (esportivitat a *Cara i Creu*).
 :::

@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 1 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Paletes Visuals TEA · Buddies FR</span>
-<span class="pe-badge pe-badge-curric">CE2: Crit. 2.1 (20%) · CE3: Crit. 3.1 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE1: Crit. 1.3 (20%) · CE5: Crit. 5.1 (15%)</span>
 
 ---
 
@@ -114,8 +114,8 @@
 * **Higiene i recollida (2'):** Recollida de cons i rentat de mans i cara amb aigua i sabó.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
-* **Tipus d'avaluació:** Diagnòstica i Inicial sobre els 5 equips (**CE2 · Crit. 2.1 (20%)** i **CE3 · Crit. 3.1 (15%)**).
-* **Indicadors observables:** Inclinació del tronc endavant en les primeres passes d'acceleració (Crit. 2.1) i actitud d'acollida empàtica dels cotutors de 6è cap als companys de 5è i nouvinguts francòfons (Crit. 3.1).
+* **Tipus d'avaluació:** Diagnòstica i Inicial sobre els 5 equips (**CE1 · Crit. 1.3 (20%)** i **CE5 · Crit. 5.1 (15%)**).
+* **Indicadors observables:** Inclinació del tronc endavant en les primeres passes d'acceleració (Crit. 1.3) i actitud d'acollida empàtica dels cotutors de 6è cap als companys de 5è i nouvinguts francòfons (Crit. 5.1).
 * **Consigna docent de reforç:** *"Molt bona empenta de cames! Mantenir la barbeta cap al pit les tres primeres passes t'ha donat una arrencada brutal!"*
 :::
 

@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 2 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Parelles 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Test de la Conversa · Guardià Borg TEA</span>
-<span class="pe-badge pe-badge-curric">CE1: Crit. 1.2 (15%) · CE3: Crit. 3.1 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE2: Crit. 2.2 (15%) · CE5: Crit. 5.1 (15%)</span>
 
 ---
 
@@ -105,12 +105,12 @@
 
 ## 🧘 5. Part Final: Rehidratació, Passaport i Higiene (10 minuts)
 
-* **Tornada a la calma i hidratació (4'):** Caminada lenta perimetral i hidratació conscient amb aigua (CE1).
+* **Tornada a la calma i hidratació (4'):** Caminada lenta perimetral i hidratació conscient amb aigua (CE2).
 * **Recompte Cooperatiu al Passaport (4'):** Els 5 equips obren la seva caixa col·lectora, compten el total de targetes aconseguides per les seves parelles i ho registren al <a :href="$withBase('/recursos/atletisme/Passaport_Athletic_Alumnat.html')" target="_blank" rel="noopener">Passaport Atlètic</a>.
 * **Higiene i recollida (2'):** Recollida de cons i targetes i rentat de mans i cara amb aigua i sabó.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
-* **Tipus d'avaluació:** Formativa i Sumativa del **Criteri 1.2 (CE1 · Pes 15%)**.
+* **Tipus d'avaluació:** Formativa i Sumativa del **Criteri 1.2 (CE2 · Pes 15%)**.
 * **Indicadors observables:** Capacitat de mantenir el trote continu durant 7 minuts sense aturar-se ni esprintar a batzegades, manteniment del diàleg fluid amb la parella i autonomia en la presa de pulsacions.
 * **Consigna docent de reforç:** *"Increïble regulació! Heu parlat durant tota la cursa i heu sumat 12 targetes d'equip sense parar ni un sol cop!"*
 :::

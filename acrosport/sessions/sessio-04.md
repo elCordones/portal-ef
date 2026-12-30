@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 2 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Tria d'Equip · Evidència Visual</span>
-<span class="pe-badge pe-badge-curric">CE2 · CE3 · CE4 (Crit. 2.1, 3.2, 4.1)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE3 · CE5 (Crit. 1.3, 3.3, 5.1)</span>
 
 ---
 
@@ -64,6 +64,6 @@
 * **Higiene (4'):** Desament de Chromebooks i rentat de mans i cara.
 
 ::: warning 📋 Focus d'Avaluació Docent (iDoceo + Google Forms)
-* **Equips focalitzats a pista:** **Equip 2 i Equip 3** (**Crit. 2.1** i **Crit. 3.2**).
-* **Revisió posterior al Google Forms (Tots els equips):** El docent revisa les fotos rebudes de tots 5 equips per detectar possibles errors posturals (Crit. 1.2 i 4.1) i donar feedback a l'inici de la Sessió 5.
+* **Equips focalitzats a pista:** **Equip 2 i Equip 3** (**Crit. 1.3** i **Crit. 5.1**).
+* **Revisió posterior al Google Forms (Tots els equips):** El docent revisa les fotos rebudes de tots 5 equips per detectar possibles errors posturals (Crit. 2.2 i 3.3) i donar feedback a l'inici de la Sessió 5.
 :::

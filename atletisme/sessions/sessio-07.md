@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 4 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Feedback Acústic Xiulet · Zones de Color</span>
-<span class="pe-badge pe-badge-curric">CE2: Crit. 2.2 (15%) · CE3: Crit. 3.1 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE1: Crit. 1.2 (15%) · CE5: Crit. 5.1 (15%)</span>
 
 ---
 
@@ -107,7 +107,7 @@
 * **Higiene i recollida (2'):** Recollida dels 6 vòrtexs i cons i rentat de mans i cara amb aigua i sabó.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo · Mirada Focalitzada II)
-* **Mirada focalitzada:** El docent avalua amb la rúbrica d'iDoceo els **15 alumnes dels Equips 3, 4 i 5** en el **Criteri 2.2 (CE2 · Pes 15%)**.
+* **Mirada focalitzada:** El docent avalua amb la rúbrica d'iDoceo els **15 alumnes dels Equips 3, 4 i 5** en el **Criteri 2.2 (CE1 · Pes 15%)**.
 * **Indicadors clau:** 1) Posició de perfil amb peu contrari avançat; 2) Braç armat enrere i fuetada amb el colze per sobre de l'espatlla; 3) Paràbola de ~45° que fa xiular el vòrtex; 4) Respecte escrupolós del protocol de seguretat.
 * **Consigna docent de reforç:** *"Has sentit com ha xiulat el vòrtex a l'aire? Col·locar-te de perfil i passar el colze per sobre de l'orella t'ha donat una paràbola de 45° perfecta!"*
 :::

@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 3 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: 3 Estacions Simultànies · 4 Línies de Repte</span>
-<span class="pe-badge pe-badge-curric">CE2: Crit. 2.1 (20%) · CE3: Crit. 3.1 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE1: Crit. 1.3 (20%) · CE5: Crit. 5.1 (15%)</span>
 
 ---
 
@@ -89,7 +89,7 @@
 
 | Torn de Rotació | 🟢 Estació 1: Llargada amb Cursa (2 Passadissos) | 🔵 Estació 2: Triple Salt amb Cèrcols (2 Passadissos) | 🟣 Estació 3: Línies de Superació des de Parat | 📱 Focus d'Avaluació Docent (iDoceo) |
 | :---: | :---: | :---: | :---: | :--- |
-| **Rotació 1 (15'–26')** | **Equip 1 i Equip 2** | Equip 3 i Equip 4 | Equip 5 | 🎯 **Avaluació sumativa Equips 1 i 2** a l'Estació 1 (Crit. 2.1) |
+| **Rotació 1 (15'–26')** | **Equip 1 i Equip 2** | Equip 3 i Equip 4 | Equip 5 | 🎯 **Avaluació sumativa Equips 1 i 2** a l'Estació 1 (Crit. 1.3) |
 | **Rotació 2 (26'–38')** | **Equip 5** | Equip 1 i Equip 2 | Equip 3 i Equip 4 | Observació formativa d'Equip 5 i suport al Triple Salt |
 | **Rotació 3 (38'–50')** | **Equip 3 i Equip 4** | Equip 5 | Equip 1 i Equip 2 | Registre formatiu d'Equips 3 i 4 i validació de línies DUA |
 
@@ -97,12 +97,12 @@
 
 ## 🧘 5. Part Final: Higiene Postural, Passaport i Higiene Corporal (10 minuts)
 
-* **Recollida Ergonòmica Cooperativa (4'):** Cada matalàs és transportat entre **4 alumnes** (1 a cada nansa), flexionant genolls i mantenint la columna vertebral recta (aplicació directa del **Crit. 1.1 d'higiene postural**).
+* **Recollida Ergonòmica Cooperativa (4'):** Cada matalàs és transportat entre **4 alumnes** (1 a cada nansa), flexionant genolls i mantenint la columna vertebral recta (aplicació directa del **Crit. 2.1 d'higiene postural**).
 * **Reflexió de seguretat i Passaport (4'):** S'analitza per què posar les mans enrere en caure pot lesionar el canell. Els equips marquen la primera meitat del **Repte 3 (Salts)** al <a :href="$withBase('/recursos/atletisme/Passaport_Athletic_Alumnat.html')" target="_blank" rel="noopener">Passaport Atlètic</a>.
 * **Higiene corporal (2'):** Rentat de mans i cara amb aigua i sabó.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo · Mirada Focalitzada I)
-* **Mirada focalitzada:** El docent se situa a l'**Estació 1** durant la Rotació 1 per avaluar amb la rúbrica d'iDoceo els **10 alumnes de l'Equip 1 i l'Equip 2** en el **Criteri 2.1 (CE2 · Pes 20%)**.
+* **Mirada focalitzada:** El docent se situa a l'**Estació 1** durant la Rotació 1 per avaluar amb la rúbrica d'iDoceo els **10 alumnes de l'Equip 1 i l'Equip 2** en el **Criteri 2.1 (CE1 · Pes 20%)**.
 * **Indicadors clau:** 1) Batuda decidida a 1 sol peu sense frenar abans de la línia; 2) Elevació de genolls en fase de vol; 3) Recepció equilibrada i amortida a 2 peus junts amb braços endavant.
 * **Consigna docent de reforç:** *"Quin vol més alt i quina caiguda de ninja tan perfecta flexionant els dos genolls alhora!"*
 :::

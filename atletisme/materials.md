@@ -21,7 +21,7 @@ Al llarg de les 10 sessions, cadascun dels **5 equips estables (5è i 6è barrej
 
 Per a la sessió final de tancament metacognitiu, el portal inclou una **Web App autònoma** dissenyada per als Chromebooks de l'alumnat (sense enviament de dades personals a servidors externs, 100% respectuosa amb la privacitat escolar):
 
-1. **Gràfic Radar / Diana SVG Dinàmic:** A mesura que l'alumne/a selecciona el seu nivell d'assoliment (1 a 4) en els 4 eixos (**CE1 Salut i Borg**, **CE2 Tècnica Atlètica**, **CE3 Equip 5è-6è**, **CE4 Para-Atletisme i Inclusió**), el polígon de la diana es dibuixa i s'acoloreix en temps real.
+1. **Gràfic Radar / Diana SVG Dinàmic:** A mesura que l'alumne/a selecciona el seu nivell d'assoliment (1 a 4) en els 4 eixos (**CE2 Salut i Borg**, **CE1 Tècnica Atlètica**, **CE5 Equip 5è-6è**, **CE5 Para-Atletisme i Inclusió**), el polígon de la diana es dibuixa i s'acoloreix en temps real.
 2. **Reflexió Metacognitiva Guiada:** Inclou camps d'autovaloració qualitativa i de reconeixement als companys d'equip.
 3. **Exportació Directa a PDF / Impressió A4:** Botó integrat per desar el document en PDF per a Google Classroom o imprimir-lo en una sola pàgina.
 4. **Pla B Analògic i Automatització Google Forms:** Inclou tant la versió imprimible en paper per pintar a mà com l'script de **Google Apps Script** per generar automàticament el formulari a Google Drive.

@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 1 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Zero Eliminació · Termòmetre Borg</span>
-<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE4 (Crit. 1.1, 1.2, 2.1, 4.1)</span>
+<span class="pe-badge pe-badge-curric">CE2 · CE1 · CE4 (Crit. 2.1, 2.2, 1.3, 4.1)</span>
 
 ---
 
@@ -79,5 +79,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Equip 1 i Equip 2** (10 alumnes).
-* **Criteris observats:** **Crit. 1.1** (escalfament i hidratació) i **Crit. 1.2** (localització del pols en 15" i comprensió de Borg 5–7).
+* **Criteris observats:** **Crit. 2.1** (escalfament i hidratació) i **Crit. 2.2** (localització del pols en 15" i comprensió de Borg 5–7).
 :::

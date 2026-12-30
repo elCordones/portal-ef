@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 3 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Full d'Estratègia · Temps Mort 1' · Coavaluació</span>
-<span class="pe-badge pe-badge-curric">CE2 · CE3 (Crit. 2.2, 3.1 · Coavaluació 20%)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE5 (Crit. 1.2, 5.1 · Coavaluació 20%)</span>
 
 ---
 
@@ -80,5 +80,5 @@ Si aquesta sessió (o qualsevol altra) coincideix amb pluja, s'activa el **Proto
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Tots els equips (Coavaluació 20%) + Focus directe en Equip 4 i Equip 5** (10 alumnes).
-* **Criteris observats:** **Crit. 2.2** (aplicació de la formació anti-eixam i jugada de banda) i **Crit. 3.1** (consens democràtic al Temps Mort integrant 5è i 6è).
+* **Criteris observats:** **Crit. 1.2** (aplicació de la formació anti-eixam i jugada de banda) i **Crit. 5.1** (consens democràtic al Temps Mort integrant 5è i 6è).
 :::

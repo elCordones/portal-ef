@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 3 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Goma Inclinada 50–80 cm · Gestió de la Por</span>
-<span class="pe-badge pe-badge-curric">CE3: Crit. 3.2 (10%) · CE2: Crit. 2.1 (20%)</span>
+<span class="pe-badge pe-badge-curric">CE5: Crit. 5.2 (10%) · CE1: Crit. 1.3 (20%)</span>
 
 ---
 
@@ -101,12 +101,12 @@
 ## 🧘 5. Part Final: Relaxació Sensorial, Assemblea Emocional i Higiene (10 minuts)
 
 * **Relaxació Sensorial al Llevapors (4'):** Amb música instrumental suau, l'alumnat s'estira sobre i al voltant del llevapors amb els ulls tancats i practica respiració abdominal lenta per reduir les pulsacions i l'adrenalina del salt.
-* **Assemblea Emocional i Passaport (4'):** Diàleg obert sobre el **Criteri 3.2**: *"Qui ha sentit pessigolles o por a la panxa abans del primer salt? Què us ha ajudat a atrevir-vos-hi?"*. Completat complet del **Repte 3: El Salt Sense Pors** al <a :href="$withBase('/recursos/atletisme/Passaport_Athletic_Alumnat.html')" target="_blank" rel="noopener">Passaport Atlètic</a>.
+* **Assemblea Emocional i Passaport (4'):** Diàleg obert sobre el **Criteri 5.2**: *"Qui ha sentit pessigolles o por a la panxa abans del primer salt? Què us ha ajudat a atrevir-vos-hi?"*. Completat complet del **Repte 3: El Salt Sense Pors** al <a :href="$withBase('/recursos/atletisme/Passaport_Athletic_Alumnat.html')" target="_blank" rel="noopener">Passaport Atlètic</a>.
 * **Higiene i recollida (2'):** Recollida cooperativa i rentat de mans i cara amb aigua i sabó.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
-* **Criteris avaluats:** **Criteri 3.2 (CE3 · Pes 10% · Gestió de la por i emocions)** i **Criteri 2.1 (CE2 · Pes 20% · Tècnica de tisora)**.
-* **Criteri pedagògic clau:** Un alumne que sent temor inicial però utilitza el costat de 50 cm de la goma inclinada i l'ànim del seu cotutor per executar el salt en tisora assoleix el **Nivell 4 (Excel·lent) en gestió emocional (Crit. 3.2)**.
+* **Criteris avaluats:** **Criteri 5.2 (CE5 · Pes 10% · Gestió de la por i emocions)** i **Criteri 1.3 (CE1 · Pes 20% · Tècnica de tisora)**.
+* **Criteri pedagògic clau:** Un alumne que sent temor inicial però utilitza el costat de 50 cm de la goma inclinada i l'ànim del seu cotutor per executar el salt en tisora assoleix el **Nivell 4 (Excel·lent) en gestió emocional (Crit. 5.2)**.
 * **Consigna docent de reforç:** *"Quina valentia! Al principi dubtaves, has començat pels 50 cm i has acabat volant en tisora per la zona central!"*
 :::
 

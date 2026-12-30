@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 2 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Paletes d'Àrbitre · Marcatge Igualitari</span>
-<span class="pe-badge pe-badge-curric">CE2: Crit. 2.2 (15%) · CE3: Crit. 3.2 (10%)</span>
+<span class="pe-badge pe-badge-curric">CE1: Crit. 1.2 (15%) · CE5: Crit. 5.2 (10%)</span>
 
 ---
 
@@ -109,7 +109,7 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Mirada focalitzada:** El docent avalua exclusivament l'**Equip 2** i l'**Equip 3** (10 alumnes) durant els duels 2x2.
-* **Criteri 2.2 (CE2 · Pes 15%):** Lectura tàctica immediata (renunciar al tir i passar quan el defensor compleix les 4 condicions del defensat).
-* **Criteri 3.2 (CE3 · Pes 10%):** Posició defensiva legal sense contacte físic i acceptació esportiva del senyal arbitral del company/a.
+* **Criteri 2.2 (CE1 · Pes 15%):** Lectura tàctica immediata (renunciar al tir i passar quan el defensor compleix les 4 condicions del defensat).
+* **Criteri 3.2 (CE5 · Pes 10%):** Posició defensiva legal sense contacte físic i acceptació esportiva del senyal arbitral del company/a.
 * **Consigna docent de reforç:** *"Brillant defensa legal! Braç amunt a un metre sense tocar-lo i l'has obligat a passar la pilota!"*
 :::

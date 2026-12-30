@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 1 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Anticipació TEA · Rols TDAH</span>
-<span class="pe-badge pe-badge-curric">CE2: Crit. 2.1 (20%) · CE3: Crit. 3.1 (15%)</span>
+<span class="pe-badge pe-badge-curric">CE1: Crit. 1.3 (20%) · CE5: Crit. 5.1 (15%)</span>
 
 ---
 
@@ -144,11 +144,11 @@
 
 * **Tornada a la calma i reflexió socràtica (4'):** Estiraments guiats en rotllana (bessons, quàdriceps, isquiotibials i pectorals). Pregunta conductora: *"Com ha canviat la fluïdesa del joc quan hem començat a córrer cap al quadrant buit just després de passar?"*.
 * **Desbloqueig de Carta Tàctica (3'):** Lliurament i adhesió de la **Carta #01: "La Torre Imparable" 🗼** (*Poder al Torneig S8: +2 punts extra si la primera cistella del partit arriba sense que ningú boti la pilota*).
-* **Higiene i recollida (3'):** Recollida cooperativa de cèrcols i cons per equips i rentat de mans i cara amb aigua i sabó (CE1).
+* **Higiene i recollida (3'):** Recollida cooperativa de cèrcols i cons per equips i rentat de mans i cara amb aigua i sabó (CE2).
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Mirada focalitzada:** El docent registra a iDoceo exclusivament l'**Equip 1** i l'**Equip 2** (10 alumnes) durant els partits de Pilota Torre.
-* **Criteri 2.1 (CE2 · Pes 20%):** Frenada en 1 o 2 temps clavant el peu de pivot sense botar i desmarcatge immediat a l'espai lliure.
-* **Criteri 3.1 (CE3 · Pes 15%):** Circulació paritària de la pilota entre nois i noies i suport positiu entre 6è i 5è.
+* **Criteri 2.1 (CE1 · Pes 20%):** Frenada en 1 o 2 temps clavant el peu de pivot sense botar i desmarcatge immediat a l'espai lliure.
+* **Criteri 3.1 (CE5 · Pes 15%):** Circulació paritària de la pilota entre nois i noies i suport positiu entre 6è i 5è.
 * **Consigna docent de reforç:** *"Molt bona aturada de peus! Primer velcro a les vambes, després cap amunt per buscar el company o companya lliure!"*
 :::

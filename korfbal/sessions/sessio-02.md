@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 1 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Consignes &lt; 45'' · Borg Visual</span>
-<span class="pe-badge pe-badge-curric">CE1: Crit. 1.2 (15%) · CE2: Crit. 2.1 (20%)</span>
+<span class="pe-badge pe-badge-curric">CE2: Crit. 2.2 (15%) · CE1: Crit. 1.3 (20%)</span>
 
 ---
 
@@ -110,7 +110,7 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Mirada focalitzada:** El docent avalua exclusivament l'**Equip 3** i l'**Equip 4** (10 alumnes) durant l'Estrella i el Rondo.
-* **Criteri 1.2 (CE1 · Pes 15%):** Capacitat d'autoregular la intensitat aeròbica mantenint-se a la franja Borg 5-6 sense aturar-se per fatiga.
-* **Criteri 2.1 (CE2 · Pes 20%):** Lliurament de la pilota a l'espai buit per davant de la cursa del company i obertura constant de línies de passada.
+* **Criteri 1.2 (CE2 · Pes 15%):** Capacitat d'autoregular la intensitat aeròbica mantenint-se a la franja Borg 5-6 sense aturar-se per fatiga.
+* **Criteri 2.1 (CE1 · Pes 20%):** Lliurament de la pilota a l'espai buit per davant de la cursa del company i obertura constant de línies de passada.
 * **Consigna docent de reforç:** *"Excel·lent passada a l'espai! Li has enviat la pilota exactament allà on arribaven els seus peus!"*
 :::

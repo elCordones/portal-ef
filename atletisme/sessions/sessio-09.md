@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 5 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: 4 Estacions + Comitè Tècnic Actiu</span>
-<span class="pe-badge pe-badge-curric">Totes les CE (Crit. 1.1 a 4.1 · Sumativa iDoceo)</span>
+<span class="pe-badge pe-badge-curric">Totes les CE (Crit. 2.1 a 5.3 · Sumativa iDoceo)</span>
 
 ---
 
@@ -13,7 +13,7 @@
 * **Inventari de material:** Testimonis i cons de zona (Estació A), matalàs llevapors i goma inclinada 50–80 cm (Estació B), 5 vòrtexs xiuladors i cons de franges (Estació C), 6 gomes d'obstacles i tauler Borg (Estació D), campana de canvi de tanda, tauleta docent amb **iDoceo** i els 5 Passaports Atlètics.
 * **Mesures DUA de la sessió:**
   * **Comitè Tècnic d'Organització (5è Equip en rotació):** Cap equip descansa passivament; l'equip que no competeix en una tanda assumeix les funcions oficials de Jutges de Míting, Cronometradors i Comissió d'Ànims.
-  * **Autonomia d'Escalfament (Crit. 1.1):** Els 5 equips dissenyen i executen el seu propi escalfament pre-competició de 7 minuts.
+  * **Autonomia d'Escalfament (Crit. 2.1):** Els 5 equips dissenyen i executen el seu propi escalfament pre-competició de 7 minuts.
 
 ---
 
@@ -22,7 +22,7 @@
 | ⏱️ Temps | Fase i Activitat | Distribució de l'Alumnat (5 Equips Estables) | Espai i Material Clau |
 | :---: | :--- | :--- | :--- |
 | **00' – 03' (3')** | **Act. 1.1: Cerimònia Inaugural del Míting**<br>Desfilada ràpida dels 5 equips amb el Passaport | Semicercle central amb crits d'equip | Passaports Atlètics, pissarra de rotació |
-| **03' – 10' (7')** | **Act. 1.2: Escalfament Autònom d'Equip**<br>Mobilitat i activació liderada per cada equip | 5 sectors d'escalfament autogestionats (**Avaluació Crit. 1.1**) | Pista exterior |
+| **03' – 10' (7')** | **Act. 1.2: Escalfament Autònom d'Equip**<br>Mobilitat i activació liderada per cada equip | 5 sectors d'escalfament autogestionats (**Avaluació Crit. 2.1**) | Pista exterior |
 | **10' – 50' (40')** | **Part Principal: El Gran Míting Cooperatiu**<br>5 tandes de 8' per les 4 Estacions + Comitè Tècnic | **Estació A · Estació B · Estació C · Estació D · Comitè Tècnic** | Totes les pistes + Gimnàs, iDoceo |
 | **50' – 60' (10')** | **Part Final: Recollida Rècord i Celebració**<br>Recollida cooperativa en 4', rotllana d'orgull i higiene | Tota la classe coopera. Segell del Míting al **Passaport Atlètic** | Passaports, aigua i sabó |
 
@@ -33,8 +33,8 @@
 ### Activitat 1.1: Cerimònia Inaugural del Gran Míting (3 minuts)
 * Els 5 equips entren amb la seva carpeta del Passaport Atlètic. Es recorda l'esperit olímpic cooperatiu: l'èxit del Míting és que els 5 membres de cada equip completin totes les proves aplicant la tècnica apresa i animant-se entre 5è i 6è.
 
-### Activitat 1.2: Escalfament Dinàmic Autònom per Equips (7 minuts · Avaluació Criteri 1.1)
-* Sense intervenció directiva del docent, cada equip executa la seva rutina d'escalfament: trote d'activació (2'), mobilitat de turmells, malucs i espatlles (3') i 2 progressions d'acceleració (2'). El docent observa i registra el **Criteri 1.1 (10%)** a iDoceo.
+### Activitat 1.2: Escalfament Dinàmic Autònom per Equips (7 minuts · Avaluació Criteri 2.1)
+* Sense intervenció directiva del docent, cada equip executa la seva rutina d'escalfament: trote d'activació (2'), mobilitat de turmells, malucs i espatlles (3') i 2 progressions d'acceleració (2'). El docent observa i registra el **Criteri 2.1 (10%)** a iDoceo.
 
 ::: tip 📢 Consigna literal del docent
 *"Avui és el vostre Gran Dia! Durant 5 setmanes heu après a córrer com avions, passar el testimoni dient 'HOP!', volar en tisora sense por i fer xiular el vòrtex al cel. Sortiu a la pista, cuideu el vostre equip i feu que tothom brilli!"*
@@ -73,10 +73,10 @@
 
 | Prova del Míting | Criteris Avaluats | Evidència Tècnica i Cooperativa per al Segell d'Or |
 | :--- | :---: | :--- |
-| **Prova A: Relleus Cooperatius** | **Crit. 2.1 i 3.1** | Tots els canvis es fan en moviment dins la zona taronja-blava amb avís sonor *"HOP!"* i mà en "V". |
-| **Prova B: Tisora al Llevapors** | **Crit. 2.1 i 3.2** | Els 5 membres superen la goma (a l'alçada DUA escollida) amb batuda exterior i gestió positiva dels nervis. |
-| **Prova C: Llançament Combinat** | **Crit. 2.2 i 4.1** | L'equip bat la seva suma de punts amb el vòrtex i executa el tir adaptat en cadira respectant la seguretat. |
-| **Prova D: Ritme d'Obstacles Borg** | **Crit. 1.2 i 2.1** | L'equip manté la cadència de 3 passes entre gomes regulant la respiració en zona Borg 5-6. |
+| **Prova A: Relleus Cooperatius** | **Crit. 1.3 i 5.1** | Tots els canvis es fan en moviment dins la zona taronja-blava amb avís sonor *"HOP!"* i mà en "V". |
+| **Prova B: Tisora al Llevapors** | **Crit. 1.3 i 5.2** | Els 5 membres superen la goma (a l'alçada DUA escollida) amb batuda exterior i gestió positiva dels nervis. |
+| **Prova C: Llançament Combinat** | **Crit. 1.2 i 5.3** | L'equip bat la seva suma de punts amb el vòrtex i executa el tir adaptat en cadira respectant la seguretat. |
+| **Prova D: Ritme d'Obstacles Borg** | **Crit. 2.2 i 1.3** | L'equip manté la cadència de 3 passes entre gomes regulant la respiració en zona Borg 5-6. |
 
 ---
 
@@ -100,9 +100,9 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo · Tancament Heteroavaluació 60%)
 * **Tancament de la Rúbrica Docent:** Durant els 40 minuts del Míting, el docent completa i valida a [iDoceo](/atletisme/avaluacio) els **7 criteris oficials** de tots els alumnes:
-  * **CE1 (25%):** Escalfament autònom inicial (Crit. 1.1 · 10%) i control Borg a l'Estació D (Crit. 1.2 · 15%).
-  * **CE2 (35%):** Relleus, obstacles i tisora (Crit. 2.1 · 20%) i vòrtex/cadira (Crit. 2.2 · 15%).
-  * **CE3 (25%) i CE4 (15%):** Cohesió 5è-6è (Crit. 3.1 · 15%), superació emocional al llevapors (Crit. 3.2 · 10%) i para-atletisme (Crit. 4.1 · 15%).
+  * **CE2 (25%):** Escalfament autònom inicial (Crit. 2.1 · 10%) i control Borg a l'Estació D (Crit. 2.2 · 15%).
+  * **CE1 (35%):** Relleus, obstacles i tisora (Crit. 1.3 · 20%) i vòrtex/cadira (Crit. 1.2 · 15%).
+  * **CE5 (25%) i CE5 (15%):** Cohesió 5è-6è (Crit. 5.1 · 15%), superació emocional al llevapors (Crit. 5.2 · 10%) i para-atletisme (Crit. 5.3 · 15%).
 * **Consigna docent de reforç:** *"Heu completat un Míting històric! Heu demostrat autonomia, tècnica, seguretat i una companyonia exemplar entre 5è i 6è!"*
 :::
 

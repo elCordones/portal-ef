@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 4 · Sessió B · Cloenda)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Puntuació Ètica · Diana Visual 4 Radis</span>
-<span class="pe-badge pe-badge-curric">Totes les CE (Crit. 1.1 a 4.1 · 100%)</span>
+<span class="pe-badge pe-badge-curric">Totes les CE (Crit. 2.1 a 4.1 · 100%)</span>
 
 ---
 
@@ -73,11 +73,11 @@
 
 | Acció Motriu, Tàctica o Ètica | Punts | Valor Pedagògic i Curricular (Decret 175/2022) |
 | :--- | :---: | :--- |
-| **🏀 Cistella Coeducativa Mixta** | **+2 punts** | Premia la cadena de passades on intervenen nois i noies abans d'encistellar (**CE3 · Crit. 3.1**). |
-| **🎯 Cistella Ordinària Legal (360°)** | **+1 punt** | Valora la precisió biomecànica del tir sense tauler en posició no defensada (**CE2 · Crit. 2.2**). |
+| **🏀 Cistella Coeducativa Mixta** | **+2 punts** | Premia la cadena de passades on intervenen nois i noies abans d'encistellar (**CE5 · Crit. 5.1**). |
+| **🎯 Cistella Ordinària Legal (360°)** | **+1 punt** | Valora la precisió biomecànica del tir sense tauler en posició no defensada (**CE1 · Crit. 1.2**). |
 | **🃏 Poder de Carta Tàctica Activada** | **+1 a +3 punts** | Bonificació específica segons la carta jugada (*#01 Torre, #03 360°, #05 Poste, #07 Zero faltes*). |
-| **🤝 Acció Exemplar de Joc Net (*Fair-Play*)** | **+3 punts** | Autodenunciar passos/bot involuntari, felicitar una bona defensa rival o encoratjar l'equip (**CE3 · Crit. 3.2**). |
-| **⚖️ Arbitratge Compartit Impecable** | **+2 punts** | Implicació dels 5 membres durant el seu torn a la Taula Tècnica i Cos Arbitral (**CE3 · Crit. 3.2**). |
+| **🤝 Acció Exemplar de Joc Net (*Fair-Play*)** | **+3 punts** | Autodenunciar passos/bot involuntari, felicitar una bona defensa rival o encoratjar l'equip (**CE5 · Crit. 5.2**). |
+| **⚖️ Arbitratge Compartit Impecable** | **+2 punts** | Implicació dels 5 membres durant el seu torn a la Taula Tècnica i Cos Arbitral (**CE5 · Crit. 5.2**). |
 
 ---
 
@@ -106,10 +106,10 @@
 ## 🧘 5. Part Final: Diana d'Autoavaluació, Carta #08 i Cloenda (12 minuts)
 
 * **Diana d'Autoavaluació Individual (6'):** Cada alumne/a pinta de l'1 al 4 els **4 radis competencials** de la seva Diana d'Autoavaluació:
-  1. **Eix 1 (CE1):** *He escalfat amb autonomia, he regulat el meu esforç (Borg 5-6) i he cuidat la higiene?*
-  2. **Eix 2 (CE2):** *He clavat el peu de pivot sense botar, m'he desmarcat a l'espai i he tirat amb paràbola a 360°?*
-  3. **Eix 3 (CE3 Coeducació):** *He passat la pilota per igual a nois i noies de 5è i 6è ajudant l'equip?*
-  4. **Eix 4 (CE3/CE4 Joc Net i Cultura):** *He respectat la regla del "Defensat", els àrbitres i conec la Selecció Catalana?*
+  1. **Eix 1 (CE2):** *He escalfat amb autonomia, he regulat el meu esforç (Borg 5-6) i he cuidat la higiene?*
+  2. **Eix 2 (CE1):** *He clavat el peu de pivot sense botar, m'he desmarcat a l'espai i he tirat amb paràbola a 360°?*
+  3. **Eix 3 (CE5 Coeducació):** *He passat la pilota per igual a nois i noies de 5è i 6è ajudant l'equip?*
+  4. **Eix 4 (CE5/CE4 Joc Net i Cultura):** *He respectat la regla del "Defensat", els àrbitres i conec la Selecció Catalana?*
 * **Desbloqueig de la Carta Llegendària #08 (3'):** Lliurament solemne de la **Carta #08: "Tothom Suma! (Catalunya al Món)" 🥇**, completant les 8 caselles de l'Àlbum d'Equip i atorgant el títol de *"Club Coeducatiu de Korfbal 2026"*.
 * **Cloenda i higiene (3'):** Aplaudiment conjunt dels 5 equips, recollida i rentat de mans i cara amb aigua i sabó.
 

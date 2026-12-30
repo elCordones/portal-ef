@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">60 minuts (Setmana 3 · Sessió A)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: 5 Estacions Simultànies · Oposició Segura</span>
-<span class="pe-badge pe-badge-curric">CE2 · CE3 (Crit. 2.1, 2.2, 3.1)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE5 (Crit. 1.3, 1.2, 5.1)</span>
 
 ---
 
@@ -82,5 +82,5 @@
 * **Higiene (4'):** Rentat de mans i cara.
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
-* **Observació global (Equips 1 a 5):** **Crit. 2.1** (dosificació i velocitat), **Crit. 2.2** (força segura i mobilitat) i **Crit. 3.1** (cooperació 5è–6è).
+* **Observació global (Equips 1 a 5):** **Crit. 1.3** (dosificació i velocitat), **Crit. 1.2** (força segura i mobilitat) i **Crit. 5.1** (cooperació 5è–6è).
 :::

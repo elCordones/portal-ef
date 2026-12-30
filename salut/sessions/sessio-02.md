@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 1 · Sessió B)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Emparellaments Segurs · Zero Cues</span>
-<span class="pe-badge pe-badge-curric">CE2 · CE3 (Crit. 2.1, 2.2, 3.1)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE5 (Crit. 1.3, 1.2, 5.1)</span>
 
 ---
 
@@ -59,5 +59,5 @@
 
 ::: warning 📋 Focus d'Avaluació Docent a Peu de Pista (iDoceo)
 * **Equips focalitzats avui:** **Equip 3 i Equip 4** (10 alumnes).
-* **Criteris observats:** **Crit. 2.1** (ritme continuat en arrencar cues) i **Crit. 3.1** (regulació responsable de la força en parelles).
+* **Criteris observats:** **Crit. 1.3** (ritme continuat en arrencar cues) i **Crit. 5.1** (regulació responsable de la força en parelles).
 :::

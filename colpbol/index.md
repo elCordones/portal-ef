@@ -64,7 +64,7 @@ Creat l'any **1997 pel mestre d'Educació Física valencià Juanjo Bendicho** a 
     <span class="resource-icon">🎯</span>
     <div>
       <strong>Web App: Diana d'Autoavaluació (Chromebooks)</strong>
-      <small>Gràfic radar SVG dinàmic en 4 radis (CE1–CE4), mitjana AE/AN/AS/NA i PDF (Sessió 8)</small>
+      <small>Gràfic radar SVG dinàmic en 4 radis (CE1-CE2-CE4-CE5), mitjana AE/AN/AS/NA i PDF (Sessió 8)</small>
     </div>
   </a>
   <a class="resource-card" :href="$withBase('/recursos/colpbol/Pissarra_Estrategia_Rols_Colpbol.html')" target="_blank" rel="noopener">

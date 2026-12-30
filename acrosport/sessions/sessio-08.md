@@ -3,7 +3,7 @@
 <span class="pe-badge pe-badge-time">45 minuts (Setmana 4 · Sessió B · Cloenda)</span>
 <span class="pe-badge pe-badge-team">5 Equips de 5 alumnes (Mixtes 5è/6è)</span>
 <span class="pe-badge pe-badge-dua">DUA: Públic-Jurat Actiu · Diana 4 Radis</span>
-<span class="pe-badge pe-badge-curric">Totes les CE (Crit. 1.1 a 4.1 · 100%)</span>
+<span class="pe-badge pe-badge-curric">CE1 · CE2 · CE3 · CE5 (100%)</span>
 
 ---
 
@@ -78,10 +78,10 @@
 ## 🧘 5. Part Final: Diana, Mencions i Higiene (17 minuts)
 
 * **Diana d'Autoavaluació Individual (8'):** Cada alumne/a valora de l'1 al 4 els **4 radis competencials** a la <a :href="$withBase('/recursos/acrosport/Diana_Autoavaluacio_Acrosport.html')" target="_blank" rel="noopener">Web App Diana d'Acrosport</a> (o en paper A4):
-  1. **Eix 1 (CE1 Seguretat):** *He escalfat canells/esquena i he respectat sempre les zones verdes?*
-  2. **Eix 2 (CE2 Tècnica i Enllaços):** *He mantingut 3" d'estabilitat i he enllaçat les figures al ritme?*
-  3. **Eix 3 (CE3 Rols i Cooperació):** *He assumit amb responsabilitat els rols de Portor, Àgil i Ajuda?*
-  4. **Eix 4 (CE4 Expressió i Digital):** *He participat activament en la Gala i en les fotos del Chromebook?*
+  1. **Eix 1 (CE2 Seguretat):** *He escalfat canells/esquena i he respectat sempre les zones verdes?*
+  2. **Eix 2 (CE1 Tècnica i Enllaços):** *He mantingut 3" d'estabilitat i he enllaçat les figures al ritme?*
+  3. **Eix 3 (CE5 Rols i Cooperació):** *He assumit amb responsabilitat els rols de Portor, Àgil i Ajuda?*
+  4. **Eix 4 (CE3 Expressió i Digital):** *He participat activament en la Gala i en les fotos del Chromebook?*
 * **Cloenda i Mencions Cooperatives (4'):** Reconeixement no competitiu als 5 equips (*Millor Seguretat Postural, Millor Sincronia Musical, Millors Enllaços, Millor Esperit d'Ajuda i Millor Expressivitat*).
 * **Recollida i higiene (5'):** Desmuntatge col·lectiu de màrfegues i rentat de mans i cara.
 
